@@ -3,11 +3,14 @@
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
 - 最終チェック: 11/29 06:38(日本時間)
-- 登録: 5931 件 / 悪用確認あり: 74 件
+- 登録: 5934 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 05:38 | **CVE-2026-138083**<br>gpmall(コミット c5dd5ba まで) | ユーザーサービスの JWT 生成・検証にハードコードされた暗号鍵が使われており、攻撃者がトークンを偽造して他人になりすますおそれがあります。鍵を外部設定に移して再発行するなど、修正を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138083 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138083.json) |
+| 11/29 05:38 | **CVE-2026-138082**<br>Tenda AC10U 15.03.06.48_multi_TDE01 | ルーターの ATE サービス(/bin/httpd)にOSコマンドインジェクションがあり、認証なしの遠隔攻撃者に任意のコマンドを実行され機器を乗っ取られるおそれがあります。攻撃コードが公開済みのため、修正版の提供状況を確認し、提供されるまで管理画面やサービスを外部から到達できないようにしてください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138082 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138082.json) |
+| 11/29 05:38 | **CVE-2026-138080**<br>TencentCloud Octop 1.0.3b7 以前 | セットアップウィザードのトークン確認処理に認証の欠如があり、遠隔の攻撃者が認証なしで初期設定を操作できるおそれがあります。1.0.3b8 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138080 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138080.json) |
 | 11/29 04:38 | **CVE-2026-138078**<br>0x2E fusion 1.3.0 まで | Fever API(backend/internal/handler/fever.go)にハードコードされた認証情報があり、遠隔の攻撃者が不正にアクセスするおそれがあります。修正版 1.3.1 へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138078 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138078.json) |
 | 11/29 03:38 | **CVE-2026-138077**<br>uvwt agentdock 1.1.1 まで | Runtime Management API(runtimeAPIHandler)に認証がなく、遠隔の攻撃者が認証なしでランタイム管理機能を操作するおそれがあります。修正コミット 69cc02f を適用し、API を外部に公開しないようにしてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138077 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138077.json) |
 | 11/29 02:38 | **CVE-2026-138294**<br>GPAC 26.07.0 より前 | httpout フィルタのパス検証不備により、認証なしの遠隔攻撃者が公開ディレクトリ外の設定ファイルや秘密鍵などを読み取るおそれがあります。26.07.0 以降へ更新し、それまでは httpout サーバ機能を外部に公開しないでください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138294 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138294.json) |
