@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 00:37(日本時間)
-- 登録: 5975 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 01:37(日本時間)
+- 登録: 5981 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 01:37 | **CVE-2026-138382**<br>Open Asset Import Library (assimp) 5.3.0〜6.0.6 | IRR形式の読み込み処理に解放後使用・二重解放の不具合があり、細工した .irr ファイルによりアプリが異常終了したりコードを実行されたりするおそれがあります。修正(PR #7107)を含む版へ更新し、信頼できないファイルを読み込ませないでください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-138382 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138382.json) |
+| 11/30 01:37 | **CVE-2026-138286**<br>ComputerUseAgent AutoCua 0.1.9以前(Telegram遠隔操作サービス) | Telegram経由の遠隔操作機能で所有者確認の認証が不適切なため、第三者がリモートからエージェントを操作できるおそれがあります。修正済みの 0.2.0 以降へ更新してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138286 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138286.json) |
+| 11/30 01:37 | **CVE-2026-138285**<br>Tenda FH1201 1.2.0.19(946)(/cgi-bin/UploadCfg webCgiGetUploadFile) | 設定アップロード処理の boundary 引数でスタックバッファオーバーフローが起こり、リモートから機器を停止させられるおそれがあります。攻撃手法が公開されているため、管理画面を外部に公開せず、ベンダーの修正情報を確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138285 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138285.json) |
+| 11/30 01:37 | **CVE-2026-138284**<br>Tenda FH1201 1.2.0.19(946)(/bin/httpd authSecurityHandler) | ログイン処理でユーザー名引数によるスタックバッファオーバーフローが起こり、リモートから機器を停止させられるおそれがあります。攻撃手法が公開されているため、管理画面へのアクセスを制限し、ベンダーの修正情報を確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138284 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138284.json) |
+| 11/30 01:37 | **CVE-2017-20292**<br>Cerio DT-300N CenOS 3.0 ファームウェア 1.1.12以前 | 文書化されていない operator アカウントに固定の初期パスワードが設定されており、認証なしで管理画面にログインされ機器を制御されるおそれがあります。管理画面を外部に公開せず、ベンダーの対応状況を確認して機器の更新や置き換えを検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2017-20292 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2017/20xxx/CVE-2017-20292.json) |
+| 11/30 01:37 | **CVE-2015-20131**<br>D-Link DIR-820L rev A 1.06B02未満 / rev B 2.03B01未満 | 認証なしでTFTPサーバーを起動させられる不備があり、設定ファイルから平文の管理者認証情報を取得されルーターを乗っ取られるおそれがあります。修正版ファームウェアへ更新するか、サポート終了機器のため置き換えを検討してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2015-20131 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2015/20xxx/CVE-2015-20131.json) |
 | 11/30 00:37 | **CVE-2026-138282**<br>Tenda FH1201 1.2.0.19(946)(/goform/ate TendaAte) | /goform/ate の処理でスタックバッファオーバーフローが起こり、リモートから機器を停止させられるおそれがあります。攻撃手法が公開されているため、管理インターフェースへのアクセスを制限し、ベンダーの修正情報を確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138282 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138282.json) |
 | 11/30 00:37 | **CVE-2026-138280**<br>Tenda FH1201 1.2.0.19(946)(/login.asp authSecurityHandler) | ログイン処理の認証不備により、リモートの攻撃者が認証を回避して機器を不正に操作できるおそれがあります。攻撃手法が公開されているため、管理画面を外部に公開せず、ベンダーの更新情報を確認して対処してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138280 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138280.json) |
 | 11/29 23:37 | **CVE-2026-138279**<br>D-Link DIR-X1860Z 1.0.7.260821.161908(/www/cgi-bin/telnet) | telnet 用 CGI のパラメータ処理に不備があり、リモートから OS コマンドを注入されて機器を乗っ取られるおそれがあります。攻撃手法が公開されているため、管理画面へのアクセスを制限し、ベンダーの修正情報を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138279 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138279.json) |
