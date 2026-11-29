@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 07:37(日本時間)
-- 登録: 5995 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 08:37(日本時間)
+- 登録: 6001 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 08:37 | **CVE-2026-138546**<br>NTFS-3G 2026.11.23 未満 | 細工した $EA 属性を含むNTFSボリュームを処理するとヒープ領域の範囲外読み取りが起き、メモリ内容の一部が漏れるおそれがあります。NTFS-3G 2026.11.23 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-138546 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138546.json) |
+| 11/30 08:37 | **CVE-2026-138445**<br>Umami 3.5.0 以前 | Reports API のフィルターの prefix 値がそのままSQLに連結されるため、共有トークン保持者や認証済みユーザーが他サイトのデータを読み取り・改ざんできるおそれがあります。修正コミットを含む版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138445 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138445.json) |
+| 11/30 08:37 | **CVE-2026-138444**<br>CHGNet(PyPI: chgnet)0.4.2 以前 | CHGNet.from_file() が weights_only=False で torch.load() を呼ぶため、細工したモデルファイルを読み込むと任意のコードが実行されるおそれがあります。修正コミットを含む版へ更新し、信頼できないモデルファイルを読み込まないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138444 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138444.json) |
+| 11/30 08:37 | **CVE-2026-138332**<br>xlang-ai OpenAgents(コミット ff2e464 時点、ローリングリリース) | Data Agent の Python 評価処理にコードインジェクションの不具合があり、遠隔から任意のコードを実行されるおそれがあります。修正パッチの取り込みを確認し、それまでは Data Agent を信頼できない入力にさらさないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138332 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138332.json) |
+| 11/30 08:37 | **CVE-2026-138331**<br>Gopeed 2.0.0-beta.3 以前 | Webプロキシ用エンドポイントが X-Target-Uri ヘッダーの宛先を制限しないため、遠隔からサーバーサイドリクエストフォージェリに悪用されるおそれがあります。2.0.0-beta.4 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138331 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138331.json) |
+| 11/30 08:37 | **CVE-2026-132784**<br>Google Conscrypt 2.10.0 未満(Maven: conscrypt-openjdk / -uber / -android) | 1つのSSLContextを異なる信頼ポリシーの接続で共有するサーバーで、TLSセッション再開を使うとクライアント証明書の検証やmTLS認証を回避されるおそれがあります。Conscrypt 2.10.0 以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-132784 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132784.json) |
 | 11/30 07:37 | **CVE-2026-88373**<br>libde265(コミット 4d45a6b 時点、修正コミット f8d3249 より前) | 長さ0のNALユニットを処理するとNULLバッファがmemcpyに渡される不具合があり、細工したHEVC/H.265データでプロセスが異常終了しサービス妨害を起こすおそれがあります。修正コミットを含むlibde265へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-88373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/88xxx/CVE-2026-88373.json) |
 | 11/30 06:37 | **CVE-2026-130477**<br>Zephyr RTOS 1.12.0 以降(動的スレッド/スタック、ユーザーモード有効時) | 動的に確保したスレッドやスタックが実行中に解放される use-after-free があり、ユーザースレッドからカーネルメモリ破壊や権限昇格を招くおそれがあります。修正版は未公開のため、動的オブジェクトの利用を制限し、修正のリリースを待って適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-130477 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130477.json)<br>[Zephyr Security Advisory GHSA-624h-x2xx-2h3w](https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w) |
 | 11/30 06:37 | **CVE-2026-105415**<br>Zephyr RTOS 4.4.x(ESP32 MCPWM PWM ドライバ、CONFIG_USERSPACE 有効時) | PWMドライバがチャネル番号を検証せず配列外に書き込むため、ESP32-C6 などで非特権スレッドがカーネルメモリやレジスタを書き換え、停止や権限昇格につながるおそれがあります。4.5.0 以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-105415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105415.json) |
