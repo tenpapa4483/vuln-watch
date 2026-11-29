@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 02:37(日本時間)
-- 登録: 5985 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 03:37(日本時間)
+- 登録: 5987 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 03:37 | **CVE-2026-138408**<br>Forgejo 9.0.0〜15.0.11、16.x〜17.0.1 | ログイン済みユーザーが未確認のメールアドレスを主アドレスに設定でき、Forgejo を OIDC 認証基盤として使う外部サービスで email_verified を偽装され、他人のアカウントを乗っ取られるおそれがあります。15.0.12 または 17.0.2 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-138408 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138408.json) |
+| 11/30 03:37 | **CVE-2026-138406**<br>PostgreSQL psqlODBC(Windows版)18.00.0007 以前 | MSDTC 連携で使う pgenlist.dll をフルパスではなく名前で読み込むため、書き込み可能な検索パスに他のローカルユーザーが置いた偽DLLがアプリケーションの権限で実行されるおそれがあります。18.00.0007 より新しい修正版へ更新し、PATH やアプリのディレクトリへの書き込み権限を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138406 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138406.json) |
 | 11/30 02:37 | **CVE-2026-138290**<br>D-Link DSL-2640B ファームウェア 3.0.6.0.41 | IPフィルタ設定処理(scoutflt/scinflt)の srcAddr 引数を通じて、認証なしで遠隔からOSコマンドを実行されるおそれがあります。攻撃コードが公開済みのため、管理画面を外部から遮断し、機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138290 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138290.json) |
 | 11/30 02:37 | **CVE-2026-138289**<br>D-Link DSL-2640B ファームウェア 3.0.6.0.41 | DMZホスト設定処理の address 引数を通じて、ログイン可能な攻撃者が遠隔からOSコマンドを実行できるおそれがあります。攻撃コードが公開済みのため、管理者パスワードを強固にし管理画面へのアクセスを制限したうえで、機器の更新・置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138289 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138289.json) |
 | 11/30 02:37 | **CVE-2026-138288**<br>D-Link DSL-2640B ファームウェア 3.0.6.0.41 | WAN設定処理(wancfg.cmd)の ifname 引数を通じて、認証なしで遠隔からOSコマンドを実行されるおそれがあります。攻撃コードが公開済みのため、管理インターフェースへのアクセスを信頼できるネットワークに限定し、機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138288 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138288.json) |
