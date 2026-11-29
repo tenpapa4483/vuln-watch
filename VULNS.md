@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 09:38(日本時間)
-- 登録: 5939 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 10:37(日本時間)
+- 登録: 5944 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 10:37 | **CVE-2026-138102**<br>D-Link DIR-620S ファームウェア 4.0.2(診断機能) | 診断機能(/usr/sbin/anweb)の引数処理に OS コマンドインジェクションがあり、遠隔の攻撃者がルーター上で任意のコマンドを実行するおそれがあります。攻撃手法が公開されているため、D-Link のサポート状況を確認し、管理画面を外部に公開しない、またはサポート中の機種へ置き換えてください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138102 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138102.json) |
+| 11/29 10:37 | **CVE-2026-138100**<br>MassGen 0.1.97 以前(ファイルシステム管理) | ファイルシステム管理機能(_filesystem_manager.py の初期化処理)の保護機構に不備があり、遠隔の攻撃者に想定外のファイル操作を許すおそれがあります。攻撃手法が公開されているため、修正版の提供状況を確認し、信頼できない入力での利用を控えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138100 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138100.json) |
+| 11/29 10:37 | **CVE-2026-138099**<br>Tenda AC10U ファームウェア 1.18.6(ATE サービス) | ATE サービスの readUsb 関数に境界外書き込みがあり、遠隔からの攻撃でルーターが停止したり任意のコードが実行されたりするおそれがあります。攻撃手法が公開されているため、更新ファームウェアの有無を確認し、ATE サービスへの外部からの到達を遮断してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138099 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138099.json) |
+| 11/29 10:37 | **CVE-2026-138098**<br>weison-tech yii2-cms 1.0.2 以前(RBAC 認可設定) | RBAC 認可の設定ファイル(common.php)に関わる処理に不適切な認可があり、遠隔の攻撃者が本来許可されない操作を行えるおそれがあります。修正版の提供状況を確認し、提供までは管理画面への外部アクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138098 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138098.json) |
+| 11/29 10:37 | **CVE-2026-138097**<br>weison-tech yii2-cms 1.0.2 以前(RBAC 管理モジュール) | RBAC 管理モジュールの AccessControl.php(isActive 関数)に認可チェックの欠落があり、遠隔の攻撃者が権限のない管理機能にアクセスするおそれがあります。修正版の提供状況を確認し、提供までは管理画面への外部アクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138097 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138097.json) |
 | 11/29 09:38 | **CVE-2026-138096**<br>weison-tech yii2-cms 1.0.2 以前(管理者自動ログイン Cookie) | 管理者の自動ログイン用 Cookie の認証処理に不備があり、遠隔の攻撃者が管理者になりすまして管理画面に入るおそれがあります。修正版の提供状況を確認し、提供までは管理画面への外部アクセスを制限し、Cookie 検証用の鍵を推測困難な値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138096 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138096.json) |
 | 11/29 09:38 | **CVE-2026-138093**<br>alexander-torosh yona-cms 0.5.0 以前(管理画面ログイン) | 管理画面ログイン処理(IndexController の loginAction)に SQL インジェクションがあり、遠隔の攻撃者が認証なしでデータベースを不正に操作するおそれがあります。修正版の提供状況を確認し、提供までは管理画面を外部から到達できないようにしてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138093 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138093.json) |
 | 11/29 08:38 | **CVE-2026-138091**<br>Tenda AC10U ファームウェア 15.03.06.48(Web UI の /goform/telnet) | Web UI の telnet 有効化機能に認証がなく、遠隔の攻撃者が telnet を有効にして機器を乗っ取るおそれがあります。攻撃コードが公開済みのため、修正版の提供状況を確認し、提供までは管理画面を外部から到達できないようにしてください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138091.json) |
