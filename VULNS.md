@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 08:38(日本時間)
-- 登録: 5937 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 09:38(日本時間)
+- 登録: 5939 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 09:38 | **CVE-2026-138096**<br>weison-tech yii2-cms 1.0.2 以前(管理者自動ログイン Cookie) | 管理者の自動ログイン用 Cookie の認証処理に不備があり、遠隔の攻撃者が管理者になりすまして管理画面に入るおそれがあります。修正版の提供状況を確認し、提供までは管理画面への外部アクセスを制限し、Cookie 検証用の鍵を推測困難な値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138096 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138096.json) |
+| 11/29 09:38 | **CVE-2026-138093**<br>alexander-torosh yona-cms 0.5.0 以前(管理画面ログイン) | 管理画面ログイン処理(IndexController の loginAction)に SQL インジェクションがあり、遠隔の攻撃者が認証なしでデータベースを不正に操作するおそれがあります。修正版の提供状況を確認し、提供までは管理画面を外部から到達できないようにしてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138093 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138093.json) |
 | 11/29 08:38 | **CVE-2026-138091**<br>Tenda AC10U ファームウェア 15.03.06.48(Web UI の /goform/telnet) | Web UI の telnet 有効化機能に認証がなく、遠隔の攻撃者が telnet を有効にして機器を乗っ取るおそれがあります。攻撃コードが公開済みのため、修正版の提供状況を確認し、提供までは管理画面を外部から到達できないようにしてください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138091.json) |
 | 11/29 08:38 | **CVE-2026-138090**<br>Tenda AC10U ファームウェア 15.03.06.48(ATE サービス) | ATE サービスの ate_ifconfig_set 処理に OS コマンドインジェクションがあり、遠隔の攻撃者が認証なしで任意のコマンドを実行するおそれがあります。攻撃コードが公開済みのため、修正版の提供状況を確認し、提供までは管理画面や ATE サービスを外部から到達できないようにしてください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138090 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138090.json) |
 | 11/29 07:37 | **CVE-2026-138087**<br>linhaojun857 aurora(コミット 07e9524 まで、JWT トークン機能) | 本番用設定ファイルに JWT 署名用の秘密鍵が固定で埋め込まれており、遠隔の攻撃者がトークンを偽造して認証を回避するおそれがあります。修正版は未提供のため、独自の秘密鍵へ差し替えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138087 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138087.json) |
