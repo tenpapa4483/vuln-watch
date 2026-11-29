@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 20:38(日本時間)
-- 登録: 5962 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 21:38(日本時間)
+- 登録: 5963 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 21:38 | **CVE-2026-138223**<br>David-Crty Databasement 1.7.12 以前(Toast 通知ヘルパー) | 通知表示処理のテンプレートインジェクションにより、認証なしでリモートから任意の PHP コードを実行され、管理対象DBの認証情報やバックアップを盗まれるおそれがあります。速やかに修正版(アドバイザリの推奨は 1.7.14 以降)へ更新してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138223 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138223.json)<br>[GHSA-76f6-wp5v-23c2 (Databasement セキュリティアドバイザリ)](https://github.com/David-Crty/databasement/security/advisories/GHSA-76f6-wp5v-23c2) |
 | 11/29 20:38 | **CVE-2026-138219**<br>itsourcecode Stock Management System 1.0(ログイン画面 index.php) | ログイン画面のユーザー名の処理に不備があり、リモートから SQL インジェクションで認証回避やデータの窃取・改ざんをされるおそれがあります。攻撃手法が公開されているため、外部からのアクセスを制限し、修正版が出るまで利用を控えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138219.json) |
 | 11/29 20:38 | **CVE-2026-138218**<br>itsourcecode Stock Management System 1.0(/orders.php?o=editOrd) | 受注編集ページのパラメーター i の処理に不備があり、リモートから SQL インジェクションでデータベースを不正に読み書きされるおそれがあります。攻撃手法が公開されているため、外部からのアクセスを制限し、修正版が出るまで利用を控えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138218.json) |
 | 11/29 18:38 | **CVE-2026-5418**<br>Appsmith 1.97 以前 | ダッシュボードの接続先ホスト制限の処理に不備があり、サーバー側リクエストフォージェリ(SSRF)で内部ネットワークへ不正にアクセスされるおそれがあります。攻撃手法が公開されているため、1.99 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-5418 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/5xxx/CVE-2026-5418.json) |
