@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 17:38(日本時間)
-- 登録: 5959 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 18:38(日本時間)
+- 登録: 5960 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 18:38 | **CVE-2026-5418**<br>Appsmith 1.97 以前 | ダッシュボードの接続先ホスト制限の処理に不備があり、サーバー側リクエストフォージェリ(SSRF)で内部ネットワークへ不正にアクセスされるおそれがあります。攻撃手法が公開されているため、1.99 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-5418 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/5xxx/CVE-2026-5418.json) |
 | 11/29 16:38 | **CVE-2026-138202**<br>Marmotedu iam 1.6.3 以前(iam-apiserver) | iam-apiserver の JWT 署名鍵が設定ファイルに固定値でハードコードされており、攻撃者がトークンを偽造して認証を回避するおそれがあります。開発元の修正は未提供のため、jwt.key を独自の強固な値に変更し、外部からの API アクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138202 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138202.json) |
 | 11/29 16:38 | **CVE-2026-138201**<br>D-Link DIR-629 1.03.B01_CN(NTP 時刻サービス) | NTP サーバー設定の処理に OS コマンドインジェクションの欠陥があり、リモートから任意のコマンドを実行されるおそれがあります。攻撃手法は公開済みのため、D-Link の情報を確認し、修正がなければ機器の置き換えや管理画面への外部アクセス遮断を行ってください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138201 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138201.json) |
 | 11/29 15:38 | **CVE-2026-138346**<br>Y Soft SAFEQ Cloud PC Client for Windows/macOS 2026.09.03.4 未満 | 組織内の端末に既にアクセスできる攻撃者が、条件次第で同じ組織内の別端末に保存された印刷ジョブなどのファイルにアクセスできるおそれがあります。2026.09.03.4 以降へ更新してください。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-138346 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138346.json) |
