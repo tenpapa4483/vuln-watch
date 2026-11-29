@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 10:37(日本時間)
-- 登録: 5944 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 11:38(日本時間)
+- 登録: 5946 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 11:38 | **CVE-2026-138105**<br>magic-api 2.2.2(データソース JDBC テスト エンドポイント) | /magic/web/datasource/jdbc/test の driverClassName 引数の扱いに不備があり、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、当該エンドポイントへのアクセスを制限し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138105 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138105.json) |
+| 11/29 11:38 | **CVE-2026-138103**<br>magic-api 2.2.0〜2.2.2(magic-api-core リソース保存API) | リソース保存API(MagicResourceController の saveFile)の処理不備により、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、管理画面・APIへのアクセスを信頼できるネットワークに限定し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138103 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138103.json) |
 | 11/29 10:37 | **CVE-2026-138102**<br>D-Link DIR-620S ファームウェア 4.0.2(診断機能) | 診断機能(/usr/sbin/anweb)の引数処理に OS コマンドインジェクションがあり、遠隔の攻撃者がルーター上で任意のコマンドを実行するおそれがあります。攻撃手法が公開されているため、D-Link のサポート状況を確認し、管理画面を外部に公開しない、またはサポート中の機種へ置き換えてください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138102 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138102.json) |
 | 11/29 10:37 | **CVE-2026-138100**<br>MassGen 0.1.97 以前(ファイルシステム管理) | ファイルシステム管理機能(_filesystem_manager.py の初期化処理)の保護機構に不備があり、遠隔の攻撃者に想定外のファイル操作を許すおそれがあります。攻撃手法が公開されているため、修正版の提供状況を確認し、信頼できない入力での利用を控えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138100 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138100.json) |
 | 11/29 10:37 | **CVE-2026-138099**<br>Tenda AC10U ファームウェア 1.18.6(ATE サービス) | ATE サービスの readUsb 関数に境界外書き込みがあり、遠隔からの攻撃でルーターが停止したり任意のコードが実行されたりするおそれがあります。攻撃手法が公開されているため、更新ファームウェアの有無を確認し、ATE サービスへの外部からの到達を遮断してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138099 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138099.json) |
