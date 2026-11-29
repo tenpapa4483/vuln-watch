@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 14:37(日本時間)
-- 登録: 5953 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 15:38(日本時間)
+- 登録: 5957 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 15:38 | **CVE-2026-138346**<br>Y Soft SAFEQ Cloud PC Client for Windows/macOS 2026.09.03.4 未満 | 組織内の端末に既にアクセスできる攻撃者が、条件次第で同じ組織内の別端末に保存された印刷ジョブなどのファイルにアクセスできるおそれがあります。2026.09.03.4 以降へ更新してください。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-138346 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138346.json) |
+| 11/29 15:38 | **CVE-2026-138345**<br>Y Soft SAFEQ Cloud PC Client for Windows 2026.09.03.4 未満 | /USESERVICEACCOUNT や /RESETCONFIG を付けて導入すると、C:\ProgramData 配下のデータフォルダーが全ローカルユーザーに読み書き可能となり、共有端末で他人の印刷ジョブや設定、更新ファイルを読まれたり改ざんされたりするおそれがあります。2026.09.03.4 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-138345 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138345.json) |
+| 11/29 15:38 | **CVE-2026-138200**<br>D-Link DIR-629 1.03.B01 | hedwig.cgiの処理にコードインジェクションの欠陥があり、リモートから不正なコードを実行されるおそれがあります。攻撃手法は公開済みのため、D-Linkの情報を確認し、修正がなければ機器の置き換えや外部からのアクセス遮断を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138200 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138200.json) |
+| 11/29 15:38 | **CVE-2026-138199**<br>D-Link DIR-629 1.03.B01 CN | DHCPサーバー処理(dhcpserver.php)のdomain引数でOSコマンドインジェクションが起き、リモートから任意のコマンドを実行されるおそれがあります。攻撃手法は公開済みのため、D-Linkの情報を確認し、修正がなければ機器の置き換えや外部からのアクセス遮断を行ってください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138199 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138199.json) |
 | 11/29 14:37 | **CVE-2026-138166**<br>wxiaoqi Spring-Cloud-Platform 3.0 以前 | JWT認証で使うRSA鍵の生成元(rsa-secret)が設定ファイルに固定値で埋め込まれているため、リモートからトークンを偽造されるおそれがあります。開発元の修正はまだないため、固定値を独自の秘密値に差し替え、鍵を作り直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138166.json) |
 | 11/29 13:38 | **CVE-2026-138341**<br>KDE Smb4K 4.0.7 未満 | マウントヘルパーが SMB 2.1 より前(SMBv1 など)のプロトコルでの共有マウントを許してしまい、CVE-2025-66003 の修正が不完全でした。4.0.7 以降(できれば 4.0.8 以降)へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-138341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138341.json) |
 | 11/29 13:38 | **CVE-2026-138165**<br>D-Link R15 1.22 以前 | アップロード処理(/flupl/nodered)の filename 引数で OS コマンドインジェクションが可能で、リモートから任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。ベンダーの修正情報を確認し、管理画面を外部に公開しないなどの緩和策を取ってください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138165.json) |
