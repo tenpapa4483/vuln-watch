@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 22:38(日本時間)
-- 登録: 5971 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 23:37(日本時間)
+- 登録: 5973 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 23:37 | **CVE-2026-138279**<br>D-Link DIR-X1860Z 1.0.7.260821.161908(/www/cgi-bin/telnet) | telnet 用 CGI のパラメータ処理に不備があり、リモートから OS コマンドを注入されて機器を乗っ取られるおそれがあります。攻撃手法が公開されているため、管理画面へのアクセスを制限し、ベンダーの修正情報を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138279 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138279.json) |
+| 11/29 23:37 | **CVE-2026-138278**<br>D-Link DIR-X1860Z 1.0.7.260821.161908(routerd liblubus.so hexString2bin) | ルーターの routerd が key_index 値を処理する際にスタックバッファオーバーフローが起こり、リモートから任意コード実行や機器停止を招くおそれがあります。攻撃手法が公開されているため、管理インターフェースを外部に公開せず、ベンダーの更新情報を確認して対処してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138278 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138278.json) |
 | 11/29 22:38 | **CVE-2026-138378**<br>react-native-pure-jwt 3.1.1 未満(Android) | JWT の検証でアルゴリズムが固定されておらず、署名なし(alg none)のトークンを正規のものとして受け入れ、ID や権限を偽装されるおそれがあります。3.1.1 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-138378 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138378.json) |
 | 11/29 22:38 | **CVE-2026-138377**<br>AsyncSSH 1.13.1〜2.24.1(known_client_hosts の X.509 証明書検証) | ホストベース認証の失敗をきっかけにホスト用 CA 証明書がユーザー認証の信頼先にも加わり、その CA で発行された証明書で他のユーザーとして認証されるおそれがあります。AsyncSSH を 2.24.2 以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-138377 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138377.json)<br>[GHSA-4hgp-7gmx-wvfg (AsyncSSH セキュリティアドバイザリ)](https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg) |
 | 11/29 22:38 | **CVE-2026-138376**<br>AsyncSSH 1.13.1〜2.24.1(ホストベース認証、trust_client_host 有効時) | ホストベース認証で信頼済みホスト鍵が同一接続内で引き継がれるため、ある既知ホストの鍵を持つ攻撃者が別ホストからのみ許可されたユーザーとしてログインできるおそれがあります。AsyncSSH を 2.24.2 以降へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-138376 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138376.json)<br>[GHSA-4hgp-7gmx-wvfg (AsyncSSH セキュリティアドバイザリ)](https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg) |
