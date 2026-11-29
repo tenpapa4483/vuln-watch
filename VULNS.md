@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 06:37(日本時間)
-- 登録: 5994 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 07:37(日本時間)
+- 登録: 5995 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 07:37 | **CVE-2026-88373**<br>libde265(コミット 4d45a6b 時点、修正コミット f8d3249 より前) | 長さ0のNALユニットを処理するとNULLバッファがmemcpyに渡される不具合があり、細工したHEVC/H.265データでプロセスが異常終了しサービス妨害を起こすおそれがあります。修正コミットを含むlibde265へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-88373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/88xxx/CVE-2026-88373.json) |
 | 11/30 06:37 | **CVE-2026-130477**<br>Zephyr RTOS 1.12.0 以降(動的スレッド/スタック、ユーザーモード有効時) | 動的に確保したスレッドやスタックが実行中に解放される use-after-free があり、ユーザースレッドからカーネルメモリ破壊や権限昇格を招くおそれがあります。修正版は未公開のため、動的オブジェクトの利用を制限し、修正のリリースを待って適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-130477 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130477.json)<br>[Zephyr Security Advisory GHSA-624h-x2xx-2h3w](https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w) |
 | 11/30 06:37 | **CVE-2026-105415**<br>Zephyr RTOS 4.4.x(ESP32 MCPWM PWM ドライバ、CONFIG_USERSPACE 有効時) | PWMドライバがチャネル番号を検証せず配列外に書き込むため、ESP32-C6 などで非特権スレッドがカーネルメモリやレジスタを書き換え、停止や権限昇格につながるおそれがあります。4.5.0 以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-105415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105415.json) |
 | 11/30 06:37 | **CVE-2026-104378**<br>Zephyr RTOS 4.1.0〜4.3.1、4.4.x(DesignWare I3C ドライバ) | I3C ドライバが直接CCCの対象数を検証せず配列外に書き込むため、デバイスへのアクセス権を持つ非特権スレッドがカーネルメモリを破壊し、権限昇格やサービス停止を起こすおそれがあります。修正版(4.3.2 / 4.5.0)へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-104378 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104378.json) |
