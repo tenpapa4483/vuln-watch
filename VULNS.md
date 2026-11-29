@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 12:37(日本時間)
-- 登録: 5947 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 13:38(日本時間)
+- 登録: 5952 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 13:38 | **CVE-2026-138341**<br>KDE Smb4K 4.0.7 未満 | マウントヘルパーが SMB 2.1 より前(SMBv1 など)のプロトコルでの共有マウントを許してしまい、CVE-2025-66003 の修正が不完全でした。4.0.7 以降(できれば 4.0.8 以降)へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-138341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138341.json) |
+| 11/29 13:38 | **CVE-2026-138165**<br>D-Link R15 1.22 以前 | アップロード処理(/flupl/nodered)の filename 引数で OS コマンドインジェクションが可能で、リモートから任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。ベンダーの修正情報を確認し、管理画面を外部に公開しないなどの緩和策を取ってください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138165.json) |
+| 11/29 13:38 | **CVE-2026-138113**<br>metadist synaplan 5.6.6 以前 | Legacy API の WordPress 互換エンドポイントで user_id の認証が欠けており、他ユーザーになりすまして操作されるおそれがあります。5.6.7 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138113 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138113.json) |
+| 11/29 13:38 | **CVE-2026-138112**<br>metadist synaplan 5.6.6 以前 | Legacy API の createApiKey に認可チェックがなく、リモートから不正に API キーを作成されるおそれがあります。5.6.7 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138112 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138112.json) |
+| 11/29 13:38 | **CVE-2026-138111**<br>Armur-Ai Pentest-Swarm-AI 0.3.7 以前 | Exploit Executor の executeWithVars に認可不備があり、リモートから権限なく処理を実行されるおそれがあります。公開済みの修正パッチ(d978…)を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138111 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138111.json) |
 | 11/29 12:37 | **CVE-2026-138109**<br>davenardella snap7 1.4.0〜1.4.3(S7 Server WriteVar 処理) | snap7 の S7 サーバーが WriteVar 要求の ItemsCount を検証せずスタックバッファオーバーフローを起こすため、遠隔から細工した要求でクラッシュや任意コード実行につながるおそれがあり、攻撃コードも公開されています。修正の取り込み(PR #44)または版の更新を行い、S7 サーバーを信頼できないネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138109 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138109.json) |
 | 11/29 11:38 | **CVE-2026-138105**<br>magic-api 2.2.2(データソース JDBC テスト エンドポイント) | /magic/web/datasource/jdbc/test の driverClassName 引数の扱いに不備があり、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、当該エンドポイントへのアクセスを制限し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138105 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138105.json) |
 | 11/29 11:38 | **CVE-2026-138103**<br>magic-api 2.2.0〜2.2.2(magic-api-core リソース保存API) | リソース保存API(MagicResourceController の saveFile)の処理不備により、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、管理画面・APIへのアクセスを信頼できるネットワークに限定し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138103 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138103.json) |
