@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 11:38(日本時間)
-- 登録: 5946 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 12:37(日本時間)
+- 登録: 5947 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 12:37 | **CVE-2026-138109**<br>davenardella snap7 1.4.0〜1.4.3(S7 Server WriteVar 処理) | snap7 の S7 サーバーが WriteVar 要求の ItemsCount を検証せずスタックバッファオーバーフローを起こすため、遠隔から細工した要求でクラッシュや任意コード実行につながるおそれがあり、攻撃コードも公開されています。修正の取り込み(PR #44)または版の更新を行い、S7 サーバーを信頼できないネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138109 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138109.json) |
 | 11/29 11:38 | **CVE-2026-138105**<br>magic-api 2.2.2(データソース JDBC テスト エンドポイント) | /magic/web/datasource/jdbc/test の driverClassName 引数の扱いに不備があり、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、当該エンドポイントへのアクセスを制限し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138105 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138105.json) |
 | 11/29 11:38 | **CVE-2026-138103**<br>magic-api 2.2.0〜2.2.2(magic-api-core リソース保存API) | リソース保存API(MagicResourceController の saveFile)の処理不備により、遠隔からコードを注入して実行される可能性があり、攻撃手法も公開されています。修正版は未提供のため、管理画面・APIへのアクセスを信頼できるネットワークに限定し、開発元の対応を注視してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138103 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138103.json) |
 | 11/29 10:37 | **CVE-2026-138102**<br>D-Link DIR-620S ファームウェア 4.0.2(診断機能) | 診断機能(/usr/sbin/anweb)の引数処理に OS コマンドインジェクションがあり、遠隔の攻撃者がルーター上で任意のコマンドを実行するおそれがあります。攻撃手法が公開されているため、D-Link のサポート状況を確認し、管理画面を外部に公開しない、またはサポート中の機種へ置き換えてください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138102 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138102.json) |
