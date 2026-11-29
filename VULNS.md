@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/29 13:38(日本時間)
-- 登録: 5952 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/29 14:37(日本時間)
+- 登録: 5953 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/29 14:37 | **CVE-2026-138166**<br>wxiaoqi Spring-Cloud-Platform 3.0 以前 | JWT認証で使うRSA鍵の生成元(rsa-secret)が設定ファイルに固定値で埋め込まれているため、リモートからトークンを偽造されるおそれがあります。開発元の修正はまだないため、固定値を独自の秘密値に差し替え、鍵を作り直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138166.json) |
 | 11/29 13:38 | **CVE-2026-138341**<br>KDE Smb4K 4.0.7 未満 | マウントヘルパーが SMB 2.1 より前(SMBv1 など)のプロトコルでの共有マウントを許してしまい、CVE-2025-66003 の修正が不完全でした。4.0.7 以降(できれば 4.0.8 以降)へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-138341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138341.json) |
 | 11/29 13:38 | **CVE-2026-138165**<br>D-Link R15 1.22 以前 | アップロード処理(/flupl/nodered)の filename 引数で OS コマンドインジェクションが可能で、リモートから任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。ベンダーの修正情報を確認し、管理画面を外部に公開しないなどの緩和策を取ってください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138165.json) |
 | 11/29 13:38 | **CVE-2026-138113**<br>metadist synaplan 5.6.6 以前 | Legacy API の WordPress 互換エンドポイントで user_id の認証が欠けており、他ユーザーになりすまして操作されるおそれがあります。5.6.7 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138113 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138113.json) |
