@@ -2,12 +2,24 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 21:38(日本時間)
-- 登録: 6074 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 23:38(日本時間)
+- 登録: 6086 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 23:38 | **CVE-2026-138781**<br>GIMP(file-psd プラグイン、RHEL 同梱版を含む) | 細工されたPSDファイルを開くと境界外読み取りが起き、クラッシュや任意コード実行のおそれがあります。修正版への更新まで信頼できないPSDファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138781 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138781.json) |
+| 11/30 23:38 | **CVE-2026-138700**<br>sstp-client 1.0.20 以前 | SSTPサーバーからのHTTP応答ヘッダー処理でスタックバッファオーバーフローがあり、悪意あるサーバーへの接続でクライアントがクラッシュし、条件次第でコード実行の可能性があります。修正コミットを含む版への更新や信頼できるサーバーのみへの接続を推奨します。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138700.json) |
+| 11/30 23:38 | **CVE-2026-138424**<br>TOTOLINK N350RT 9.3.5u.6466/9.3.5u.6468 | Web管理画面の cstecgi.cgi に認証の欠如があり、遠隔から認証なしで管理機能を操作されるおそれがあり、攻撃手法も公開済みです。管理画面を外部に公開せず、ベンダーの修正情報を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138424 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138424.json) |
+| 11/30 23:38 | **CVE-2026-137903**<br>Yirmibeş MY ERP 1.204 未満 | SQLインジェクションにより、認証済みユーザーがOSコマンド実行に至るおそれがあります。1.204 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-137903 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137903.json) |
+| 11/30 23:38 | **CVE-2026-129973**<br>Rapid7 Velociraptor 0.77.4 未満 | ファイルアクセスのサンドボックス制限がディレクトリトラバーサルで回避され、権限を持つユーザーが許可外の任意ディレクトリを読み書きできます。0.77.4 以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-129973 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129973.json) |
+| 11/30 23:38 | **CVE-2026-119226**<br>Reprise License Manager 18.1 未満 | 認証なしで設定ファイル rlm.opt を書き換えられ、ログ指定を通じて任意パスのファイル作成や既存ファイルの切り詰めが可能です。18.1 以降へ更新し、ライセンスポートへのアクセスを制限してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-119226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119226.json) |
+| 11/30 23:38 | **CVE-2026-119225**<br>Reprise License Manager 18.1 未満 | バイナリプロトコル処理の NULL ポインタ参照により、認証なしの1回の細工通信でライセンスサーバーを停止させられます。18.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-119225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119225.json) |
+| 11/30 23:38 | **CVE-2026-119224**<br>Reprise License Manager 16.0 未満 | 組み込みWebサーバーの Cookie 処理にスタックバッファオーバーフローがあり、認証前に遠隔からサービス停止や任意コード実行を起こされるおそれがあります。最新版へ更新し、管理画面を外部に公開しないでください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-119224 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119224.json) |
+| 11/30 23:38 | **CVE-2026-119223**<br>Reprise RLM SDK 18.1 未満で作られたベンダーライセンスデーモン | 細工したリクエストで認証なしにライセンスデーモンを異常終了させ、サービス停止を起こせます。RLM 18.1 以降で作られた版への更新をソフトウェア提供元に確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-119223 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119223.json) |
+| 11/30 23:38 | **CVE-2026-103272**<br>Ghost 2.10.0〜6.63.0 未満 | Content API の応答の違いから、認証なしでスタッフの列挙や情報の取得が可能です。6.63.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-103272 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103272.json) |
+| 11/30 23:38 | **CVE-2026-103268**<br>Ghost 1.0.0〜6.62.0 未満 | 停止(サスペンド)されたスタッフアカウントが、パスワードリセット機能を使って自力で元の権限のまま復活できてしまいます。6.62.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-103268 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103268.json) |
+| 11/30 23:38 | **CVE-2026-103266**<br>Ghost 5.2.0〜6.62.0 未満 | 認証なしで Stripe Checkout の処理を悪用され、既存会員への有料購読の付与や名前の改ざん、ニュースレターへのコンテンツ挿入(HTMLインジェクション/XSS)が起こりえます。6.62.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-103266 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103266.json) |
 | 11/30 21:38 | **CVE-2026-98364**<br>Linux カーネル 2.6.25 以降(xfrm、6.18.66/7.2.8 等で修正) | IPsec(xfrm)のバンドル作成時にネットワークデバイスの参照を保持しておらず、解放済みメモリ使用が起きるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-98364 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98364.json) |
 | 11/30 21:38 | **CVE-2026-90237**<br>Linux カーネル 5.3 以降(netfilter nft_ct、6.12.120/6.18.66 等で修正) | nft_ctのカスタムexpectation処理で古いエントリが残り、メモリ破壊からローカル権限昇格につながるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-90237 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90237.json) |
 | 11/30 21:38 | **CVE-2026-80580**<br>Linux カーネル 2.6.12 以降(fbdev、6.18.66/7.1.10 等で修正) | fbdevのmode sysfs出力でバッファ境界を超えて書き込む不具合があり、ローカルユーザーがメモリ破壊を起こせるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-80580 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80580.json) |
