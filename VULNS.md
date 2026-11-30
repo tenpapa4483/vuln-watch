@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 19:37(日本時間)
-- 登録: 6054 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 20:38(日本時間)
+- 登録: 6063 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 20:38 | **CVE-2026-81068**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 証明書の検証が不適切で、サービス妨害や情報漏えいにつながるおそれがあります。5.36.00.16 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-81068 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81068.json) |
+| 11/30 20:38 | **CVE-2026-81066**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | SQLインジェクションがあり、認証なしのローカル攻撃者によってスクリプトを注入されるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-81066 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81066.json) |
+| 11/30 20:38 | **CVE-2026-138417**<br>Tenda AX9 22.03.01.46(/goform/setMacFilterCfg) | Web管理画面のMACフィルタ設定で macFilterType 引数を介したOSコマンドインジェクションがあり、遠隔から機器を乗っ取られるおそれがあります(実証コード公開済み)。修正版の情報がないため、管理画面への外部アクセスを遮断し、機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138417.json) |
+| 11/30 20:38 | **CVE-2026-138416**<br>D-Link R15 1.22.01(DHMAPI /bin/httpd) | DHMAPI の機器設定処理で TZLocation 引数を介したOSコマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります(実証コード公開済み)。ベンダーの修正情報を確認し、管理画面を外部に公開しないでください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138416 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138416.json) |
+| 11/30 20:38 | **CVE-2026-126634**<br>Apache Unomi 1.5.2〜3.1.0 未満、4.0.0-rc1〜4.0.0 未満 | 禁止すべき入力の判定が不完全で、制限をすり抜けた入力により不正な処理が行われるおそれがあります。3.1.0 または 4.0.0 へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-126634 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126634.json) |
+| 11/30 20:38 | **CVE-2026-126628**<br>Apache Unomi 2.0.0〜3.1.0 未満、4.0.0-rc1〜4.0.0 未満(GraphQL有効時) | GraphQL を有効にした環境で重要な機能に認証がなく、第三者が不正に操作できるおそれがあります。3.1.0 または 4.0.0 へ更新し、不要なら GraphQL を無効のままにしてください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-126628 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126628.json) |
+| 11/30 20:38 | **CVE-2026-115406**<br>MBS UBR-01/02/03 1.0.0.0〜6.1.0.5 未満 | bacrouter サービスのBACnet NPDU解析に範囲外読み取りがあり、UDP 47808番宛ての細工した短いパケット1つで認証なしにBACnetルーティングをサービス不能にされるおそれがあります。6.1.0.5 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-115406 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115406.json) |
+| 11/30 20:38 | **CVE-2026-115405**<br>MBS UBR-01/02/03 1.0.0.0〜6.1.0.5 未満 | bacrouter サービスのBACnet NPDU解析に範囲外読み取りがあり、認証なしの細工したネットワーク層メッセージでBACnetルーティングを停止させられるおそれがあります。6.1.0.5 以降へ更新し、BACnetポートへのアクセスを制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-115405 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115405.json) |
+| 11/30 20:38 | **CVE-2026-115404**<br>MBS UBR-01/02/03 1.0.0.0〜6.1.0.5 未満 | 復元機能(ubr_restore)のファイル名処理にOSコマンドインジェクションがあり、管理者権限を持つ攻撃者がroot権限で任意のコマンドを実行して機器を完全に掌握できるおそれがあります。6.1.0.5 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-115404 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115404.json) |
 | 11/30 19:37 | **CVE-2026-81062**<br>Dell Secure Connect Gateway - Virtual Edition(5.36.00.16 より前) | SQL インジェクションの不備により、認証されていないローカル攻撃者に不正なコマンドやスクリプトを注入されるおそれがあります。5.36.00.16 以降へ更新し、機器へのローカルアクセスを制限してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81062 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81062.json) |
 | 11/30 19:37 | **CVE-2026-81060**<br>Dell Secure Connect Gateway - Virtual Edition(5.36.00.16 より前) | パストラバーサルの不備により、低権限のローカル攻撃者に本来アクセスできないファイルシステム上の領域へアクセスされるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81060 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81060.json) |
 | 11/30 19:37 | **CVE-2026-127054**<br>Informatica Multidomain MDM(現行バージョン) | REST インターフェースの XML 解析に外部実体参照(XXE)の不備があり、認証済みの攻撃者にサーバー側リクエスト(SSRF)を行わせたり、ローカルファイルの情報を推測されたりするおそれがあります。ベンダーの修正情報を確認して適用し、REST API へのアクセスを信頼できる利用者に限定してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-127054 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127054.json) |
