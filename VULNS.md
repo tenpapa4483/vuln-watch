@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 15:38(日本時間)
-- 登録: 6016 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 16:38(日本時間)
+- 登録: 6025 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 16:38 | **CVE-2026-91107**<br>OS4ED openSIS Classic 9.3 | 認可チェックの不備(IDOR)により、教員権限のユーザーが他の職員アカウントのパスワードを再設定して乗っ取れるおそれがあります。修正コミットを適用した版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-91107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91107.json) |
+| 11/30 16:38 | **CVE-2026-138651**<br>ChanGate Property Management System 1.4 以前 | 別箇所のSQLインジェクションにより、認証済みの攻撃者がデータベースの内容を読み取り・改ざん・削除できるおそれがあります。ベンダーの修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138651 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138651.json) |
+| 11/30 16:38 | **CVE-2026-138650**<br>ChanGate Property Management System 1.4 以前 | SQLインジェクションにより、認証済みの攻撃者がデータベースの内容を読み取り・改ざん・削除できるおそれがあります。ベンダーの修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138650 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138650.json) |
+| 11/30 16:38 | **CVE-2026-138397**<br>anshikasharma09 Blood-Bank-Management-System 1.0 | 病院登録機能(hospitalReg.php)の hemail パラメータにSQLインジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開済みで修正版はないため、利用停止などを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138397 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138397.json) |
+| 11/30 16:38 | **CVE-2026-138396**<br>Black-Coffe easy-php-cms(コミット 4ca1f76 / acbb257 時点、ローリングリリース) | db.php の selectOne で mail パラメータによるSQLインジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開済みで修正版はないため、利用停止などを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138396 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138396.json) |
+| 11/30 16:38 | **CVE-2026-138395**<br>Black-coffe easy-php-cms(コミット 4ca1f76 / acbb257 時点、ローリングリリース) | single.php の post パラメータにSQLインジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開済みのため、修正が入るまで公開を控えるなどの対策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138395 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138395.json) |
+| 11/30 16:38 | **CVE-2026-138394**<br>romzes13 WorkOrderCMS 0.1.0 | deleteWorkorder の ID パラメータにSQLインジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開済みで修正版はないため、利用停止や入力検証の追加を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138394 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138394.json) |
+| 11/30 16:38 | **CVE-2026-138392**<br>Tenda CP3 Pro 27.5.52.101 | /bin/Kylin の OnConfigNetwork 処理にコマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。ベンダーの修正版を確認し、提供されるまで管理インターフェースを外部から遮断してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138392 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138392.json) |
+| 11/30 16:38 | **CVE-2026-115968**<br>WordPress プラグイン Ultimate Member 2.13.1 以前 | 信頼できないデータのデシリアライズによりPHPオブジェクトインジェクションが起こり、条件次第で任意コード実行などにつながるおそれがあります。2.14.0以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-115968 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115968.json) |
 | 11/30 15:38 | **CVE-2026-138391**<br>D-Link DI-8100 16.07.26A1 | Webサーバー(jhttpd)の httpd_do_recv 関数にヒープバッファオーバーフローがあり、認証なしで遠隔から任意コード実行や機器停止を引き起こされるおそれがあります。攻撃手法が公開済みのため、管理画面をインターネットに公開しないようにし、ベンダーの修正ファームウェアや後継機への移行を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138391 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138391.json) |
 | 11/30 14:38 | **CVE-2026-138389**<br>agent0ai agent-zero 2.16 以前 | 認証ミドルウェア(helpers/api.py の requires_auth)に不備があり、認証なしで遠隔から API を操作されるおそれがあります。攻撃手法は公開済みで修正はまだ取り込まれていないため、修正版が出るまで外部ネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138389 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138389.json) |
 | 11/30 13:38 | **CVE-2026-138366**<br>D-Link R18 A1 1.20.B01 | httpd の GetDeviceSettings_put 処理でスタックバッファオーバーフローが起き、認証なしで遠隔から任意コード実行や機器停止を招くおそれがあります。攻撃手法は公開済みのため、修正版の提供状況を確認し、提供されるまで管理画面を外部に公開しないでください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138366 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138366.json) |
