@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 23:38(日本時間)
-- 登録: 6086 件 / 悪用確認あり: 74 件
+- 最終チェック: 12/01 00:37(日本時間)
+- 登録: 6092 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 00:37 | **CVE-2026-91949**<br>FreeRDP サーバー 3.0.0〜3.31.0 未満 | プロトコル交渉の不備により、サーバー側で無効にしている RDSTLS 接続を認証前の攻撃者に確立され、接続方式の制限を回避されるおそれがあります。3.31.0 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-91949 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91949.json) |
+| 12/01 00:37 | **CVE-2026-86470**<br>Apache SkyWalking BanyanDB 0.11.0(0.11.1 未満) | クエリAPIで極端に大きい件数指定を送られるとメモリを使い果たしてプロセスが停止し、認証なしでサービス妨害を受けるおそれがあります。0.11.1 へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-86470 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86470.json) |
+| 12/01 00:37 | **CVE-2026-133637**<br>Apache Struts 2.5.0〜2.5.33、6.0.0〜6.12.0、7.0.0〜7.4.0(Bean Validation プラグイン使用時) | Bean Validation プラグインの検証メッセージに入力値が含まれると、その値が式として評価され、リモートからコードを実行されるおそれがあります。修正版へ更新し、Struts 7 では OGNL 許可リストを有効のままにしてください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133637 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133637.json) |
+| 12/01 00:37 | **CVE-2026-120502**<br>Apache Jena 6.2.0 以前 | 細工した Thrift データを処理すると過大なメモリ確保が起き、サービス停止につながるおそれがあります。6.3.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-120502 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120502.json) |
+| 12/01 00:37 | **CVE-2026-108498**<br>BSK PDF Manager(WordPress プラグイン)3.8.3 以前 | 入力値の無害化が不十分で格納型クロスサイトスクリプティングが起き、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。修正版が出たら更新し、それまでは利用を見直してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-108498 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108498.json) |
+| 12/01 00:37 | **CVE-2026-104463**<br>YesWiki 4.6.7 未満 | 公開フォームの受信口に細工した Follow アクティビティを送られると、サーバーから内部ホストやクラウドのメタデータへリクエストさせられる(SSRF)おそれがあります。4.6.7 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-104463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104463.json) |
 | 11/30 23:38 | **CVE-2026-138781**<br>GIMP(file-psd プラグイン、RHEL 同梱版を含む) | 細工されたPSDファイルを開くと境界外読み取りが起き、クラッシュや任意コード実行のおそれがあります。修正版への更新まで信頼できないPSDファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138781 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138781.json) |
 | 11/30 23:38 | **CVE-2026-138700**<br>sstp-client 1.0.20 以前 | SSTPサーバーからのHTTP応答ヘッダー処理でスタックバッファオーバーフローがあり、悪意あるサーバーへの接続でクライアントがクラッシュし、条件次第でコード実行の可能性があります。修正コミットを含む版への更新や信頼できるサーバーのみへの接続を推奨します。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138700.json) |
 | 11/30 23:38 | **CVE-2026-138424**<br>TOTOLINK N350RT 9.3.5u.6466/9.3.5u.6468 | Web管理画面の cstecgi.cgi に認証の欠如があり、遠隔から認証なしで管理機能を操作されるおそれがあり、攻撃手法も公開済みです。管理画面を外部に公開せず、ベンダーの修正情報を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138424 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138424.json) |
