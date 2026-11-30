@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 07:37(日本時間)
-- 登録: 6205 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 08:38(日本時間)
+- 登録: 6213 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 08:38 | **CVE-2026-90958**<br>FreeIPA(RHEL 6/7/8/10 の ipa パッケージ、AD 信頼/SMB 有効時) | SMB/NTLM 認証の失敗がアカウントロックアウトの回数に数えられず、無制限にパスワードを総当たりされるおそれがあります。修正版へ更新し、SMB への到達元を制限してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-90958 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90958.json) |
+| 12/01 08:38 | **CVE-2026-140281**<br>GPT-SoVITS 20250606v2pro 以前(api.py の /set_model) | 認証なしで任意のモデルファイルを読み込ませられ、細工した pickle の逆シリアル化でサーバー権限のコードを実行されるおそれがあります。API を外部に公開せず、信頼できるモデルファイルだけを置くようにしてください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-140281 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140281.json) |
+| 12/01 08:38 | **CVE-2026-140102**<br>http-proxy-middleware 0.8.0〜2.0.12 / 3.0.11 / 4.2.2 未満(ws: true 使用時) | 対象外パスへの Upgrade 要求後に接続をリセットされると未処理エラーでプロセスが終了し、認証なしでサービス停止させられるおそれがあります。2.0.12 / 3.0.11 / 4.2.2 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-140102 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140102.json) |
+| 12/01 08:38 | **CVE-2026-139863**<br>itsourcecode Stock Management System 1.0(php_action/fetchProductImageUrl.php) | パラメータ i に SQL インジェクションがあり、認証なしでデータベースの閲覧や改ざんをされるおそれがあります。攻撃手法が公開済みのため、利用を停止するか外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-139863 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139863.json) |
+| 12/01 08:38 | **CVE-2026-115422**<br>389 Directory Server(Red Hat Directory Server 11/12/13、RHEL 10 の 389-ds-base) | VLV 検索の件数応答がアクセス制御を経ずに算出されるため、保護された LDAP 属性の値を推測・取得されるおそれがあります。修正版へ更新し、不要な VLV 要求の許可を見直してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-115422 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115422.json) |
+| 12/01 08:38 | **CVE-2026-109159**<br>FreeIPA(RHEL 6/7/8/10 の ipa パッケージ) | エントリ追加権限だけを持つ主体が制約なし委任のサービスプリンシパルを作成でき、そのサービスに認証した利用者の TGT を奪ってなりすますおそれがあります。修正版へ更新し、委任設定のあるサービスを点検してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-109159 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109159.json) |
+| 12/01 08:38 | **CVE-2026-108122**<br>FreeIPA(RHEL 6/7/8/10 の ipa パッケージ、NT ハッシュ生成を無効化した構成) | NT ハッシュ生成の無効時に全ゼロの予測可能な値が保存され、ユーザー名を知る攻撃者がパスワードなしで Samba NTLM 認証を通過し、AD 信頼構成では特権アカウントのなりすましも可能になるおそれがあります。修正版へ更新し、影響アカウントの ipaNTHash を確認してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-108122 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108122.json) |
+| 12/01 08:38 | **CVE-2026-107934**<br>FreeIPA(RHEL 6/7/8/10 の ipa パッケージ) | Kerberos プリンシパル名の前後や重複した空白を正規化せずに一意性を判定するため、登録済みホストなどを制御する攻撃者がドメイン管理者になりすまして権限昇格するおそれがあります。Red Hat の修正版へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-107934 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107934.json) |
 | 12/01 07:37 | **CVE-2026-80186**<br>BlueZ(Red Hat Enterprise Linux 6〜10 ほか) | Bluetooth の電波範囲内から細工した EIR パケットを送られると、探索時にスタックバッファオーバーフローが起き、bluetoothd の停止や任意コード実行のおそれがあります。修正版 BlueZ へ更新し、不要なら Bluetooth を無効にしてください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-80186 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80186.json) |
 | 12/01 07:37 | **CVE-2026-75938**<br>Red Hat OpenShift Container Platform 4(cluster-api-provider-ibmcloud) | PowerVS インスタンスのユーザーデータに強い権限の IBM IAM トークンが埋め込まれ、ワーカー上でコードを実行できる攻撃者にクラウド資源を操作されるおそれがあります。Red Hat の修正を適用し、該当 API キーのローテーションを検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-75938 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/75xxx/CVE-2026-75938.json) |
 | 12/01 07:37 | **CVE-2026-140097**<br>Vite 4.0.0〜6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7 未満、vite-plus 1.5.1 未満 | ネットワークに公開した開発サーバーで、認証なしにローカルファイルを読まれたり任意のコードを実行されたりするおそれがあります。修正版へ更新し、開発サーバーを外部に公開しないでください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-140097 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140097.json) |
