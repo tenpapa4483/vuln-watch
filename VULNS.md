@@ -2,12 +2,23 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 20:38(日本時間)
-- 登録: 6063 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 21:38(日本時間)
+- 登録: 6074 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 21:38 | **CVE-2026-98364**<br>Linux カーネル 2.6.25 以降(xfrm、6.18.66/7.2.8 等で修正) | IPsec(xfrm)のバンドル作成時にネットワークデバイスの参照を保持しておらず、解放済みメモリ使用が起きるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-98364 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98364.json) |
+| 11/30 21:38 | **CVE-2026-90237**<br>Linux カーネル 5.3 以降(netfilter nft_ct、6.12.120/6.18.66 等で修正) | nft_ctのカスタムexpectation処理で古いエントリが残り、メモリ破壊からローカル権限昇格につながるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-90237 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90237.json) |
+| 11/30 21:38 | **CVE-2026-80580**<br>Linux カーネル 2.6.12 以降(fbdev、6.18.66/7.1.10 等で修正) | fbdevのmode sysfs出力でバッファ境界を超えて書き込む不具合があり、ローカルユーザーがメモリ破壊を起こせるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-80580 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80580.json) |
+| 11/30 21:38 | **CVE-2026-80579**<br>Linux カーネル 2.6.12 以降(fbdev、6.18.66/7.1.10 等で修正) | fbdevでビデオモード削除後も古いポインタが残り、sysfs読み出し時に解放済みメモリを参照するおそれがあります。ローカル権限昇格につながる可能性があるため修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-80579 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80579.json) |
+| 11/30 21:38 | **CVE-2026-74260**<br>Linux カーネル 6.16 以降(netfilter nft_dup/nft_fwd、6.18.57/7.1.5 等で修正) | netfilterの転送処理で再帰カウンタの扱いに不備があり、ローカルの攻撃者がカーネルを不安定化・悪用できるおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-74260 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/74xxx/CVE-2026-74260.json) |
+| 11/30 21:38 | **CVE-2026-56477**<br>HCL Telco Observability May-26-V1.2.06.0061 | 管理用エンドポイントの権限チェックが不十分で、低権限のJWTを持つ攻撃者が管理機能にアクセスし権限昇格できるおそれがあります。HCLの修正版を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-56477 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56477.json) |
+| 11/30 21:38 | **CVE-2026-56476**<br>HCL Telco Observability 26-V1.2.06.0061 | JWT検証で署名アルゴリズム none を受け入れてしまい、認証なしの遠隔攻撃者が認証トークンを偽造して不正にアクセスできるおそれがあります。HCLの修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-56476 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56476.json) |
+| 11/30 21:38 | **CVE-2026-53024**<br>Linux カーネル 4.9 以降(greybus raw、6.1.191/6.6.160 等で修正) | greybus rawドライバで切断後の書き込みによる解放済みメモリ使用(UAF)があり、ローカルユーザーがカーネルをクラッシュさせたり権限昇格したりするおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-53024 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/53xxx/CVE-2026-53024.json) |
+| 11/30 21:38 | **CVE-2026-52906**<br>Linux カーネル 6.19〜7.0.4 未満(9p) | 9pファイルシステムのマウント時にアクセスモードのフラグが誤って合成され、意図しない権限でファイルにアクセスされるおそれがあります。修正済みのカーネルへ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-52906 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52906.json) |
+| 11/30 21:38 | **CVE-2026-124802**<br>WordPress プラグイン Dilemma Lite 1.1.1 以前 | 訪問者が投稿した選択肢が無害化されずに表示され、認証なしの攻撃者が管理者に対して格納型XSSを仕掛けられるおそれがあります。修正版が出るまでプラグインの無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-124802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124802.json) |
+| 11/30 21:38 | **CVE-2026-123654**<br>WordPress テーマ Themify Base 1.2.4 以前 | 設定保存・読み出しのAJAX処理に権限チェックがなく、購読者権限のユーザーがサイト設定を書き換えて管理者権限を得るおそれがあります。修正版が出るまで無効化や登録制限を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-123654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123654.json) |
 | 11/30 20:38 | **CVE-2026-81068**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 証明書の検証が不適切で、サービス妨害や情報漏えいにつながるおそれがあります。5.36.00.16 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-81068 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81068.json) |
 | 11/30 20:38 | **CVE-2026-81066**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | SQLインジェクションがあり、認証なしのローカル攻撃者によってスクリプトを注入されるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-81066 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81066.json) |
 | 11/30 20:38 | **CVE-2026-138417**<br>Tenda AX9 22.03.01.46(/goform/setMacFilterCfg) | Web管理画面のMACフィルタ設定で macFilterType 引数を介したOSコマンドインジェクションがあり、遠隔から機器を乗っ取られるおそれがあります(実証コード公開済み)。修正版の情報がないため、管理画面への外部アクセスを遮断し、機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138417.json) |
