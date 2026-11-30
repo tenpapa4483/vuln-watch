@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 08:37(日本時間)
-- 登録: 6001 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 09:37(日本時間)
+- 登録: 6002 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 09:37 | **CVE-2026-138335**<br>cshum imagor 1.9.0〜1.9.12 | ファイルストレージのパス処理にパストラバーサルの不具合があり、遠隔から想定外のファイルにアクセスされるおそれがあります。imagor 1.9.13 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138335 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138335.json) |
 | 11/30 08:37 | **CVE-2026-138546**<br>NTFS-3G 2026.11.23 未満 | 細工した $EA 属性を含むNTFSボリュームを処理するとヒープ領域の範囲外読み取りが起き、メモリ内容の一部が漏れるおそれがあります。NTFS-3G 2026.11.23 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-138546 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138546.json) |
 | 11/30 08:37 | **CVE-2026-138445**<br>Umami 3.5.0 以前 | Reports API のフィルターの prefix 値がそのままSQLに連結されるため、共有トークン保持者や認証済みユーザーが他サイトのデータを読み取り・改ざんできるおそれがあります。修正コミットを含む版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138445 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138445.json) |
 | 11/30 08:37 | **CVE-2026-138444**<br>CHGNet(PyPI: chgnet)0.4.2 以前 | CHGNet.from_file() が weights_only=False で torch.load() を呼ぶため、細工したモデルファイルを読み込むと任意のコードが実行されるおそれがあります。修正コミットを含む版へ更新し、信頼できないモデルファイルを読み込まないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138444 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138444.json) |
