@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 18:37(日本時間)
-- 登録: 6051 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 19:37(日本時間)
+- 登録: 6054 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 19:37 | **CVE-2026-81062**<br>Dell Secure Connect Gateway - Virtual Edition(5.36.00.16 より前) | SQL インジェクションの不備により、認証されていないローカル攻撃者に不正なコマンドやスクリプトを注入されるおそれがあります。5.36.00.16 以降へ更新し、機器へのローカルアクセスを制限してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81062 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81062.json) |
+| 11/30 19:37 | **CVE-2026-81060**<br>Dell Secure Connect Gateway - Virtual Edition(5.36.00.16 より前) | パストラバーサルの不備により、低権限のローカル攻撃者に本来アクセスできないファイルシステム上の領域へアクセスされるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81060 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81060.json) |
+| 11/30 19:37 | **CVE-2026-127054**<br>Informatica Multidomain MDM(現行バージョン) | REST インターフェースの XML 解析に外部実体参照(XXE)の不備があり、認証済みの攻撃者にサーバー側リクエスト(SSRF)を行わせたり、ローカルファイルの情報を推測されたりするおそれがあります。ベンダーの修正情報を確認して適用し、REST API へのアクセスを信頼できる利用者に限定してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-127054 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127054.json) |
 | 11/30 18:37 | **CVE-2026-138407**<br>Beetel 777VR1 ブロードバンドルーター(ファームウェア 01.00.09 / 01.00.09_55) | ルーター管理コンソールの認証不備により、遠隔から認証を回避して管理機能を操作されるおそれがあり、攻撃手法も公開済みです。ベンダーの修正提供は確認されていないため、管理画面を外部から到達できないよう制限し、機器の置き換えも検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-138407 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138407.json) |
 | 11/30 18:37 | **CVE-2026-138402**<br>anshikasharma09 Blood-Bank-Management-System(コミット 39e2aab まで) | deleteit.php の Search パラメータに SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあり、攻撃手法も公開済みです。修正が出るまで公開環境での利用を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138402 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138402.json) |
 | 11/30 18:37 | **CVE-2026-127170**<br>CODESYS Control RTE (SL) / Control RTE for Beckhoff CX SL(V3.5.16.0 以降 V3.5.22.50 未満) | ネットワークスタックのメモリリークにより、認証なしで細工した UDP パケットを送られるとパケットバッファが枯渇し、機器が通信不能になるおそれがあります。V3.5.22.50 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-127170 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127170.json) |
