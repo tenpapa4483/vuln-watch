@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 09:37(日本時間)
-- 登録: 6002 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 10:38(日本時間)
+- 登録: 6006 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 10:38 | **CVE-2026-138357**<br>D-Link DMS-3130 / DXS-3130 1.20.P006 | SSL証明書インポート処理のファイル名パラメータにOSコマンドインジェクションがあり、リモートの攻撃者に任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みのため、管理画面を信頼できるネットワークに限定し、D-Linkの修正情報を確認して更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138357 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138357.json) |
+| 11/30 10:38 | **CVE-2026-138356**<br>D-Link DMS-3130 / DXS-3130 1.20.P006 | ファイルコピー処理(369_copyfile.lua)の引数にOSコマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みのため、管理インターフェースへのアクセスを制限し、ベンダーの修正版が出たら速やかに適用してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138356 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138356.json) |
+| 11/30 10:38 | **CVE-2026-138355**<br>D-Link R95 1.04B04Beta | SOAPハンドラのPPPoE検証機能でユーザー名を通じたOSコマンドインジェクションがあり、リモートの攻撃者にルーターを乗っ取られるおそれがあります。攻撃手法が公開済みのため、WAN側からの管理アクセスを無効にし、ベータ版ファームウェアの利用を避けてD-Linkの対応を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138355 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138355.json) |
+| 11/30 10:38 | **CVE-2026-138354**<br>Tenda AC6 15.03.05.19 | Webサーバーの設定管理処理(GetValue)にスタックバッファオーバーフローがあり、リモートから任意コード実行やサービス停止を起こされるおそれがあります。攻撃手法が公開済みのため、管理画面を外部に公開せず、Tendaの更新ファームウェアを確認して適用してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138354 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138354.json) |
 | 11/30 09:37 | **CVE-2026-138335**<br>cshum imagor 1.9.0〜1.9.12 | ファイルストレージのパス処理にパストラバーサルの不具合があり、遠隔から想定外のファイルにアクセスされるおそれがあります。imagor 1.9.13 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138335 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138335.json) |
 | 11/30 08:37 | **CVE-2026-138546**<br>NTFS-3G 2026.11.23 未満 | 細工した $EA 属性を含むNTFSボリュームを処理するとヒープ領域の範囲外読み取りが起き、メモリ内容の一部が漏れるおそれがあります。NTFS-3G 2026.11.23 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-138546 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138546.json) |
 | 11/30 08:37 | **CVE-2026-138445**<br>Umami 3.5.0 以前 | Reports API のフィルターの prefix 値がそのままSQLに連結されるため、共有トークン保持者や認証済みユーザーが他サイトのデータを読み取り・改ざんできるおそれがあります。修正コミットを含む版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138445 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138445.json) |
