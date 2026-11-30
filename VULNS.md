@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 11/30 13:38(日本時間)
-- 登録: 6014 件 / 悪用確認あり: 74 件
+- 最終チェック: 11/30 14:38(日本時間)
+- 登録: 6015 件 / 悪用確認あり: 74 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 11/30 14:38 | **CVE-2026-138389**<br>agent0ai agent-zero 2.16 以前 | 認証ミドルウェア(helpers/api.py の requires_auth)に不備があり、認証なしで遠隔から API を操作されるおそれがあります。攻撃手法は公開済みで修正はまだ取り込まれていないため、修正版が出るまで外部ネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138389 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138389.json) |
 | 11/30 13:38 | **CVE-2026-138366**<br>D-Link R18 A1 1.20.B01 | httpd の GetDeviceSettings_put 処理でスタックバッファオーバーフローが起き、認証なしで遠隔から任意コード実行や機器停止を招くおそれがあります。攻撃手法は公開済みのため、修正版の提供状況を確認し、提供されるまで管理画面を外部に公開しないでください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138366 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138366.json) |
 | 11/30 13:38 | **CVE-2026-136125**<br>Red Hat OpenShift Container Platform 4 / 5(cluster-ingress-operator、GatewayAPIWithoutOLM 有効時) | ingress-operator 用の ClusterRole に RBAC の escalate・bind 権限などが過剰に付与されており、そのサービスアカウントのトークンを奪われるとクラスタ管理者相当まで権限昇格されるおそれがあります。Red Hat の修正版を適用してください。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-136125 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136125.json) |
 | 11/30 13:38 | **CVE-2026-101295**<br>Red Hat OpenShift Container Platform 4.13〜5(oc-mirror プラグイン) | oc-mirror がオペレーターカタログのイメージ層を展開する際にパスを検証しないため、細工されたイメージで任意の場所にファイルを書き込まれるおそれがあります。Red Hat のエラータ(RHSA)で配布される修正版へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-101295 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/101xxx/CVE-2026-101295.json) |
