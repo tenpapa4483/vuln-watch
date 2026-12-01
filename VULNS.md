@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 17:37(日本時間)
-- 登録: 6466 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 18:38(日本時間)
+- 登録: 6471 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 18:38 | **CVE-2026-140263**<br>TOTOLINK X6000R ファームウェア 9.4.0cu.1640_B20260528 | Webサーバー(shttpd)の cstecgi.cgi に認証の欠如があり、遠隔の第三者が認証なしでルーターの機能を操作できるおそれがあります。攻撃手法が公開されているため、修正版ファームウェアの提供状況を確認し、提供まで管理画面をインターネットに公開しないでください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140263 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140263.json) |
+| 12/01 18:38 | **CVE-2026-140262**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 まで) | パスワード再設定処理(forgetPasswordProcess.php)の email パラメータにSQLインジェクションがあり、遠隔からデータベースの情報を読み取り・改ざんされるおそれがあります。攻撃手法が公開されているため、入力値の検証を追加するか公開を停止してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140262 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140262.json) |
+| 12/01 18:38 | **CVE-2026-140257**<br>Campcodes Online Hotel Reservation System 1.0 | 管理画面の edit_query_room.php に認可の欠如があり、遠隔から部屋タイプや料金を不正に変更されるおそれがあります。攻撃手法が公開されているため、管理画面へのアクセス制限や利用の見直しを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140257 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140257.json) |
+| 12/01 18:38 | **CVE-2026-114224**<br>Teltonika Networks RUTOS 7.08.2〜7.26.0未満(RUT/RUTX/RUTM/RUTC/TRB ほか)、TSWOS | パッケージマネージャー機能にコマンドインジェクションがあり、認証済みの攻撃者がルーター上で任意のOSコマンドを実行できるおそれがあります。RUTOS 7.26.0 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-114224 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/114xxx/CVE-2026-114224.json) |
+| 12/01 18:38 | **CVE-2026-104616**<br>SUSE Rancher Fleet 0.14.0〜0.14.12、0.15.0〜0.15.8、0.16.0〜0.16.3、0.17 | Bundle の downstreamResources で指定された Secret や ConfigMap が権限確認なしに下流クラスターへコピーされ、同じ環境の他テナントの機密情報を取得・悪用されるおそれがあります。修正版の Fleet へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-104616 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104616.json) |
 | 12/01 17:37 | **CVE-2026-94082**<br>WordPress プラグイン Quiz Cat 3.1.1 以前 | 管理者権限を持つ利用者により SQL インジェクション(ブラインド)を行われ、データベースの情報漏えいなどにつながるおそれがあります。修正版へ更新するか、不要ならプラグインを無効化してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-94082](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94082.json) |
 | 12/01 17:37 | **CVE-2026-140256**<br>POS Pharmacy System 1.0(main/deletecustomer.php) | 顧客削除処理に認可チェックがなく、リモートから権限なしで顧客データを削除されるおそれがあります。攻撃方法が公開されているため、利用停止かアクセス制御の追加を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-140256](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140256.json) |
 | 12/01 17:37 | **CVE-2026-140255**<br>code-projects POS Pharmacy System 1.0 | login.php のユーザー名・パスワード入力に SQL インジェクションがあり、認証なしでデータベースを操作されるおそれがあります。攻撃コードが公開されているため、利用を停止するか入力値検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-140255](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140255.json) |
