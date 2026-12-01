@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 16:38(日本時間)
-- 登録: 6459 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 17:37(日本時間)
+- 登録: 6466 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 17:37 | **CVE-2026-94082**<br>WordPress プラグイン Quiz Cat 3.1.1 以前 | 管理者権限を持つ利用者により SQL インジェクション(ブラインド)を行われ、データベースの情報漏えいなどにつながるおそれがあります。修正版へ更新するか、不要ならプラグインを無効化してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-94082](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94082.json) |
+| 12/01 17:37 | **CVE-2026-140256**<br>POS Pharmacy System 1.0(main/deletecustomer.php) | 顧客削除処理に認可チェックがなく、リモートから権限なしで顧客データを削除されるおそれがあります。攻撃方法が公開されているため、利用停止かアクセス制御の追加を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-140256](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140256.json) |
+| 12/01 17:37 | **CVE-2026-140255**<br>code-projects POS Pharmacy System 1.0 | login.php のユーザー名・パスワード入力に SQL インジェクションがあり、認証なしでデータベースを操作されるおそれがあります。攻撃コードが公開されているため、利用を停止するか入力値検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-140255](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140255.json) |
+| 12/01 17:37 | **CVE-2026-129107**<br>Mettler-Toledo SevenExcellence pH メーター(ファームウェア 2.2.1〜4.3.7) | エクスポートされた機器データからハードコードされた認証情報を取り出され、認証なしで管理者権限を奪われるおそれがあります。ベンダーの修正版適用と、機器をネットワーク上で外部から隔離する対策を行ってください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-129107](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129107.json) |
+| 12/01 17:37 | **CVE-2026-125615**<br>Movable Type / Advanced / Premium(9.3.2・9.0.12・8.8.8 より前の各系列) | Movable Type の mt-wizard.cgi に OS コマンドインジェクションがあり、認証なしの細工したリクエストで任意のコマンドを実行されるおそれがあります。9.3.2 / 9.0.12 / 8.8.8 へ更新し、不要な mt-wizard.cgi は削除またはアクセス制限してください。 | 9.8 (緊急)<br>v3.0 | 確認されていない | [CVE Program: CVE-2026-125615](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125615.json) |
+| 12/01 17:37 | **CVE-2026-118964**<br>Frauscher Sensortechnik 102(2.0.0 以上 2.14.1 未満) | ユーザー名に「*」を指定するとユーザー名なしでログインを試行でき、パスワード推測で高権限アカウントを乗っ取られるおそれがあります。2.14.1 以降へ更新し、強固なパスワードとネットワーク制限を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-118964](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118964.json) |
+| 12/01 17:37 | **CVE-2026-110478**<br>Teltonika Networks RUTOS 搭載機器(RUT/RUTX/RUTM/RUTC/TAP 7.13.0〜7.26.0、ATRM・CAP・TRB・OTD・OXA・DAP の一部版) | 細工した SMS メッセージによりリモートから root 権限でコードを実行されるおそれがあります。Teltonika のセキュリティセンターを確認して修正済みファームウェアへ更新し、不要な SMS 機能は無効化してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-110478](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/110xxx/CVE-2026-110478.json) |
 | 12/01 16:38 | **CVE-2026-89611**<br>Linux カーネル ntfs(2.6.12 以降および 7.1〜7.2。6.1.191 / 6.6.160 / 7.2.4 で修正) | NTFS の非常駐属性のオフセット検証が不十分で、細工したMFTレコードによりメモリ破壊が起きるおそれがあります。修正済みの安定版カーネルへ更新し、信頼できないNTFSメディアをマウントしないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-89611 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89611.json) |
 | 12/01 16:38 | **CVE-2026-89610**<br>Linux カーネル ntfs(2.6.12 以降および 7.1〜7.2。6.1.191 / 6.6.160 / 7.2.4 で修正) | NTFS のランがボリューム境界を超えるかを検証しておらず、細工したNTFSイメージでメモリ破壊や権限昇格につながるおそれがあります。修正済みの安定版カーネルへ更新し、信頼できないNTFSメディアをマウントしないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-89610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89610.json) |
 | 12/01 16:38 | **CVE-2026-72210**<br>Linux カーネル ntfs(2.6.12 以降および 7.1。6.1.191 / 6.6.160 / 7.1.5 で修正) | NTFS のマッピングペア解析の境界チェックに1バイトのずれがあり、細工したNTFSイメージで範囲外読み取りが起きるおそれがあります。修正済みの安定版カーネルへ更新し、信頼できないNTFSメディアをマウントしないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-72210 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72210.json) |
