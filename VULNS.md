@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 23:38(日本時間)
-- 登録: 6548 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 00:38(日本時間)
+- 登録: 6558 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 00:38 | **CVE-2026-74249**<br>Apache TinkerPop gremlin-core 3.7.6以前、3.8.0〜3.8.1 | GraphBinaryのデシリアライズで無制限なメモリ事前確保が行われ、サービス妨害攻撃に悪用されるおそれがあります。3.7.7または3.8.2へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-74249 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/74xxx/CVE-2026-74249.json) |
+| 12/02 00:38 | **CVE-2026-34544**<br>OpenEXR 3.2.0〜3.2.7未満、3.3.0〜3.3.9未満、3.4.0〜3.4.8未満 | 細工したB44/B44A形式のEXRファイルのデコードで境界外書き込みが起き、クラッシュやヒープ破壊につながるおそれがあります。3.2.7/3.3.9/3.4.8以降へ更新してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-34544 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/34xxx/CVE-2026-34544.json) |
+| 12/02 00:38 | **CVE-2026-34543**<br>OpenEXR 3.2.0〜3.2.7未満、3.3.0〜3.3.9未満、3.4.0〜3.4.8未満 | 悪意あるEXRファイルを読み込むだけで、ヒープメモリ上の機微な情報がデコード結果に漏えいするおそれがあります。3.2.7/3.3.9/3.4.8以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-34543 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/34xxx/CVE-2026-34543.json) |
+| 12/02 00:38 | **CVE-2026-139890**<br>KunAgent Kun 0.4.0〜0.4.5 | Workflow Hooks機能の認可不備により、リモートから権限のない操作を実行されるおそれがあり、攻撃手法も公開されています。0.4.6へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-139890 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139890.json) |
+| 12/02 00:38 | **CVE-2026-135492**<br>XenForo 2.3.0〜2.3.14未満 | パスキー登録時にパスワード再確認がないため、セッションを奪取した攻撃者が永続的なパスキーを登録し、管理画面を含むアカウントを乗っ取るおそれがあります。2.3.14以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-135492 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135492.json) |
+| 12/02 00:38 | **CVE-2026-135490**<br>XenForo 2.3.0〜2.3.14未満 | オプション権限のみを持つ管理者がトレンドコンテンツの重み設定を介して任意のSQLを実行できるおそれがあります。2.3.14または該当するセキュリティリリースへ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-135490 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135490.json) |
+| 12/02 00:38 | **CVE-2026-134135**<br>Apache TinkerPop gremlin-server 3.7.7未満、3.8.0〜3.8.2未満 | 信頼できないデータのデシリアライズにより、認証済みユーザーが権限昇格や任意コード実行を行えるおそれがあります。3.7.7または3.8.2へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-134135 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134135.json) |
+| 12/02 00:38 | **CVE-2026-109990**<br>WordPressプラグイン Flying Scripts 1.2.4以前 | 未認証の攻撃者がコメント経由で任意のスクリプトを埋め込める格納型XSSがあり、閲覧者のブラウザで実行されるおそれがあります。修正版の提供状況を確認し、未修正なら無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-109990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109990.json) |
+| 12/02 00:38 | **CVE-2026-104017**<br>FasterXML jackson-dataformat-protobuf 2.8.0〜2.18.11、2.19.0〜2.21.7、2.22.0〜2.22.3、3.0.0〜3.2.3 | 細工したProtobufメッセージの長さ指定により約2GBのメモリ確保が発生し、リクエスト処理がクラッシュしてサービス停止に至るおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-104017 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104017.json) |
+| 12/02 00:38 | **CVE-2026-104015**<br>FasterXML jackson-dataformat-avro 2.9.0〜2.18.11、2.19.0〜2.21.7、2.22.0〜2.22.3、3.0.0〜3.2.3 | 細工したわずか数バイトのAvroデータで巨大なメモリ確保を強制され、OutOfMemoryErrorによるサービス停止を招くおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-104015 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104015.json) |
 | 12/01 23:38 | **CVE-2026-88913**<br>Autodesk Fusion 2706.1.14以上2707.1.23未満 | 細工したF3DファイルのB-rep形状復元処理でヒープオーバーフローが起き、任意コードを実行されるおそれがあります。最新版へ更新し、信頼できないファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-88913 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/88xxx/CVE-2026-88913.json) |
 | 12/01 23:38 | **CVE-2026-88911**<br>Autodesk Fusion 2706.1.14以上2707.1.23未満 | 細工したF3Dファイル内のデカール画像を開くとヒープオーバーフローが起き、任意コードを実行されるおそれがあります。最新版へ更新し、信頼できないファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-88911 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/88xxx/CVE-2026-88911.json) |
 | 12/01 23:38 | **CVE-2026-141294**<br>Postiz 2.21.8以上2.26.1未満 | サニタイズがdata属性を通してしまい、公開プレビューのツールチップ経由で閲覧者のブラウザ上でスクリプトを実行されるおそれがあります。2.26.1以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-141294 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141294.json) |
