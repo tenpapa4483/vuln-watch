@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 07:38(日本時間)
-- 登録: 6749 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 08:38(日本時間)
+- 登録: 6752 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 08:38 | **CVE-2026-138115**<br>Semtech AirLink OS 6.1.0.39未満(AMMモード) | AMMモードでLAN側クライアントやAMMトンネルの相手先がUI/REST APIの認証を回避し、ルーター設定の閲覧・変更(WANファイアウォールの無効化など)を行えるおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-138115](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138115.json) |
+| 12/02 08:38 | **CVE-2026-137266**<br>Semtech AirLink OS 5.0.0以上6.1.0.39未満 | コンテナ管理機能(ctrmgr)のシンボリックリンク追従の不備により、管理者権限を持つ攻撃者がボリューム外のファイルをroot権限で作成・置換し、機器のroot権限を得るおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新し、管理アクセスを信頼できる利用者に限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-137266](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137266.json) |
+| 12/02 08:38 | **CVE-2026-118856**<br>Semtech AirLink OS 6.1.0.39未満 | 秘密鍵が復元可能な eMudhra 中間CA配下の証明書を信頼してしまうため、通信経路上の攻撃者が更新・テレメトリ等のサーバーになりすまし、AMMモードではルーター設定にアクセスできるおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-118856](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118856.json) |
 | 12/02 07:38 | **CVE-2026-59039**<br>Google Android 17-QPR2(IMS) | IMS(IP マルチメディアサブシステム)の競合状態によるメモリ破壊で、ユーザー操作なしにリモートコード実行されるおそれがあります。Android のセキュリティアップデートを適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-59039 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59039.json) |
 | 12/02 07:38 | **CVE-2026-59024**<br>Google Android 17-QPR2(MPEG-2 デコーダ) | MPEG-2 デコーダの境界外書き込みにより、細工されたメディアでユーザー操作なしにリモートコード実行されるおそれがあります。Android のセキュリティアップデートを速やかに適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-59024 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59024.json) |
 | 12/02 07:38 | **CVE-2026-58952**<br>Google Android 17-QPR2(CarrierKeyDownloadManager) | キャリア鍵ダウンロード処理で例外が捕捉されず、ユーザー操作なしでリモートからサービス拒否を起こされるおそれがあります。Android のセキュリティアップデートを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-58952 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/58xxx/CVE-2026-58952.json) |
