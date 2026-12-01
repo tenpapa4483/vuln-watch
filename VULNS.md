@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 13:37(日本時間)
-- 登録: 6242 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 14:38(日本時間)
+- 登録: 6244 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 14:38 | **CVE-2026-81057**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | Dell Secure Connect Gateway 仮想アプライアンス版に権限管理の不備があり、低い権限を持つローカルの攻撃者が権限を昇格できるおそれがあります。Dell のアドバイザリ DSA-2026-507 に従い 5.36.00.16 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81057 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81057.json) |
+| 12/01 14:38 | **CVE-2026-137403**<br>SourceCodester Online Food Ordering System 1.0 | Online Food Ordering System の /admin/update_food.php で price パラメータの処理に SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります(攻撃手法は公開済み)。修正版が確認できないため、外部公開を避けるか入力値の検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-137403 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137403.json) |
 | 12/01 13:37 | **CVE-2026-140050**<br>NASA Trick 25.1.1 まで | NASA Trick の Monte Carlo マスターの TCP 結果受信処理にスタックバッファオーバーフローがあり、リモートからクラッシュや任意コード実行を招くおそれがあります。修正版が出るまで該当ポートを信頼できるネットワークに限定してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140050 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140050.json) |
 | 12/01 13:37 | **CVE-2026-140042**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | WAVLINK WL-WN530BE1-A の /protocol.csp で device_name パラメータによるスタックバッファオーバーフローがあり、リモートから任意コード実行やサービス停止を招くおそれがあります。実証コードが公開済みでベンダーの応答がないため、管理画面を外部に公開しない、機器の置き換えを検討するなどの対策をとってください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140042.json) |
 | 12/01 13:37 | **CVE-2026-140041**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | WAVLINK WL-WN530BE1-A の /protocol.csp で mac パラメータを介した OS コマンドインジェクションがあり、任意のコマンドを実行されるおそれがあります。実証コードが公開済みでベンダーの応答がないため、管理画面へのアクセス制限や機器の置き換えを検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-140041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140041.json) |
