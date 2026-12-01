@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 03:38(日本時間)
-- 登録: 6618 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 04:38(日本時間)
+- 登録: 6626 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 04:38 | **CVE-2026-67202**<br>AppFlowy-Cloud 0.9.64 以前 | ファイルストレージ API の一部に認証・権限確認がなく、ワークスペース ID を知る第三者がファイル一覧の取得やダウンロードをできるおそれがあります。修正版が出るまで API への外部アクセスを制限し、更新を確認してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-67202 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/67xxx/CVE-2026-67202.json) |
+| 12/02 04:38 | **CVE-2026-18377**<br>ABB Ability Edgenius Gateway / Server 3.2.4.1 以前 | 認証を別経路で回避できる不備があり、ネットワーク越しに認証なしで管理機能を操作されるおそれがあります。ABB のアドバイザリに従い修正版へ更新し、それまではネットワークからのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-18377 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18377.json) |
+| 12/02 04:38 | **CVE-2026-16012**<br>ABB Ability Edgenius Gateway / Server 3.2.4.1 以前 | サーバー側で行うべき権限確認をクライアント側に頼っているため、ログイン済みの利用者が制限を回避して設定改ざんやサービス停止を起こせるおそれがあります。ABB のアドバイザリに従い修正版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-16012 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/16xxx/CVE-2026-16012.json) |
+| 12/02 04:38 | **CVE-2026-16011**<br>ABB Ability Edgenius Gateway / Server 3.2.4.1 以前、APM Predict 25.2.1 以前 | 送信データに機密情報が含まれる不備があり、低権限の利用者経由で認証情報などが漏えいし、システムの乗っ取りにつながるおそれがあります。ABB のアドバイザリに従い修正版へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-16011 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/16xxx/CVE-2026-16011.json) |
+| 12/02 04:38 | **CVE-2026-140252**<br>node-tar(Node.js)7.5.22 以上 8.0.0 未満(同期ストリーム展開) | 同期ストリーム展開中にエントリの展開が失敗すると完了通知が発生せず、処理が止まったままになりサービス不能を招くおそれがあります。8.0.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-140252 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140252.json) |
+| 12/02 04:38 | **CVE-2026-140251**<br>node-tar(Node.js)7.5.22 以上 8.0.0 未満(POSIX、非同期展開) | リンク先が自身の祖先・子孫パスを指す細工したアーカイブを非同期で展開すると、処理が永久に停止しサービス不能になるおそれがあります。8.0.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-140251 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140251.json) |
+| 12/02 04:38 | **CVE-2026-136936**<br>WebPros SolusVM 2 WHMCS モジュール 1.0.75 未満 | メールアドレス変更時の所有者確認が不十分で、WHMCS の顧客が他人の SolusVM 2 アカウントを乗っ取れるおそれがあります。モジュールを 1.0.75 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136936 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136936.json) |
+| 12/02 04:38 | **CVE-2026-125130**<br>OFFIS DCMTK(DICOM Toolkit)3.5.4 以上 3.7.0 未満 | 認可チェックの欠如により、認証なしの攻撃者が読み取り専用の保存領域の医用画像オブジェクトを削除・差し替えできるおそれがあります。3.7.0 以降へ更新し、DICOM サービスへのアクセスを信頼できるネットワークに限定してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125130 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125130.json) |
 | 12/02 03:38 | **CVE-2026-16010**<br>ABB Ability Edgenius Gateway / Server(3.2.4.1 以前)、APM Predict(25.2.1 以前) | ダッシュボードに格納型クロスサイトスクリプティングがあり、閲覧した利用者のブラウザで任意のスクリプトが実行されるおそれがあります。ABB のアドバイザリに従い修正版の適用や緩和策を実施してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-16010 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/16xxx/CVE-2026-16010.json) |
 | 12/02 03:38 | **CVE-2026-140250**<br>node-tar 7.5.5 以上 8.0.0 未満 | 連鎖したシンボリックリンクの検証不備により、細工アーカイブの展開で展開先外を指すリンクが作られ、情報漏えいや改ざんにつながるおそれがあります。node-tar 8.0.0 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-140250 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140250.json) |
 | 12/02 03:38 | **CVE-2026-140249**<br>node-tar 7.5.5 以上 8.0.0 未満 | シンボリックリンクの連鎖を含む細工アーカイブを既定設定で展開すると任意のパスを指すリンクが残り、後続の読み書きで外部ファイルを上書きされるおそれがあります。node-tar 8.0.0 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-140249 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140249.json) |
