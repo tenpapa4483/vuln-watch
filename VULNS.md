@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 12:37(日本時間)
-- 登録: 6234 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 13:37(日本時間)
+- 登録: 6242 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 13:37 | **CVE-2026-140050**<br>NASA Trick 25.1.1 まで | NASA Trick の Monte Carlo マスターの TCP 結果受信処理にスタックバッファオーバーフローがあり、リモートからクラッシュや任意コード実行を招くおそれがあります。修正版が出るまで該当ポートを信頼できるネットワークに限定してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140050 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140050.json) |
+| 12/01 13:37 | **CVE-2026-140042**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | WAVLINK WL-WN530BE1-A の /protocol.csp で device_name パラメータによるスタックバッファオーバーフローがあり、リモートから任意コード実行やサービス停止を招くおそれがあります。実証コードが公開済みでベンダーの応答がないため、管理画面を外部に公開しない、機器の置き換えを検討するなどの対策をとってください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140042.json) |
+| 12/01 13:37 | **CVE-2026-140041**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | WAVLINK WL-WN530BE1-A の /protocol.csp で mac パラメータを介した OS コマンドインジェクションがあり、任意のコマンドを実行されるおそれがあります。実証コードが公開済みでベンダーの応答がないため、管理画面へのアクセス制限や機器の置き換えを検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-140041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140041.json) |
+| 12/01 13:37 | **CVE-2026-137091**<br>EverMind AI EverOS 1.8.0 未満 | EverOS の CORS 設定が過度に緩く file:// の取り込みを許すため、悪意あるサイトを閲覧するだけで SSH 鍵などのローカルファイルを盗まれるおそれがあります。1.8.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-137091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137091.json) |
+| 12/01 13:37 | **CVE-2026-137087**<br>@irrelon/path 6.2.2 以上 7.0.3 未満 | @irrelon/path の merge() / mergeImmutable() にプロトタイプ汚染があり、信頼できない JSON を渡すと認可回避やサービス停止につながるおそれがあります。7.0.3 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-137087 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137087.json) |
+| 12/01 13:37 | **CVE-2026-137060**<br>paramz 0.10.0 まで | paramz の load() が pickle を無制限に読み込むため、細工したモデルファイル(paramz/GPy)を読み込むと任意のコードが実行されるおそれがあります。信頼できないモデルファイルを読み込まず、修正コミットを含む版へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-137060 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137060.json) |
+| 12/01 13:37 | **CVE-2026-119002**<br>Huawei HarmonyOS 7.0.0 | Huawei HarmonyOS の画像処理モジュールに範囲外読み取りの脆弱性があり、情報の機密性が損なわれるおそれがあります。Huawei の2026年11月セキュリティ情報に従い更新を適用してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-119002 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119002.json) |
+| 12/01 13:37 | **CVE-2026-119001**<br>Huawei HarmonyOS 7.0.0 | Huawei HarmonyOS の画像処理モジュールに範囲外書き込みの脆弱性があり、悪用されるとサービスが停止するおそれがあります。Huawei の2026年11月セキュリティ情報に従い更新を適用してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-119001 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119001.json) |
 | 12/01 12:37 | **CVE-2026-33845**<br>GnuTLS 3.8.13 より前 | DTLS ハンドシェイクで長さ0かつオフセットが0でない断片を処理する際に整数アンダーフローが起き、範囲外読み取りにより情報漏えいやサービス停止を招くおそれがあります。修正版 GnuTLS や各ディストリビューションの更新を適用してください(Red Hat が記録を更新)。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-33845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33845.json) |
 | 12/01 12:37 | **CVE-2026-140330**<br>oauth-proxy(Red Hat OpenShift Container Platform 4 / 5) | 認証除外ルールをデコード後のパスで判定する一方、上流へは未デコードのまま転送するため、パーセントエンコードしたパストラバーサルで未認証のまま保護対象のエンドポイントへ到達されるおそれがあります。Red Hat の修正を適用してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-140330 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140330.json) |
 | 12/01 12:37 | **CVE-2026-140040**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | /protocol.csp の port_forward 処理で Name パラメータを通じた OS コマンドインジェクションが可能で、リモートから機器を乗っ取られるおそれがあります。攻撃コードが公開済みでベンダーの応答がないため、管理画面を外部に公開しない・機器の更新や置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140040 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140040.json) |
