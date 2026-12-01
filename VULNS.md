@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 19:38(日本時間)
-- 登録: 6492 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 20:38(日本時間)
+- 登録: 6501 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 20:38 | **CVE-2026-81079**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16未満 | HTTPヘッダーのCRLF処理の不備(レスポンス分割)により、権限の低いローカル攻撃者に不正アクセスされるおそれがあります。5.36.00.16以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81079 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81079.json) |
+| 12/01 20:38 | **CVE-2026-81077**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16未満 | 認可処理の不備により、認証されていないローカル攻撃者に権限を昇格されるおそれがあります。5.36.00.16以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-81077 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81077.json) |
+| 12/01 20:38 | **CVE-2026-81075**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16未満 | SSRFの脆弱性があり、権限の低いローカル攻撃者に内部リソースへの不正なリクエストを送らせられるおそれがあります。5.36.00.16以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81075 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81075.json) |
+| 12/01 20:38 | **CVE-2026-59110**<br>SIA Assako Smart WinLats 3.04(winlats.exe) | 自動更新が平文FTPで固定ホストから更新ファイルを取得し、署名検証なしで実行するため、ドメイン取得や通信の改ざんにより任意のコードを実行されるおそれがあります。アプリ内の自動更新機能を使わないでください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-59110 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59110.json) |
+| 12/01 20:38 | **CVE-2026-136330**<br>Joomla Content Editor (JCE) 2.9.0〜2.9.99.15、3.0.0〜3.0.6 | 貼り付け・挿入したコンテンツ内の偽装プレースホルダ属性がスクリプトに変換され、利用者のセッションで任意のスクリプトが実行されるおそれがあります。2.9.99.16または3.0.7以降へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-136330 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136330.json) |
+| 12/01 20:38 | **CVE-2026-133735**<br>Joomla Content Editor (JCE) 2.9.0〜2.9.99.10 | 偽装したプレースホルダ属性を記事に保存することで、別の利用者がエディタで開いた際にスクリプトを実行させる格納型XSSが起きるおそれがあります。2.9.99.11以降(または3.x)へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-133735 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133735.json) |
+| 12/01 20:38 | **CVE-2026-123054**<br>UFI製品群(UfiTerm 3.2.0以下、UfiExplorer 3.0.9以下、UFILabel ほか) | ソフトウェア更新の署名を検証せずに自動実行するため、更新サーバーが乗っ取られると悪意あるプログラムを配布・実行されるおそれがあります。ベンダーの修正情報を確認し、更新経路の監視を強化してください。 | 8.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-123054 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123054.json) |
+| 12/01 20:38 | **CVE-2026-123053**<br>UFI UfiTerm 3.2.0以下 | 接続先サーバーから受け取ったファイルやプログラムを真正性を確かめずに実行するため、悪意あるサーバーやなりすましサーバーによりクライアント側で任意のコードを実行されるおそれがあります。信頼できるサーバー以外に接続しないようにし、ベンダーの修正情報を確認してください。 | 8.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-123053 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123053.json) |
+| 12/01 20:38 | **CVE-2025-11954**<br>WISECP 5.0-beta.4未満 | 管理機能に対するクロスサイトリクエストフォージェリ(CSRF)対策が不十分で、ログイン中の利用者が細工されたページを開くと意図しない操作を実行させられるおそれがあります。5.0-beta.4以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2025-11954 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/11xxx/CVE-2025-11954.json) |
 | 12/01 19:38 | **CVE-2026-141091**<br>WordPressプラグイン GiveWP Seamless Donations 5.3以前 | SQLインジェクション(ブラインド)によりデータベースの情報を窃取されるおそれがあります。修正版が提供されていれば更新し、なければプラグインの無効化を検討してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141091.json) |
 | 12/01 19:38 | **CVE-2026-138252**<br>TYPO3拡張「Media Upload (fab/media-upload)」0.9.0〜4.1.1 | Windowsサーバー上でNTFS代替データストリーム表記により拡張子チェックを回避され、PHPファイルを設置されてリモートコード実行されるおそれがあります。修正版へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138252 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138252.json) |
 | 12/01 19:38 | **CVE-2026-138251**<br>TYPO3拡張「Media Upload (fab/media-upload)」0.9.0〜4.1.1 | アップロード識別子の検証不備により、Webサーバーが書き込める任意のディレクトリへのファイル保存や再帰削除が可能になるおそれがあります。修正版へ更新し、allowedFrontendGroups を空にしていないか確認してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-138251 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138251.json) |
