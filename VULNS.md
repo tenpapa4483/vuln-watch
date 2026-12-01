@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 21:37(日本時間)
-- 登録: 6517 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 22:38(日本時間)
+- 登録: 6521 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 22:38 | **CVE-2026-140585**<br>Anurag-cod4fun Voting-System コミット 40d49f5 まで | Dashboard/candidates.php の img パラメータで任意ファイルのアップロードが可能で、Webシェル設置などによりサーバーを乗っ取られるおそれがあります。攻撃コードが公開されているため、修正コミット(512281238d)を取り込んだ版へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140585 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140585.json) |
+| 12/01 22:38 | **CVE-2026-138670**<br>TOTOLINK X6000R 9.4.0cu.1458_B20250708 まで | ルーター管理デーモン shttpd の setStaticDhcpRules/arp_bind 処理で ip 引数の扱いに不備があり、リモートから認証を回避されて設定を操作されるおそれがあります。修正版の提供状況を確認し、それまでは管理画面を外部ネットワークから到達できないようにしてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-138670 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138670.json) |
+| 12/01 22:38 | **CVE-2026-138427**<br>SourceCodester Real Estate Property Listing App 1.0 | 管理者ログイン(admin/login.php)にハードコードされた認証情報があり、リモートから管理者としてログインされるおそれがあります。攻撃方法が公開されているため、インターネットへの公開を停止するか認証情報の仕組みを修正してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138427 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138427.json) |
+| 12/01 22:38 | **CVE-2026-108045**<br>Weidmueller u-link VPN-Client 2.0.0 以上 3.0.0 未満(旧版クライアント) | 旧版VPNクライアントの特権で動くルーティングサービスに認可・検証がなく、低権限のローカルユーザーがWindowsのルーティングテーブルを書き換えて通信をリダイレクトできるおそれがあります。CERT@VDE のアドバイザリ(VDE-2026-120)に従い 3.0.0 以降へ移行してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-108045 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108045.json) |
 | 12/01 21:37 | **CVE-2026-141173**<br>SICK SEC100 2.3.0未満 | スナップショット処理にコマンドインジェクションの欠陥があり、特定の設定条件下で意図しないコマンドを実行されるおそれがあります。修正版へ更新し、設定変更権限を必要最小限にしてください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-141173 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141173.json) |
 | 12/01 21:37 | **CVE-2026-140578**<br>Anurag-cod4fun Voting-System(コミット40d49f5まで) | 管理者ログイン処理のPasswordパラメータにSQLインジェクションがあり、リモートから管理画面への不正ログインやデータ取得をされるおそれがあります(攻撃コードは公開済み)。修正コミット(5122812)を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140578.json) |
 | 12/01 21:37 | **CVE-2026-140577**<br>Anurag-cod4fun Voting-System(コミット40d49f5まで) | ログイン処理のemailパラメータにSQLインジェクションがあり、リモートから認証回避やデータ取得をされるおそれがあります(攻撃コードは公開済み)。修正コミット(5122812)を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-140577 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140577.json) |
