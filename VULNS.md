@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/01 11:37(日本時間)
-- 登録: 6228 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/01 12:37(日本時間)
+- 登録: 6234 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/01 12:37 | **CVE-2026-33845**<br>GnuTLS 3.8.13 より前 | DTLS ハンドシェイクで長さ0かつオフセットが0でない断片を処理する際に整数アンダーフローが起き、範囲外読み取りにより情報漏えいやサービス停止を招くおそれがあります。修正版 GnuTLS や各ディストリビューションの更新を適用してください(Red Hat が記録を更新)。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-33845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33845.json) |
+| 12/01 12:37 | **CVE-2026-140330**<br>oauth-proxy(Red Hat OpenShift Container Platform 4 / 5) | 認証除外ルールをデコード後のパスで判定する一方、上流へは未デコードのまま転送するため、パーセントエンコードしたパストラバーサルで未認証のまま保護対象のエンドポイントへ到達されるおそれがあります。Red Hat の修正を適用してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-140330 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140330.json) |
+| 12/01 12:37 | **CVE-2026-140040**<br>WAVLINK WL-WN530BE1-A M30BE1_V251117 | /protocol.csp の port_forward 処理で Name パラメータを通じた OS コマンドインジェクションが可能で、リモートから機器を乗っ取られるおそれがあります。攻撃コードが公開済みでベンダーの応答がないため、管理画面を外部に公開しない・機器の更新や置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140040 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140040.json) |
+| 12/01 12:37 | **CVE-2026-139984**<br>Waline 1.43.6 まで | Waline の OAuth ログインのコールバック処理で Type パラメータの入力検証が不十分で、リモートから不正な操作をされるおそれがあります。攻撃手法が公開されているため、修正版への更新や OAuth ログインの利用制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-139984 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139984.json) |
+| 12/01 12:37 | **CVE-2026-139983**<br>Waline 1.43.4 まで | コメントシステム Waline で mail パラメータを介した SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃手法が公開されているため、修正版の提供状況を確認して更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-139983 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139983.json) |
+| 12/01 12:37 | **CVE-2026-139982**<br>PerfreeBlog 4.0.11 まで | PerfreeBlog の MyBatisUtils.java の buildPage で Field パラメータを介した SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。ベンダーの応答がないため、外部公開の制限や WAF による防御を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-139982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139982.json) |
 | 12/01 11:37 | **CVE-2026-85013**<br>environment-modules(RHEL 8〜10 のパッケージほか) | MODULEPATH 上に悪意ある名前のモジュールファイルを置かれると、module / ml コマンドの Bash 補完時にその名前がコマンドとして実行されるおそれがあります。修正済みパッケージへ更新し、共有環境では他人が書き込める MODULEPATH を使わないでください(Red Hat が記録を更新)。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-85013 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85013.json) |
 | 12/01 11:37 | **CVE-2026-33846**<br>GnuTLS(DTLS 利用時。RHEL 7〜10 の gnutls パッケージほか) | DTLS ハンドシェイクの断片再構成で長さの整合性を確認しないため、細工したパケットでヒープオーバーフローを起こしサービス停止させられるおそれがあります。各ディストリビューションの修正済み gnutls パッケージへ更新してください(Red Hat が記録を更新)。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-33846 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33846.json) |
 | 12/01 11:37 | **CVE-2026-140094**<br>Red Hat OpenShift Container Platform 4 / 5(openshift-apiserver) | TemplateInstance の要求者グループが検証されず、テンプレート作成権限しかない認証済みユーザーが管理者グループを偽ってクラスター管理者相当の操作を行わせるおそれがあります。Red Hat の修正版が出たら速やかに適用し、それまでは self-provisioner などのテンプレート作成権限を必要最小限に絞ってください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-140094 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140094.json) |
