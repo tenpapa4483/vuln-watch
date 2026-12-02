@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 16:38(日本時間)
-- 登録: 6804 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 17:38(日本時間)
+- 登録: 6811 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 17:38 | **CVE-2026-81084**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 より前 | 証明書のホスト名不一致を適切に検証しない問題があり、低権限のローカル攻撃者によりコマンドを実行されるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81084 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81084.json) |
+| 12/02 17:38 | **CVE-2026-136356**<br>Joomla! 用 Easy Store 拡張 1.0.0〜3.1.1 | 移行ツールにCSRF対策と権限確認がなく、管理者に細工したページを開かせることで任意のコンポーネントを無効化されるおそれがあります。3.1.2 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-136356 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136356.json) |
+| 12/02 17:38 | **CVE-2026-136351**<br>Joomla! 用 Easy Store 拡張 1.0.0〜3.1.1 | 支払い完了処理が任意のゲスト注文のアクセストークンを返すため、認証なしでゲスト顧客の氏名・住所・メールアドレス・電話番号・注文内容を閲覧されるおそれがあります。3.1.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-136351 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136351.json) |
+| 12/02 17:38 | **CVE-2026-136348**<br>Joomla! 用 Easy Store 拡張 1.0.0〜3.1.1 | チェックアウトや顧客住所の入力欄に格納型XSSがあり、注文できる者が注文・請求書・通知メールの表示にスクリプトを埋め込めるおそれがあります。3.1.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-136348 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136348.json) |
+| 12/02 17:38 | **CVE-2026-136347**<br>Joomla! 用 Easy Store 拡張 1.0.0〜3.1.1 | PayPal Webhook の署名検証を回避でき(SSRFを含む)、認証なしで偽のWebhookを送って注文の支払い状態を書き換えられるおそれがあります。3.1.2 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-136347 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136347.json) |
+| 12/02 17:38 | **CVE-2026-136332**<br>Joomla! 用 Easy Store 拡張 3.0.1〜3.1.1 | 管理者向けAPIコントローラーのCSRFトークン確認を回避でき、ログイン中の管理者を介して状態を変更するAPI操作を実行されるおそれがあります。3.1.2 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-136332 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136332.json) |
+| 12/02 17:38 | **CVE-2026-136331**<br>Joomla! 用 Easy Store 拡張 1.0.0〜3.1.1 | エクスポートのダウンロード処理にパストラバーサルがあり、管理画面ユーザーにより任意のファイルの読み取りやエクスポート用フォルダー外のファイル・ディレクトリの削除が行われるおそれがあります。3.1.2 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-136331 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136331.json) |
 | 12/02 16:38 | **CVE-2026-59444**<br>Spring Integration 5.5.x〜7.1.x(Redis キュー) | 既定で無制限の Java デシリアライズを行うため、Redis に細工データを書き込める攻撃者にコード実行されるおそれがあります。Spring 公式の修正版(OSS版または商用サポート版)へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-59444 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59444.json) |
 | 12/02 16:38 | **CVE-2026-59435**<br>Spring Cloud Config 3.1.x〜5.0.x(Config Server) | Git/SVN リポジトリ URI に含まれる認証情報が設定取得レスポンスに平文で含まれ、漏えいするおそれがあります。Spring 公式の修正版(OSS版または商用サポート版)へ更新してください。認証情報の再発行も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-59435 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59435.json) |
 | 12/02 16:38 | **CVE-2026-59433**<br>Spring Cloud Netflix 3.1.x〜5.0.x(Eureka Server) | ダッシュボードにピアの URL が表示され、埋め込まれた認証情報が認証なしで閲覧されるおそれがあります。Spring 公式の修正版(OSS版または商用サポート版)へ更新してください。URL に認証情報を埋め込まない構成も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-59433 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59433.json) |
