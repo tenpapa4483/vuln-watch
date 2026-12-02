@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 11:37(日本時間)
-- 登録: 6769 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 12:37(日本時間)
+- 登録: 6775 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 12:37 | **CVE-2026-136546**<br>WordPress プラグイン WP-HTML-Compression 0.5.8 以前 | コメントの投稿者URLやリンクの処理が不十分なため、コメントが承認されると未認証の攻撃者による保存型クロスサイトスクリプティングで訪問者のブラウザ上に任意のスクリプトが実行されるおそれがあります。修正版への更新またはプラグインの無効化と、コメント承認設定の見直しを検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-136546 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136546.json) |
+| 12/02 12:37 | **CVE-2026-120569**<br>WordPress プラグイン Immersive Shopping and Videos 1.15〜1.16 | 定期実行処理での要求元検証が欠けており、条件がそろうと未認証の攻撃者が管理者のCookieを受け取り管理者としてログインできるおそれがあります。修正版への更新、または提供されるまでプラグインの無効化を検討してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-120569 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120569.json) |
+| 12/02 12:37 | **CVE-2026-120118**<br>WordPress プラグイン Email Tracker 5.3.17 以前 | メッセージや件名の入力処理が不十分なため、未認証の攻撃者がコメントや Contact Form 7 経由で保存型クロスサイトスクリプティングを仕掛け、管理者などのブラウザで任意のスクリプトを実行させるおそれがあります。修正版への更新またはプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-120118 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120118.json) |
+| 12/02 12:37 | **CVE-2026-119067**<br>WordPress プラグイン Uploadcare File Uploader and Adaptive Delivery 3.1.0 以前 | 権限チェックの欠如により、購読者以上の権限を持つ認証済みユーザーが任意のファイルをサーバーにアップロードでき、リモートコード実行につながるおそれがあります。修正版への更新、または提供されるまでプラグインの無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-119067 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119067.json) |
+| 12/02 12:37 | **CVE-2026-118391**<br>Elixir ライブラリ Ecto 3.4.0 以上 3.14.3 未満 | JSONパスやsplice/1の値をクエリに埋め込む実装では、準備済みクエリのキャッシュが無制限に増え、未認証の攻撃者がアプリとDBサーバーのメモリを枯渇させてサービス停止を招くおそれがあります。Ecto 3.14.3 以降へ更新してください。 | 8.9 (高)<br>v4.0 | 確認されていない | [CVE-2026-118391 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118391.json) |
+| 12/02 12:37 | **CVE-2026-116526**<br>WordPress プラグイン Open Links In New Tab 1.2.0 以前 | コメント内リンクの入力処理と出力エスケープが不十分なため、未認証の攻撃者が保存型クロスサイトスクリプティングで閲覧者のブラウザ上に任意のスクリプトを実行させるおそれがあります。修正版への更新またはプラグインの無効化を検討し、コメントの承認設定を見直してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-116526 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116526.json) |
 | 12/02 11:37 | **CVE-2026-124614**<br>ASUSルーターファームウェア 3.0.0.6.102系 | スタックバッファオーバーフローにより、隣接ネットワーク上の未認証の攻撃者が細工したUDPパケットでルーターをサービス停止させるおそれがあります。ASUSのアドバイザリに従いファームウェアを更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-124614 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124614.json) |
 | 12/02 11:37 | **CVE-2026-122998**<br>ASUS System Control Interface v3 3.1.70.0以前/3.2.69.0以前 | 通信元の検証不備により、ローカルの低権限ユーザーが信頼された呼び出し元として扱われ、更新用RPC経由でSYSTEM権限の任意コマンドを実行されるおそれがあります。ASUSのアドバイザリに従い修正版へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-122998 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122998.json) |
 | 12/02 10:38 | **CVE-2026-141600**<br>CyberPanel 2.4.2以上3.0.12未満 | AIスキャナーのファイルAPIにOSコマンドインジェクションがあり、スキャン用トークンなどを持つ攻撃者がWebサイトのLinuxユーザー権限で任意のコマンドを実行するおそれがあります。3.0.12以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-141600 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141600.json) |
