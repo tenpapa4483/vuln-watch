@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 10:38(日本時間)
-- 登録: 6767 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 11:37(日本時間)
+- 登録: 6769 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 11:37 | **CVE-2026-124614**<br>ASUSルーターファームウェア 3.0.0.6.102系 | スタックバッファオーバーフローにより、隣接ネットワーク上の未認証の攻撃者が細工したUDPパケットでルーターをサービス停止させるおそれがあります。ASUSのアドバイザリに従いファームウェアを更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-124614 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124614.json) |
+| 12/02 11:37 | **CVE-2026-122998**<br>ASUS System Control Interface v3 3.1.70.0以前/3.2.69.0以前 | 通信元の検証不備により、ローカルの低権限ユーザーが信頼された呼び出し元として扱われ、更新用RPC経由でSYSTEM権限の任意コマンドを実行されるおそれがあります。ASUSのアドバイザリに従い修正版へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-122998 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122998.json) |
 | 12/02 10:38 | **CVE-2026-141600**<br>CyberPanel 2.4.2以上3.0.12未満 | AIスキャナーのファイルAPIにOSコマンドインジェクションがあり、スキャン用トークンなどを持つ攻撃者がWebサイトのLinuxユーザー権限で任意のコマンドを実行するおそれがあります。3.0.12以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-141600 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141600.json) |
 | 12/02 10:38 | **CVE-2026-141599**<br>Trigger.dev 4.5.1以上4.8.10未満 | 実行のデバッグ用エンドポイントの認可不備により、組織メンバーが実行IDを知っていれば他メンバーの環境を含むAPIキーを平文で取得し悪用するおそれがあります。4.8.10以降へ更新し、APIキーの再発行を検討してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-141599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141599.json) |
 | 12/02 10:38 | **CVE-2026-141598**<br>wcmatch 13.0未満 | globstarを3つ以上含むパターンで照合すると正規表現の過剰なバックトラックが起き、短い入力でCPUを長時間占有されるおそれがあります。13.0以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141598 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141598.json) |
