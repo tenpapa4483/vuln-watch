@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 06:38(日本時間)
-- 登録: 7099 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 07:38(日本時間)
+- 登録: 7104 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 07:38 | **CVE-2026-142612**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.37.x | 通常サイズの細工したJSONリクエストでCPUとメモリを大量消費させ、認証なしに少数の要求で全PHPワーカーを塞いでアプリを停止させられるおそれがあります。12.74.0 / 13.38.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142612.json) |
+| 12/03 07:38 | **CVE-2026-142610**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.44.0 | multiple_of や他フィールドとの gt/gte/lt/lte 検証に極端な指数表記の数値を送られると、メモリとCPUを使い果たしてサービス停止に至るおそれがあります。12.74.0 / 13.44.1 以降へ更新するか、min/max等で値を先に制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142610.json) |
+| 12/03 07:38 | **CVE-2026-142596**<br>Mongoose 8.5.0〜8.24.9、9.0.0〜9.12.1 | sanitizeProjectionを迂回する射影指定により、select: false にしたパスワードハッシュやトークン等の秘匿フィールドが外部に返されるおそれがあります。8.24.10 または 9.12.2 以降へ更新し、利用者入力を射影に渡さないようにしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142596 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142596.json) |
+| 12/03 07:38 | **CVE-2026-142592**<br>Rack 3.0.0〜3.1.23、3.2.0〜3.2.8 | multipartリクエストに未知のcharset指定を大量に含めるだけで、認証なしにワーカーのCPUを長時間占有させるサービス妨害が起きえます。Rack 3.1.24 または 3.2.9 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142592.json) |
+| 12/03 07:38 | **CVE-2026-135265**<br>HashiCorp Consul CE/Enterprise 1.4.0〜2.1.0 | 細工した不正なトランザクション要求でConsulサーバーのRPCトランザクション処理がクラッシュし、サービス停止に陥るおそれがあります(一部操作でACL認可も不徹底)。Consul 2.1.1(Enterpriseは2.1.1/1.21.20)以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-135265 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135265.json) |
 | 12/03 06:38 | **CVE-2026-80326**<br>PingIDM 7.4.0〜7.4.2、7.5.0〜7.5.2、8.0.0〜8.0.1、8.1.0 | 低権限ユーザーが管理オブジェクトのコピーを通じてフィールド単位のアクセス制御を回避し、権限昇格する可能性があります。ベンダーの修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-80326 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80326.json) |
 | 12/03 06:38 | **CVE-2026-80325**<br>PingIDM 7.4.0〜7.4.2、7.5.0〜7.5.2、8.0.0〜8.0.1、8.1.0 | 認証済みユーザーがポリシーオブジェクトの検証機能を悪用してIDMサーバー上で任意のスクリプトを実行し、アプリケーションを乗っ取るおそれがあります。修正版(7.5.4/8.0.3/8.1.2等)へ更新し、アドバイザリに沿って設定も見直してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-80325 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80325.json) |
 | 12/03 06:38 | **CVE-2026-142551**<br>vapor jwt-kit 4.0.0〜5.7.x | Apple/Google/MicrosoftのIDトークン検証でaudクレームが確認されず、別アプリ向けのトークンで認証を突破されるおそれがあります。5.8.0以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-142551 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142551.json) |
