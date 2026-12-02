@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 21:38(日本時間)
-- 登録: 6875 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 22:38(日本時間)
+- 登録: 6880 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 22:38 | **CVE-2026-136901**<br>WordPress プラグイン PiWeb Cancel order / Refund request for WooCommerce 1.3.4.43 以前 | 注文キャンセル理由の入力値が十分に無害化されず、未認証の攻撃者が保存型クロスサイトスクリプティングを仕込み、管理者が注文編集画面を開いた際にスクリプトを実行させられるおそれがあります。1.3.4.44 以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-136901 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136901.json) |
+| 12/02 22:38 | **CVE-2026-135284**<br>JetBrains Kotlin 2.5.0 未満 | Kotlin Multiplatform の依存関係メタデータを通じたパストラバーサルにより、細工された依存関係を取り込むとビルド環境で任意の場所のファイルを書き換えられるおそれがあります。Kotlin 2.5.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-135284 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135284.json) |
+| 12/02 22:38 | **CVE-2026-132092**<br>Django 6.1〜6.1.3、6.0〜6.0.10、5.2〜5.2.19 | エイリアスやキー変換にパーセント記号を含むクエリで range / in ルックアップを使うと SQL インジェクションが起こりうるため、データベースの改ざんや情報漏えいにつながるおそれがあります。Django 6.1.4 / 6.0.11 / 5.2.20 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-132092 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132092.json) |
+| 12/02 22:38 | **CVE-2026-131841**<br>WordPress プラグイン Blog Floating Button 1.4.21 以前 | 認証不要の REST エンドポイントで受け取る data パラメータの配列キーが SQL に混入し、未認証の攻撃者がタイムベースの SQL インジェクションでデータベースの機密情報を引き出せるおそれがあります。修正版への更新、またはプラグインの無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-131841 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131841.json) |
+| 12/02 22:38 | **CVE-2026-124827**<br>Django 6.1〜6.1.3、6.0〜6.0.10、5.2〜5.2.19(GIS の RasterField) | GeoDjango の RasterField で、データ定義の name を細工されると攻撃者が指定した場所にファイルを作成され、ラスタードライバによってはリモートコード実行につながるおそれがあります。Django 6.1.4 / 6.0.11 / 5.2.20 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-124827 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124827.json) |
 | 12/02 21:38 | **CVE-2026-142098**<br>Datenstrom Yellow 0.8.6〜1.0.7 未満 | Datenstrom Yellow の edit 拡張に CRLF インジェクションがあり、編集者権限の利用者が管理者へ昇格したり管理者アカウントを乗っ取ったりできるおそれがあります。1.0.7 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-142098 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142098.json) |
 | 12/02 21:38 | **CVE-2026-142097**<br>Swoole 6.1.14 未満、6.2.0〜6.2.7 未満 | Swoole のコルーチン HTTP サーバーに範囲外読み取りがあり、認証なしの攻撃者が他の接続の Authorization・Cookie ヘッダを盗んだりサーバーを停止させたりできるおそれがあります。6.1.14 または 6.2.7 以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-142097 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142097.json) |
 | 12/02 21:38 | **CVE-2026-142096**<br>Swoole 6.1.14 未満、6.2.0〜6.2.7 未満 | Swoole の Redis サーバー機能に範囲外読み取りがあり、認証なしの攻撃者がヒープメモリの内容を取得したりワーカーを停止させたりできるおそれがあります。6.1.14 または 6.2.7 以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-142096 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142096.json) |
