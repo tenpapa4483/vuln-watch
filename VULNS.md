@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 12:37(日本時間)
-- 登録: 6775 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 13:37(日本時間)
+- 登録: 6776 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 13:37 | **CVE-2026-50240**<br>OpenShift Pipelines-as-Code 0.42.4未満、0.43.0〜0.48.2未満 | Repositoryリソースの作成者がPipelineRun作成権限を持つか検証しないため、限定的な権限のユーザーが攻撃者制御のパイプラインをedit権限付きのサービスアカウントで実行させ、権限昇格につながるおそれがあります。修正版(0.42.4/0.48.2以降、Red Hat OpenShift Pipelinesの更新)を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-50240 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/50xxx/CVE-2026-50240.json) |
 | 12/02 12:37 | **CVE-2026-136546**<br>WordPress プラグイン WP-HTML-Compression 0.5.8 以前 | コメントの投稿者URLやリンクの処理が不十分なため、コメントが承認されると未認証の攻撃者による保存型クロスサイトスクリプティングで訪問者のブラウザ上に任意のスクリプトが実行されるおそれがあります。修正版への更新またはプラグインの無効化と、コメント承認設定の見直しを検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-136546 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136546.json) |
 | 12/02 12:37 | **CVE-2026-120569**<br>WordPress プラグイン Immersive Shopping and Videos 1.15〜1.16 | 定期実行処理での要求元検証が欠けており、条件がそろうと未認証の攻撃者が管理者のCookieを受け取り管理者としてログインできるおそれがあります。修正版への更新、または提供されるまでプラグインの無効化を検討してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-120569 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120569.json) |
 | 12/02 12:37 | **CVE-2026-120118**<br>WordPress プラグイン Email Tracker 5.3.17 以前 | メッセージや件名の入力処理が不十分なため、未認証の攻撃者がコメントや Contact Form 7 経由で保存型クロスサイトスクリプティングを仕掛け、管理者などのブラウザで任意のスクリプトを実行させるおそれがあります。修正版への更新またはプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-120118 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120118.json) |
