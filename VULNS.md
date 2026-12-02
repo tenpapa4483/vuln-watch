@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 07:38(日本時間)
-- 登録: 7104 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 08:36(日本時間)
+- 登録: 7105 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 08:36 | **CVE-2026-142472**<br>Shenzhen Hugsun Technology OTT OTA Management Platform 2026.11 | 管理用REST APIの /api/v1/admin/device-model-options に認証がなく、リモートから認証なしで管理機能を操作されるおそれがあります(攻撃手法は公開済み、ベンダーは未回答)。修正版がないため管理APIを外部から到達できないよう制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142472 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142472.json) |
 | 12/03 07:38 | **CVE-2026-142612**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.37.x | 通常サイズの細工したJSONリクエストでCPUとメモリを大量消費させ、認証なしに少数の要求で全PHPワーカーを塞いでアプリを停止させられるおそれがあります。12.74.0 / 13.38.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142612.json) |
 | 12/03 07:38 | **CVE-2026-142610**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.44.0 | multiple_of や他フィールドとの gt/gte/lt/lte 検証に極端な指数表記の数値を送られると、メモリとCPUを使い果たしてサービス停止に至るおそれがあります。12.74.0 / 13.44.1 以降へ更新するか、min/max等で値を先に制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142610.json) |
 | 12/03 07:38 | **CVE-2026-142596**<br>Mongoose 8.5.0〜8.24.9、9.0.0〜9.12.1 | sanitizeProjectionを迂回する射影指定により、select: false にしたパスワードハッシュやトークン等の秘匿フィールドが外部に返されるおそれがあります。8.24.10 または 9.12.2 以降へ更新し、利用者入力を射影に渡さないようにしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142596 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142596.json) |
