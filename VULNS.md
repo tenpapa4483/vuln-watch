@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 18:38(日本時間)
-- 登録: 6823 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 19:38(日本時間)
+- 登録: 6827 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 19:38 | **CVE-2026-142005**<br>Wren:AM 15.3.0 以前 | 認証不要で到達できる旧JATO画面のパラメーターが制限なくデシリアライズされるため、リモートの攻撃者が任意のJavaオブジェクトを処理させ、環境によってはリモートコード実行に至るおそれがあります。15.3.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142005 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142005.json) |
+| 12/02 19:38 | **CVE-2026-125737**<br>ManageEngine ADManager Plus 8043 未満 | Custom Functionsモジュールの認可不備により、権限のない認証済みユーザーがスクリプトのテスト機能を利用できるおそれがあります。ビルド8043以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-125737 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125737.json) |
+| 12/02 19:38 | **CVE-2026-125693**<br>ManageEngine ADManager Plus 8050 未満 | Orchestrationモジュールのカスタムスクリプト機能を通じて任意コードを実行されるおそれがあります。ビルド8050以降へ更新し、同機能を扱える権限を見直してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-125693 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125693.json) |
+| 12/02 19:38 | **CVE-2026-125692**<br>ManageEngine ADManager Plus 8043 未満 | GPO管理を委任されていない低権限の技術者アカウントがGPOの作成・OUへのリンクやリンク状態の変更を行え、ドメイン全体のグループポリシーを不正に変更されるおそれがあります。ビルド8043以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-125692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125692.json) |
 | 12/02 18:38 | **CVE-2026-96889**<br>librsvg(Red Hat Enterprise Linux 10 ほか) | 入れ子のXIncludeと重複したエンティティ宣言を含むSVGの処理で解放済みメモリが使われ、サービス妨害や任意コード実行のおそれがあります。ディストリビューションの更新パッケージを適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-96889 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96889.json) |
 | 12/02 18:38 | **CVE-2026-81108**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 利用者が操作できるキーによる認可回避により、低権限のローカル攻撃者がリモート実行や不正アクセスにつなげるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81108 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81108.json) |
 | 12/02 18:38 | **CVE-2026-81107**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 別箇所のOSコマンドインジェクションにより、低権限のローカル攻撃者が任意のコマンドやスクリプトを注入できるおそれがあります。5.36.00.16 以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81107.json) |
