@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 09:38(日本時間)
-- 登録: 6757 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 10:38(日本時間)
+- 登録: 6767 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 10:38 | **CVE-2026-141600**<br>CyberPanel 2.4.2以上3.0.12未満 | AIスキャナーのファイルAPIにOSコマンドインジェクションがあり、スキャン用トークンなどを持つ攻撃者がWebサイトのLinuxユーザー権限で任意のコマンドを実行するおそれがあります。3.0.12以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-141600 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141600.json) |
+| 12/02 10:38 | **CVE-2026-141599**<br>Trigger.dev 4.5.1以上4.8.10未満 | 実行のデバッグ用エンドポイントの認可不備により、組織メンバーが実行IDを知っていれば他メンバーの環境を含むAPIキーを平文で取得し悪用するおそれがあります。4.8.10以降へ更新し、APIキーの再発行を検討してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-141599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141599.json) |
+| 12/02 10:38 | **CVE-2026-141598**<br>wcmatch 13.0未満 | globstarを3つ以上含むパターンで照合すると正規表現の過剰なバックトラックが起き、短い入力でCPUを長時間占有されるおそれがあります。13.0以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141598 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141598.json) |
+| 12/02 10:38 | **CVE-2026-141596**<br>libexpat 2.11.0以前 | 内部実体内のCDATA区間でパーサーを中断するアプリケーションに細工されたXMLを与えると、NULLポインタ参照でクラッシュするおそれがあります。修正を含む版へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141596 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141596.json) |
+| 12/02 10:38 | **CVE-2026-141595**<br>libexpat 2.11.0以前 | 内部DTDで多数の属性を宣言したXMLを処理すると開始タグごとの走査でCPU使用量が二次的に増え、サービス停止につながるおそれがあります。修正を含む版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-141595 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141595.json) |
+| 12/02 10:38 | **CVE-2026-141594**<br>kafe2 2.11.0以前 | YAMLの安全でない読み込みにより、細工されたフィットやデータのYAMLファイルを読み込むと利用者の権限で任意のコードが実行されるおそれがあります。修正版へ更新し、信頼できないファイルを読み込まないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141594 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141594.json) |
+| 12/02 10:38 | **CVE-2026-141593**<br>HENDRICS 6.0〜8.5.1 | NetCDFファイルの値をeval()で評価するため、細工された.ncファイルを読み込むと任意のPythonコードが実行されるおそれがあります。修正コミットを含む版へ更新し、信頼できないファイルを読み込まないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141593.json) |
+| 12/02 10:38 | **CVE-2026-141592**<br>Kangas 2.4.12未満 | DataGridの説明文やフィルタ式の評価処理のサンドボックスを回避でき、細工された.datagridファイルを開くとサーバープロセスの権限で任意のPythonコードが実行されるおそれがあります。2.4.12以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141592.json) |
+| 12/02 10:38 | **CVE-2026-141591**<br>mcp-fetch-server 1.1.0以上1.2.0未満 | SSRF対策がIPv4射影IPv6アドレスなどを遮断できず、取得先URLを操作できる攻撃者がループバックや内部ホスト、クラウドのメタデータへアクセスするおそれがあります。1.2.0以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-141591 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141591.json) |
+| 12/02 10:38 | **CVE-2026-141590**<br>LimeSurvey 6.16.0以上7.10.0未満 | 参加者テーブルの復元処理に認可の欠陥があり、ログイン済みの利用者が他のアンケートの参加者の氏名・メールアドレス・回答用トークンを盗み出すおそれがあります。7.10.0以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-141590 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141590.json) |
 | 12/02 09:38 | **CVE-2026-89079**<br>WordPressプラグイン「Theme My Login」7.2.1以前 | 本人確認なしにパスワードを変更できる欠陥があり、未認証の攻撃者が管理者を含む任意のアカウントを乗っ取るおそれがあります。修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-89079 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89079.json) |
 | 12/02 09:38 | **CVE-2026-119164**<br>WordPressプラグイン「wpForo Forum」3.2.2以前 | プロフィール更新処理の副グループ指定の権限チェックに型の取り違えがあり、ログイン済みの利用者が権限を昇格できるおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-119164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119164.json) |
 | 12/02 09:38 | **CVE-2026-119163**<br>WordPressプラグイン「FunnelKit Automations」3.8.5.2以前 | bwfan_cart_idパラメータに時間ベースのSQLインジェクションがあり、未認証の攻撃者がデータベースから機密情報を引き出すおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-119163 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119163.json) |
