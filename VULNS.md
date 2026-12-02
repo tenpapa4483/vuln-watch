@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 14:37(日本時間)
-- 登録: 6778 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 15:38(日本時間)
+- 登録: 6779 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 15:38 | **CVE-2026-107203**<br>Red Hat Satellite 6(Foreman) | Foreman のドメイン/サブネットのインターフェースAPIが権限の検索フィルタを適用しないため、低権限の認証済みユーザーが閲覧権限のないホストのインターフェース情報を参照・変更できるおそれがあります。Red Hat の修正版を適用し、ユーザー権限の範囲を見直してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-107203 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107203.json) |
 | 12/02 14:37 | **CVE-2026-49928**<br>Android 17 QPR2 | 整数オーバーフローによる範囲外書き込みにより、近接(隣接ネットワーク)の攻撃者にユーザー操作なしでコードを実行されるおそれがあります。Android 17 QPR2 のセキュリティ更新を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-49928 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/49xxx/CVE-2026-49928.json) |
 | 12/02 14:37 | **CVE-2026-28601**<br>Android 17 QPR2 | 通知(Notification)機能のロジック不備により権限チェックを回避され、ローカルで権限昇格されるおそれがあります。Android 17 QPR2 のセキュリティ更新を適用してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-28601 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/28xxx/CVE-2026-28601.json) |
 | 12/02 13:37 | **CVE-2026-50240**<br>OpenShift Pipelines-as-Code 0.42.4未満、0.43.0〜0.48.2未満 | Repositoryリソースの作成者がPipelineRun作成権限を持つか検証しないため、限定的な権限のユーザーが攻撃者制御のパイプラインをedit権限付きのサービスアカウントで実行させ、権限昇格につながるおそれがあります。修正版(0.42.4/0.48.2以降、Red Hat OpenShift Pipelinesの更新)を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-50240 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/50xxx/CVE-2026-50240.json) |
