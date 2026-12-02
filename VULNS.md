@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 04:38(日本時間)
-- 登録: 7072 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 05:39(日本時間)
+- 登録: 7081 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 05:39 | **CVE-2026-95800**<br>HPE Networking SSE agent(Atmos Security Client and Agent)Windows版 3.107.3以前 | 特定条件下で、認証不要のリモート攻撃者がSYSTEM権限で任意のコードを実行し端末を完全に乗っ取るおそれがあります。HPEの修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-95800 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95800.json) |
+| 12/03 05:39 | **CVE-2026-142441**<br>netty-handler(Red Hat OpenShift Serverless など) | IPアクセス制御ルールの重複排除処理が許可・拒否を区別しないため、リモート攻撃者がアクセス制御を回避して保護されたサービスに到達できるおそれがあります。Red Hatの修正パッケージを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142441 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142441.json) |
+| 12/03 05:39 | **CVE-2026-142134**<br>AWS HealthOmics MCP Server 0.0.9以上0.1.10未満 | ワークフローのリント機能で検索パスが制御されておらず、細工したワークフローバンドルを渡されると任意のコードが実行されるおそれがあります。0.1.10以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-142134 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142134.json) |
+| 12/03 05:39 | **CVE-2026-141457**<br>Devolutions Server 2026.3.15.0以前 | パスワードリセット機能の不備により、委任されたユーザー管理権限を持つ攻撃者が組み込み管理者アカウントを乗っ取れるおそれがあります。2026.3.16または2026.2.26以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141457 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141457.json) |
+| 12/03 05:39 | **CVE-2026-141442**<br>Devolutions Server 2026.3.15.0以前 | エントリ複製機能のアクセス制御不備により、閲覧権限しかない攻撃者がエントリの添付ファイルやハンドブックを読み取れるおそれがあります。2026.3.16または2026.2.26以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141442 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141442.json) |
+| 12/03 05:39 | **CVE-2026-141441**<br>Devolutions Server 2026.3.15.0以前 | Synchronizerエントリ設定のパストラバーサルにより、認証済み攻撃者がサーバー上の任意のファイルを読み取れるおそれがあります。2026.3.16または2026.2.26以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141441 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141441.json) |
+| 12/03 05:39 | **CVE-2026-138114**<br>Devolutions Server 2026.3.15.0以前 | ログイン機能の認証不備により、認証なしの攻撃者が誤ったパスワードでドメインユーザーとしてログインできるおそれがあります。2026.3.16または2026.2.26以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-138114 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138114.json) |
+| 12/03 05:39 | **CVE-2026-137601**<br>Devolutions Server 2026.3.15.0以前 | Microsoft Entra IDによる外部IdPサインインで、低権限の認証済みユーザーがユーザー名を操作して他ユーザーのアカウントにアクセスできるおそれがあります。2026.3.16または2026.2.26以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-137601 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137601.json) |
+| 12/03 05:39 | **CVE-2026-103383**<br>Eclipse MWE 0.7.0〜2.27.0 | MWEワークフローをデバッグ中に、リモート攻撃者がクラスパス上の引数なしコンストラクタを持つ任意のクラスをインスタンス化させるおそれがあります。修正版への更新と、信頼できないネットワークでのデバッグ実行の回避が推奨されます。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-103383 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103383.json) |
 | 12/03 04:38 | **CVE-2026-81116**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 低権限のローカル攻撃者がスクリプトを注入できるおそれがあります。5.36.00.16以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81116 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81116.json) |
 | 12/03 04:38 | **CVE-2026-18543**<br>Fortra GoAnywhere MFT 7.10.3 未満 | 未認証の攻撃者が入力した内容がダッシュボードのログイン履歴ガジェットに保存され、管理者のブラウザで任意のJavaScriptが実行されるおそれがあります。7.10.3以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-18543 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18543.json) |
 | 12/03 04:38 | **CVE-2026-141547**<br>PDM 2.27.0 以上 2.29.8 未満 | リポジトリ内のpdm.tomlでキャッシュディレクトリを上書きでき、悪意あるリポジトリでpdmを実行すると任意のコードが実行されるおそれがあります。2.29.8以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-141547 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141547.json) |
