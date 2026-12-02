@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/02 08:38(日本時間)
-- 登録: 6752 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/02 09:38(日本時間)
+- 登録: 6757 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/02 09:38 | **CVE-2026-89079**<br>WordPressプラグイン「Theme My Login」7.2.1以前 | 本人確認なしにパスワードを変更できる欠陥があり、未認証の攻撃者が管理者を含む任意のアカウントを乗っ取るおそれがあります。修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-89079 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89079.json) |
+| 12/02 09:38 | **CVE-2026-119164**<br>WordPressプラグイン「wpForo Forum」3.2.2以前 | プロフィール更新処理の副グループ指定の権限チェックに型の取り違えがあり、ログイン済みの利用者が権限を昇格できるおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-119164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119164.json) |
+| 12/02 09:38 | **CVE-2026-119163**<br>WordPressプラグイン「FunnelKit Automations」3.8.5.2以前 | bwfan_cart_idパラメータに時間ベースのSQLインジェクションがあり、未認証の攻撃者がデータベースから機密情報を引き出すおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-119163 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119163.json) |
+| 12/02 09:38 | **CVE-2026-109224**<br>WordPressプラグイン「SureCart」4.9.4以前 | commentパラメータの入力検証と出力エスケープが不十分で、蓄積型クロスサイトスクリプティングにより閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-109224 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109224.json) |
+| 12/02 09:38 | **CVE-2026-104932**<br>WordPressプラグイン「Search Regex」3.5 | replace_all処理で信頼できない入力をデシリアライズするため、購読者以上の権限を持つ攻撃者がPHPオブジェクトを注入でき、条件次第で任意コード実行などにつながるおそれがあります。3.5.1以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-104932 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104932.json) |
 | 12/02 08:38 | **CVE-2026-138115**<br>Semtech AirLink OS 6.1.0.39未満(AMMモード) | AMMモードでLAN側クライアントやAMMトンネルの相手先がUI/REST APIの認証を回避し、ルーター設定の閲覧・変更(WANファイアウォールの無効化など)を行えるおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-138115](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138115.json) |
 | 12/02 08:38 | **CVE-2026-137266**<br>Semtech AirLink OS 5.0.0以上6.1.0.39未満 | コンテナ管理機能(ctrmgr)のシンボリックリンク追従の不備により、管理者権限を持つ攻撃者がボリューム外のファイルをroot権限で作成・置換し、機器のroot権限を得るおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新し、管理アクセスを信頼できる利用者に限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-137266](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137266.json) |
 | 12/02 08:38 | **CVE-2026-118856**<br>Semtech AirLink OS 6.1.0.39未満 | 秘密鍵が復元可能な eMudhra 中間CA配下の証明書を信頼してしまうため、通信経路上の攻撃者が更新・テレメトリ等のサーバーになりすまし、AMMモードではルーター設定にアクセスできるおそれがあります。AOS 6.2.0 または 6.1.0.39 以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-118856](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118856.json) |
