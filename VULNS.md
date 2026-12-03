@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 02:37(日本時間)
-- 登録: 7319 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/04 03:38(日本時間)
+- 登録: 7328 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 03:38 | **CVE-2026-144324**<br>i18n (Node.js) 0.15.4 未満 | オブジェクト形式で渡されたlocale値が検証されずパストラバーサルが起き、攻撃者がロケールディレクトリ外のJSONを読んだりファイルを作成したりできるおそれがあります。0.15.4以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-144324 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144324.json) |
+| 12/04 03:38 | **CVE-2026-144306**<br>Socket.IO (Engine.IO) 6.6.13 未満 | ポーリングのPOST本文を細かいチャンクに分けて送ると上限なくバッファされ、未認証の攻撃者がメモリを枯渇させられます。6.6.13以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144306 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144306.json) |
+| 12/04 03:38 | **CVE-2026-144304**<br>certifi (Python) 2019.03.09 以降 2026.10.18 未満 | 鍵漏えいにより失効した中間証明書を持つemSignのルート証明書が含まれており、通信を傍受できる攻撃者がTLSの通信先になりすませるおそれがあります。2026.10.18以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144304 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144304.json) |
+| 12/04 03:38 | **CVE-2026-144303**<br>websocket-driver (Node.js) 0.8.3 未満 | ハンドシェイクと同じTCPチャンクにフレームデータを含めると未初期化のパーサーで処理されて例外が発生し、未認証でプロセスを停止させられます。0.8.3以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144303 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144303.json) |
+| 12/04 03:38 | **CVE-2026-144302**<br>websocket-driver (Node.js) 0.8.3 未満 | Close送信後のメッセージ受信でサイズ上限が適用されず、未認証のクライアントが大量データを送り続けてメモリを枯渇させ、サーバーを停止させられます。0.8.3以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144302 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144302.json) |
+| 12/04 03:38 | **CVE-2026-144295**<br>websocket-driver (Node.js) 0.8.3 未満 | allowDrafts有効時に旧形式(draft-75/76)のメッセージをサイズ制限なしで蓄積するため、未認証の攻撃者がメモリ枯渇でサーバーを停止させられます。0.8.3以降へ更新するか、allowDraftsを無効にしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144295 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144295.json) |
+| 12/04 03:38 | **CVE-2026-144294**<br>websocket-driver (Ruby) 0.9.2 未満 | サーバーがCloseフレームを送った後もクライアントからのデータを上限なく受け付けるため、未認証の攻撃者がメモリを枯渇させてサーバーを停止させられます。0.9.2以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144294 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144294.json) |
+| 12/04 03:38 | **CVE-2026-128061**<br>BridgeLink 26.3.1 未満、Mirth Connect 4.7.1 以前(公式Dockerイメージ) | キーストアの認証情報が明示的に設定されない場合に既定値のまま残り、第三者に悪用されるおそれがあります。修正版へ更新し、キーストアの認証情報を必ず独自の値に設定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-128061 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128061.json) |
+| 12/04 03:38 | **CVE-2026-120353**<br>Apache Airflow Standard provider 1.22.0 未満 ほか(CNCF Kubernetes / Common SQL / Common AI provider) | TaskFlowデコレーターの引数がワーカー上でJinjaテンプレートとして二重評価され、DAG実行の権限しかない攻撃者でも任意コードを実行できるおそれがあります。各providerを修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-120353 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120353.json) |
 | 12/04 02:37 | **CVE-2026-144293**<br>websocket-driver(Ruby)0.9.2 未満 | allow_drafts を有効にしたサーバーで、終端のない旧形式フレームを送られるとメモリを消費し続けプロセスが停止するおそれがあります。0.9.2 以降へ更新するか allow_drafts を無効にしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144293 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144293.json) |
 | 12/04 02:37 | **CVE-2026-144292**<br>DOMPurify 3.5.0 未満 | SAFE_FOR_TEMPLATES 使用時に入れ子の form 要素を使った入力が再パース後にテンプレート式として組み立てられ、XSS につながるおそれがあります。3.5.0 以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-144292 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144292.json) |
 | 12/04 02:37 | **CVE-2026-144268**<br>Zealot 5.3.0〜6.2.2 | コラボレーター API の認可不備により、任意の API トークンを持つユーザーが自分をアプリ管理者に追加し、アプリの改ざん・削除をできるおそれがあります。修正版へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-144268 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144268.json) |
