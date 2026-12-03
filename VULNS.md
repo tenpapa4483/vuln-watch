@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 08:36(日本時間)
-- 登録: 7105 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 09:38(日本時間)
+- 登録: 7111 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 09:38 | **CVE-2026-142693**<br>walt.id Wallet API v2 1.2.1 未満 | resolve-offer エンドポイントに認証不要の SSRF があり、内部ホストへのリクエストを誘導されてクラウドのインスタンスロール認証情報などがエラー応答経由で漏えいするおそれがあります。1.2.1 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-142693 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142693.json) |
+| 12/03 09:38 | **CVE-2026-142692**<br>pound 4.17 以上 4.24 未満 | ヘッダー解析の整数アンダーフローにより、細工した Connection ヘッダーを含む1回のリクエストで認証なしにプロキシのワーカーを落とし、通信中の接続をすべて切断させられるおそれがあります。4.24 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142692.json) |
+| 12/03 09:38 | **CVE-2026-142691**<br>Dolibarr ERP CRM 8.0.0〜24.0.4(DAV_ALLOW_PUBLIC_DIR 有効時) | WebDAV の MOVE/COPY 処理で認証回避とパストラバーサルが可能で、認証なしに任意の PHP ファイルを配置されリモートコード実行に至るおそれがあります。修正コミットを含む版へ更新し、それまでは DAV_ALLOW_PUBLIC_DIR を無効にしてください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-142691 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142691.json) |
+| 12/03 09:38 | **CVE-2026-142475**<br>Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE(flash_img vendor_init サービス) | init.rk30board.rc の flash_img サービスに不適切な権限管理があり、低権限の攻撃者がリモートから端末を完全に掌握するおそれがあります(攻撃手法は公開済み、ベンダーは未回答)。修正版がないため、該当端末をネットワークから隔離するか使用を見合わせてください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142475 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142475.json) |
+| 12/03 09:38 | **CVE-2026-142474**<br>Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE(FotaUpdate.apk) | OTA 更新クライアントが完全性検証なしにコードをダウンロードするため、通信を細工されると不正なコードを導入されるおそれがあります(攻撃手法は公開済み、ベンダーは未回答)。修正版がないため、信頼できないネットワークでの更新を避け、端末を隔離してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142474 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142474.json) |
+| 12/03 09:38 | **CVE-2026-142473**<br>Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE(FactoryTest.apk) | 工場テスト用アプリにハードコードされた認証情報があり、リモートから悪用されるおそれがあります(攻撃手法は公開済み、ベンダーは未回答)。修正版がないため、該当アプリの無効化や端末のネットワーク隔離を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142473 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142473.json) |
 | 12/03 08:36 | **CVE-2026-142472**<br>Shenzhen Hugsun Technology OTT OTA Management Platform 2026.11 | 管理用REST APIの /api/v1/admin/device-model-options に認証がなく、リモートから認証なしで管理機能を操作されるおそれがあります(攻撃手法は公開済み、ベンダーは未回答)。修正版がないため管理APIを外部から到達できないよう制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142472 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142472.json) |
 | 12/03 07:38 | **CVE-2026-142612**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.37.x | 通常サイズの細工したJSONリクエストでCPUとメモリを大量消費させ、認証なしに少数の要求で全PHPワーカーを塞いでアプリを停止させられるおそれがあります。12.74.0 / 13.38.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142612.json) |
 | 12/03 07:38 | **CVE-2026-142610**<br>Laravel Framework 12.74.0 未満、13.0.0〜13.44.0 | multiple_of や他フィールドとの gt/gte/lt/lte 検証に極端な指数表記の数値を送られると、メモリとCPUを使い果たしてサービス停止に至るおそれがあります。12.74.0 / 13.44.1 以降へ更新するか、min/max等で値を先に制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142610.json) |
