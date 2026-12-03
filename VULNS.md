@@ -3,13 +3,13 @@
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
 - 最終チェック: 12/04 05:37(日本時間)
-- 登録: 7362 件 / 悪用確認あり: 81 件
+- 登録: 7362 件 / 悪用確認あり: 82 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
 | 12/04 05:37 | **CVE-2026-86092**<br>Zephyr RTOS 1.14.0〜4.5.0 未満 | I2S設定のシステムコール検証に競合状態があり、ユーザーモードのスレッドから権限昇格やメモリ破壊が起きるおそれがあります。4.5.0 以降に更新するか修正コミットを適用してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-86092 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86092.json) |
-| 12/04 05:37 | **CVE-2026-48356**<br>Adobe Commerce 2.4.9、2.4.8-p5、2.4.7-p10 以前など | 危険な種類のファイルを制限なくアップロードでき、利用者が細工されたページを開くと任意のコードが実行されるおそれがあります。APSB26-73 の修正版を適用してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-48356 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/48xxx/CVE-2026-48356.json) |
+| 12/04 05:37 | **CVE-2026-48356**<br>Adobe Commerce 2.4.9、2.4.8-p5、2.4.7-p10 以前など | 危険な種類のファイルを制限なくアップロードでき、利用者が細工されたページを開くと任意のコードが実行されるおそれがあります。APSB26-73 の修正版を適用してください。 | 9.3 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2026-10-27) | [CVE-2026-48356 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/48xxx/CVE-2026-48356.json)<br>[CISA KEV カタログ(cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json) |
 | 12/04 05:37 | **CVE-2026-18168**<br>IBM Financial Transaction Manager 4.0.6.0〜4.0.11.1 | JavaScript評価時の入力無害化が不十分なため、リモートの攻撃者が任意のコードを実行できるおそれがあります。IBM のアドバイザリに従い修正を適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-18168 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18168.json) |
 | 12/04 05:37 | **CVE-2026-18160**<br>IBM Financial Transaction Manager 4.0.6.0〜4.0.11.1 | 重要な機能に認証がないため、リモートの攻撃者が任意のコードを実行できるおそれがあります。IBM のアドバイザリに従い修正を適用してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-18160 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18160.json) |
 | 12/04 05:37 | **CVE-2026-144425**<br>Chainguard melange 0.46.0〜0.66.1 未満 | APK リポジトリやGitのURLに埋め込んだ資格情報が、既定のログレベルでログやエラーに出力されるおそれがあります。0.66.1 以降に更新し、公開ログを確認して資格情報を変更してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-144425 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144425.json) |
