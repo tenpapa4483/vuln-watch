@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 18:38(日本時間)
-- 登録: 7212 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/03 19:38(日本時間)
+- 登録: 7215 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 19:38 | **CVE-2026-109845**<br>Nozomi Networks Guardian Air(1.0.21 未満) | WPA ハンドシェイク処理で EAPOL-Key メッセージ内の PMKID データを十分に検証しないため、Wi-Fi の電波範囲にいる攻撃者が細工したメッセージ1つでセンサーをクラッシュさせられるおそれがあります。1.0.21 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-109845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109845.json) |
+| 12/03 19:38 | **CVE-2026-109578**<br>Nozomi Networks Guardian Air(1.0.21 未満) | BLE キャプチャ機能がアドバタイズされたデバイス名を十分に検証しないため、電波の届く範囲にいる認証不要の攻撃者が細工した BLE アドバタイズを送るだけでセンサーを停止させられるおそれがあります。1.0.21 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-109578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109578.json) |
+| 12/03 19:38 | **CVE-2026-107561**<br>Grafana OSS / Enterprise(12.4.16、13.0.14、13.1.11、13.2.7 未満) | コンタクトポイントのテスト権限だけを持つユーザーが、別の連携タイプや旧スキーマでテストを実行することで、保存された認証情報を任意の宛先へ送らせたりエラー応答から読み取ったりできるおそれがあります。修正版へ更新し、テスト権限の付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-107561 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107561.json) |
 | 12/03 18:38 | **CVE-2026-92373**<br>TeamViewer Remote Management - Backup アドオン(Windows版 26.11.1 未満) | バックアップアドオンのローカル IPC の認証・認可が不十分なため、ローカルユーザーが特権の復元処理を呼び出し SYSTEM 権限で任意のファイルを書き込み、権限昇格するおそれがあります。アドオンは自動更新されるため 26.11.1 以降になっていることを確認し、TeamViewer 本体も 15.84 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92373.json) |
 | 12/03 18:38 | **CVE-2026-125689**<br>TeamViewer Full Client / Portable(15.84 未満、旧Windows向け 15.64.11 未満 ほか) | TeamViewer のビューア側のフレーム復号処理に境界外書き込みがあり、攻撃者とのリモートセッション確立によりクラッシュや任意コード実行を招くおそれがあります。15.84 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-125689 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125689.json) |
 | 12/03 18:38 | **CVE-2026-125688**<br>TeamViewer Full Client(Linux版 15.84 未満、14.7.48879 未満、13.2.154021 未満) | Linux版 TeamViewer の画面イメージ復号処理に境界外書き込みがあり、細工されたセッション録画ファイルを開くか攻撃者の端末に接続すると、ユーザー権限で任意のコードを実行されるおそれがあります。15.84 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-125688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125688.json) |
