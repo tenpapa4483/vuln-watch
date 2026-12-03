@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 19:38(日本時間)
-- 登録: 7215 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/03 20:38(日本時間)
+- 登録: 7218 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 20:38 | **CVE-2026-143808**<br>agent0ai agent-zero 2.16 まで | API 認証ミドルウェアの認証欠如により、リモートから認証なしで API を操作されるおそれがあり、攻撃コードも公開されています。修正版への更新か、外部からのアクセス制限を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-143808 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143808.json) |
+| 12/03 20:38 | **CVE-2026-119584**<br>389 Directory Server(389-ds-base、Red Hat Directory Server 11 ほか) | 部分一致フィルタを細工した LDAP 検索要求を繰り返し送るとメモリリークが起き、メモリ枯渇によりサービス停止に陥るおそれがあります。修正版パッケージへ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-119584 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119584.json) |
+| 12/03 20:38 | **CVE-2026-118472**<br>389 Directory Server(Red Hat Directory Server 11 ほか) | ソート制御と VLV の byValue 指定を組み合わせた細工した検索要求により、NULL ポインタ参照でサーバーが停止させられるおそれがあります。Red Hat 等の修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-118472 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118472.json) |
 | 12/03 19:38 | **CVE-2026-109845**<br>Nozomi Networks Guardian Air(1.0.21 未満) | WPA ハンドシェイク処理で EAPOL-Key メッセージ内の PMKID データを十分に検証しないため、Wi-Fi の電波範囲にいる攻撃者が細工したメッセージ1つでセンサーをクラッシュさせられるおそれがあります。1.0.21 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-109845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109845.json) |
 | 12/03 19:38 | **CVE-2026-109578**<br>Nozomi Networks Guardian Air(1.0.21 未満) | BLE キャプチャ機能がアドバタイズされたデバイス名を十分に検証しないため、電波の届く範囲にいる認証不要の攻撃者が細工した BLE アドバタイズを送るだけでセンサーを停止させられるおそれがあります。1.0.21 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-109578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109578.json) |
 | 12/03 19:38 | **CVE-2026-107561**<br>Grafana OSS / Enterprise(12.4.16、13.0.14、13.1.11、13.2.7 未満) | コンタクトポイントのテスト権限だけを持つユーザーが、別の連携タイプや旧スキーマでテストを実行することで、保存された認証情報を任意の宛先へ送らせたりエラー応答から読み取ったりできるおそれがあります。修正版へ更新し、テスト権限の付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-107561 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107561.json) |
