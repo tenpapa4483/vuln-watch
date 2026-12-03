@@ -2,12 +2,24 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 10:37(日本時間)
-- 登録: 7118 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 11:38(日本時間)
+- 登録: 7130 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 11:38 | **CVE-2026-75119**<br>IBM iDb2 Mirror for i(7.4、7.5、7.6) | 認可処理の不備により、遠隔の攻撃者が任意の CL コマンドを実行できるおそれがあります。IBM の修正を早急に適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-75119 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/75xxx/CVE-2026-75119.json) |
+| 12/03 11:38 | **CVE-2026-142780**<br>Simple Donation For Woo Lite(WordPress、1.0.1 未満) | 未認証の攻撃者が負の寄付額をカートに追加して支払総額を不正に減らし、商品を安く注文できるおそれがあります。1.0.1 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142780 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142780.json) |
+| 12/03 11:38 | **CVE-2026-142526**<br>livealvi Car-Rental-Service-Php-Project(コミット 4748996 まで) | add_car_handler.php の画像アップロードに制限がなく、遠隔から不正なファイルをアップロードされるおそれがあります。攻撃手法が公開されているため、利用を控えるか対策を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142526 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142526.json) |
+| 12/03 11:38 | **CVE-2026-142524**<br>Dipali-Patil-11 Orphanage_Management_System_Php(ローリングリリース) | donation-form.php の program パラメータに SQL インジェクションがあり、遠隔から悪用されるおそれがあります。攻撃手法が公開されているため、利用を控えるか入力検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142524 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142524.json) |
+| 12/03 11:38 | **CVE-2026-131585**<br>IBM AIX 7.2/7.3、VIOS 4.1(NIM) | 証明書発行時のホスト識別の検証不備により、条件によっては未認証の攻撃者が NIM マスターになりすませるおそれがあります。IBM の修正を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-131585 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131585.json) |
+| 12/03 11:38 | **CVE-2026-129270**<br>IBM Db2 for LUW(11.5.0〜11.5.9、12.1.0〜12.1.5) | インストール時のファイル検証が不十分で、ローカルの認証済みユーザーが任意のコマンドを実行できるおそれがあります。IBM の修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-129270 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129270.json) |
+| 12/03 11:38 | **CVE-2026-127176**<br>IBM PowerVM VIOS 4.1 | 検索パスの制御不備により、ローカルの権限を持つユーザーが権限を昇格できるおそれがあります。IBM の修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-127176 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127176.json) |
+| 12/03 11:38 | **CVE-2026-126931**<br>IBM AIX 7.2/7.3、VIOS 4.1 | 競合状態により、ローカルの攻撃者が権限昇格やサービス妨害を起こせるおそれがあります。IBM の修正を適用してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-126931 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126931.json) |
+| 12/03 11:38 | **CVE-2026-126924**<br>IBM AIX 7.2/7.3、VIOS 4.1(NIM) | NIM の認可の不備により、認証済みの攻撃者が他の管理対象クライアントに NIM コマンドを実行できるおそれがあります。IBM の修正を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-126924 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126924.json) |
+| 12/03 11:38 | **CVE-2026-126923**<br>IBM AIX 7.2/7.3、VIOS 4.1(NIM) | NIM の IP アドレス検証の不備により、認証済みの遠隔攻撃者がセキュリティ制限を回避できるおそれがあります。IBM の修正を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-126923 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126923.json) |
+| 12/03 11:38 | **CVE-2026-121834**<br>IBM AIX 7.2/7.3、VIOS 4.1 | OS コマンドインジェクションにより、ローカルの攻撃者が任意のコマンドを実行できるおそれがあります。IBM の修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-121834 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121834.json) |
+| 12/03 11:38 | **CVE-2026-118955**<br>IBM AIX 7.2/7.3、VIOS 4.1 | コマンド中の特殊文字の無害化が不十分で、条件によっては遠隔の攻撃者が任意のコマンドを実行できるおそれがあります。IBM の修正を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-118955 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118955.json) |
 | 12/03 10:37 | **CVE-2026-142476**<br>Webkul Bagisto(2.4.10 まで) | カート追加処理(Simple.php の prepareForCart)でファイルアップロードの制限がなく、遠隔から不正なファイルをアップロードされるおそれがあります。攻撃手法が公開されているため、2.4.11 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142476 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142476.json) |
 | 12/03 10:37 | **CVE-2026-138179**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | OSコマンドインジェクションにより、ローカルの攻撃者が権限を昇格して任意のコードを実行できるおそれがあります。IBM が提供する修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138179 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138179.json) |
 | 12/03 10:37 | **CVE-2026-138178**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | OSコマンドインジェクションにより、ローカルの攻撃者が任意のコードを実行できるおそれがあります。IBM が提供する修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138178 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138178.json) |
