@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 17:38(日本時間)
-- 登録: 7205 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/03 18:38(日本時間)
+- 登録: 7212 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 18:38 | **CVE-2026-92373**<br>TeamViewer Remote Management - Backup アドオン(Windows版 26.11.1 未満) | バックアップアドオンのローカル IPC の認証・認可が不十分なため、ローカルユーザーが特権の復元処理を呼び出し SYSTEM 権限で任意のファイルを書き込み、権限昇格するおそれがあります。アドオンは自動更新されるため 26.11.1 以降になっていることを確認し、TeamViewer 本体も 15.84 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92373.json) |
+| 12/03 18:38 | **CVE-2026-125689**<br>TeamViewer Full Client / Portable(15.84 未満、旧Windows向け 15.64.11 未満 ほか) | TeamViewer のビューア側のフレーム復号処理に境界外書き込みがあり、攻撃者とのリモートセッション確立によりクラッシュや任意コード実行を招くおそれがあります。15.84 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-125689 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125689.json) |
+| 12/03 18:38 | **CVE-2026-125688**<br>TeamViewer Full Client(Linux版 15.84 未満、14.7.48879 未満、13.2.154021 未満) | Linux版 TeamViewer の画面イメージ復号処理に境界外書き込みがあり、細工されたセッション録画ファイルを開くか攻撃者の端末に接続すると、ユーザー権限で任意のコードを実行されるおそれがあります。15.84 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-125688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125688.json) |
+| 12/03 18:38 | **CVE-2026-125687**<br>TeamViewer Full Client / Host(Windows版 15.84 未満、旧OS向け 15.64.11 未満、14.7.48879 未満 ほか) | TeamViewer サービスのローカル IPC のアクセス制御不備により、低権限のローカルユーザーがログ出力先の設定を操作して SYSTEM 権限へ昇格するおそれがあります。15.84 以降(旧Windows向けは 15.64.11 以降)へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-125687 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125687.json) |
+| 12/03 18:38 | **CVE-2026-125686**<br>TeamViewer Full Client / Host(Windows版 15.80 以上 15.84 未満) | TeamViewer のオーディオ用カーネルドライバ(TV_Audio.sys)の入力検証不備により、低権限のローカルユーザーがカーネルメモリを書き換えて SYSTEM 権限を取得するおそれがあります。15.84 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-125686 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125686.json) |
+| 12/03 18:38 | **CVE-2026-118469**<br>Red Hat Directory Server 11 / 12(389-ds-base) | 389 Directory Server で VLV 要求の beforeCount に負の値を送ると整数アンダーフローにより巨大なメモリ確保が発生し、認証なしでサービス停止を引き起こされるおそれがあります。Red Hat の修正パッケージを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-118469 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118469.json) |
+| 12/03 18:38 | **CVE-2026-111586**<br>TeamViewer Full Client / Host(Linux版 15.84 未満、14.7.48879 未満、13.2.154021 未満) | Linux版 TeamViewer のファイル転送でシンボリックリンクの検証が不十分なため、攻撃者が用意した相手に接続すると任意の場所にファイルを書き込まれ、ユーザー権限でコードを実行されるおそれがあります。15.84 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-111586 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111586.json) |
 | 12/03 17:38 | **CVE-2026-92352**<br>Unisoc Modem(T8100、T9100) | 細工した5G NR RRCセットアップメッセージを受けるとモデムが一時的にサービス停止するおそれがあります。端末メーカーのアップデートを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92352 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92352.json) |
 | 12/03 17:38 | **CVE-2026-92351**<br>Unisoc Modem(T8100、T9100) | 細工した5G NR RRCメッセージを受けるとモデムが一時的にサービス停止するおそれがあります。端末メーカーのアップデートを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92351 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92351.json) |
 | 12/03 17:38 | **CVE-2026-92350**<br>Unisoc Modem(T8100、T9100) | 端末登録後に細工したメッセージ列を受けるとモデムが一時的にサービス停止するおそれがあります。端末メーカーのアップデートを適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92350 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92350.json) |
