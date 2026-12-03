@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 14:38(日本時間)
-- 登録: 7156 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/03 15:38(日本時間)
+- 登録: 7160 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 15:38 | **CVE-2026-142696**<br>Textpattern CMS 4.9.1 以前 | file_download タグの sort 引数を通じた SQL インジェクションにより、データベースの情報を不正に操作・取得されるおそれがあります。攻撃手法が公開済みのため、4.9.2 へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142696 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142696.json) |
+| 12/03 15:38 | **CVE-2026-142695**<br>Textpattern CMS 4.9.1 以前 | ログイン処理(txp_auth.php の doTxpValidate)に認証回避の欠陥があり、リモートから認証を迂回されるおそれがあります。攻撃手法が公開済みのため、4.9.2 へ速やかに更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142695 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142695.json) |
+| 12/03 15:38 | **CVE-2026-135701**<br>Ash (Elixir, ash-project) 3.4.44〜3.38.x | 実行時ポリシーチェックに必要な属性が未ロードや既定値のまま渡されるため、本来禁止されるレコードの読み取り・更新・削除が許可されるおそれがあります。3.39.0 以降へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-135701 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135701.json) |
+| 12/03 15:38 | **CVE-2026-126333**<br>Ash (Elixir, ash-project) 3.4.44〜3.38.x | ポリシーの forbid_if / authorize_unless が実行時チェックで逆に評価され、禁止すべきレコードの読み取りや(3.33.0以降は)更新・削除を許してしまう認可不備です。3.39.0 以降へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-126333 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126333.json) |
 | 12/03 14:38 | **CVE-2026-81117**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 より前 | 通信のネゴシエーションで弱い暗号方式に格下げできるため、ローカルの低権限ユーザーに不正アクセスされるおそれがあります。DSA-2026-507 に従い 5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81117 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81117.json) |
 | 12/03 14:38 | **CVE-2021-21975**<br>VMware vRealize Operations Manager 8.4 より前 | API のサーバーサイドリクエストフォージェリにより、ネットワーク経由で管理者の認証情報を窃取されるおそれがあります。VMSA-2021-0004 の修正版へ更新し、API へのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2022-01-18 追加、CISA が記録を更新) | [CVE-2021-21975 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2021/21xxx/CVE-2021-21975.json) |
 | 12/03 14:38 | **CVE-2020-16846**<br>SaltStack Salt 3002 まで(Salt API と SSH クライアント有効時) | Salt API に細工したリクエストを送られると、シェルインジェクションで任意のコマンドを実行されるおそれがあります。修正版へ更新し、Salt API を外部に公開しないでください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、CISA が記録を更新) | [CVE-2020-16846 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/16xxx/CVE-2020-16846.json) |
