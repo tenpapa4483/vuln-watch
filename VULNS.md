@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 21:39(日本時間)
-- 登録: 7244 件 / 悪用確認あり: 81 件
+- 最終チェック: 12/03 22:38(日本時間)
+- 登録: 7246 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 22:38 | **CVE-2026-143811**<br>Survey Project 2.0〜2.5(Filemanager) | filemanager.ashx の mode 引数の処理不備により、認証なしで任意ファイルをアップロードされる恐れがあり、攻撃コードも公開されています。ベンダーの対応がないため、該当コンポーネントへの外部アクセスを遮断するなどの緩和策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-143811 (CVE Record, VulDB)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143811.json) |
+| 12/03 22:38 | **CVE-2026-138703**<br>Progress Telerik.DataSource 4.1.1 以前 | テキストフィルタのパーサに無制限の再帰があり、細工された入力でスタックを使い果たしてホストプロセスが停止し、サービス拒否に陥る可能性があります。Telerik.DataSource 4.1.2 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138703 (CVE Record, ProgressSoftware)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138703.json) |
 | 12/03 21:37 | **CVE-2026-93648**<br>Zimbra Collaboration Suite 10.1.0〜10.1.20 | 細工した iCalendar の主催者アドレスにより、受信者が「新しい時間を提案」を開いた際に任意のスクリプトが実行される格納型 XSS です。10.1.21 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-93648 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93648.json) |
 | 12/03 21:37 | **CVE-2026-93646**<br>Zimbra Collaboration Suite 10.1.16〜10.1.19(OnlyOffice 連携) | OnlyOffice のエディタ用トークンで任意の DocBuilder スクリプトが許可されてしまい、サーバー上で任意の処理を実行されるおそれがあります。10.1.20 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-93646 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93646.json) |
 | 12/03 21:37 | **CVE-2026-93645**<br>Zimbra Collaboration Suite 10.1.0〜10.1.20 | zmstat-fd のログローテーション処理のコマンドインジェクションにより、zimbra ユーザーから root 権限へ昇格されるおそれがあります。10.1.21 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93645 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93645.json) |
