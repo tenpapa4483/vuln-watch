@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 12:38(日本時間)
-- 登録: 7147 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 13:38(日本時間)
+- 登録: 7150 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 13:38 | **CVE-2026-84107**<br>IBM Guardium Data Protection 12.2 | 機密情報がログに平文で保存されるため、ローカルの低権限ユーザーにその情報を読み取られるおそれがあります。IBMの修正を適用し、ログへのアクセス権限を見直してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-84107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84107.json) |
+| 12/03 13:38 | **CVE-2026-133442**<br>Hibernate ORM 7.0.0.Beta2〜7.2.25.Final、7.3.0.CR1〜7.4.16.Final、8.0.0.Alpha1〜8.0.0.CR1 | SQLインジェクションにより、細工したSQLを送られるとバックエンドDBの情報を閲覧・追加・改ざん・削除されるおそれがあります。影響範囲より新しい修正版へ更新し、アプリで外部入力をクエリに直接組み込んでいないか確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133442 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133442.json) |
+| 12/03 13:38 | **CVE-2026-125618**<br>IBM Aspera HTTP Gateway 1.4.1〜2.3.5 | 入力値の検証不備により、認証なしの攻撃者が高い権限で任意のコマンドを実行できるおそれがあります。IBMのセキュリティ情報に従い修正版へ早急に更新し、それまで外部からのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125618 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125618.json) |
 | 12/03 12:38 | **CVE-2026-86854**<br>IBM Process Mining 2.0.0〜2.2.1 IF001 | 認証済みユーザーが十分なサンドボックスなしに任意の Python コード(OS コマンドや外部通信を含む)を実行できるおそれがあります。IBM の修正を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-86854 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86854.json) |
 | 12/03 12:38 | **CVE-2026-85027**<br>IBM InfoSphere Information Server 11.7.0.0〜11.7.1.6 | 入力検証の不備により、認証済みの遠隔攻撃者が任意のコードを実行できるおそれがあります。IBM の修正を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-85027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85027.json) |
 | 12/03 12:38 | **CVE-2026-128877**<br>IBM Langflow OSS 1.0.0〜1.13.0(エージェント MCP エンドポイント) | Host ヘッダーを信頼して内部リクエストの宛先を決めるため、認証済み攻撃者が SSRF により内部サービスへ到達したり、認証情報や環境変数の秘密を窃取したりできるおそれがあります。Langflow を IBM の修正版へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-128877 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128877.json) |
