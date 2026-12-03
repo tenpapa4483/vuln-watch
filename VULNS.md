@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 09:38(日本時間)
-- 登録: 7111 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 10:37(日本時間)
+- 登録: 7118 件 / 悪用確認あり: 76 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 10:37 | **CVE-2026-142476**<br>Webkul Bagisto(2.4.10 まで) | カート追加処理(Simple.php の prepareForCart)でファイルアップロードの制限がなく、遠隔から不正なファイルをアップロードされるおそれがあります。攻撃手法が公開されているため、2.4.11 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142476 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142476.json) |
+| 12/03 10:37 | **CVE-2026-138179**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | OSコマンドインジェクションにより、ローカルの攻撃者が権限を昇格して任意のコードを実行できるおそれがあります。IBM が提供する修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138179 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138179.json) |
+| 12/03 10:37 | **CVE-2026-138178**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | OSコマンドインジェクションにより、ローカルの攻撃者が任意のコードを実行できるおそれがあります。IBM が提供する修正を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-138178 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138178.json) |
+| 12/03 10:37 | **CVE-2026-13136**<br>Synology MailPlus Server(4.0.1-21663 / 4.0.1-31663 未満) | リモートサービスの認可不備により、認証なしの遠隔攻撃者が任意ファイルの読み書きやサービス停止を引き起こすおそれがあります。Synology のアドバイザリ(Synology-SA-26:11)に従い 4.0.1-21663 / 4.0.1-31663 以降へ更新してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-13136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13136.json) |
+| 12/03 10:37 | **CVE-2026-121835**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | OSコマンドの特殊文字の無害化が不十分で、リモートの攻撃者が任意のコマンドを実行できるおそれがあります。IBM が提供する修正を早急に適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-121835 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121835.json) |
+| 12/03 10:37 | **CVE-2026-119106**<br>IBM AIX 7.2 / 7.3、PowerVM VIOS 4.1 | ヒープベースのバッファオーバーフローにより、リモートの攻撃者が任意のコードを実行できるおそれがあります。IBM のセキュリティ情報に従い修正(APAR/ifix)を適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-119106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119106.json) |
+| 12/03 10:37 | **CVE-2025-15660**<br>Synology MailPlus Server(4.0.0-21657 / 4.0.0-31657 未満) | 内部の redis で暗号学的に弱い乱数が使われており、隣接ネットワークの攻撃者が任意ファイルの読み書きやサービス停止を行えるおそれがあります。4.0.0-21657 / 4.0.0-31657 以降(できれば最新版)へ更新してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2025-15660 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/15xxx/CVE-2025-15660.json) |
 | 12/03 09:38 | **CVE-2026-142693**<br>walt.id Wallet API v2 1.2.1 未満 | resolve-offer エンドポイントに認証不要の SSRF があり、内部ホストへのリクエストを誘導されてクラウドのインスタンスロール認証情報などがエラー応答経由で漏えいするおそれがあります。1.2.1 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-142693 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142693.json) |
 | 12/03 09:38 | **CVE-2026-142692**<br>pound 4.17 以上 4.24 未満 | ヘッダー解析の整数アンダーフローにより、細工した Connection ヘッダーを含む1回のリクエストで認証なしにプロキシのワーカーを落とし、通信中の接続をすべて切断させられるおそれがあります。4.24 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-142692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142692.json) |
 | 12/03 09:38 | **CVE-2026-142691**<br>Dolibarr ERP CRM 8.0.0〜24.0.4(DAV_ALLOW_PUBLIC_DIR 有効時) | WebDAV の MOVE/COPY 処理で認証回避とパストラバーサルが可能で、認証なしに任意の PHP ファイルを配置されリモートコード実行に至るおそれがあります。修正コミットを含む版へ更新し、それまでは DAV_ALLOW_PUBLIC_DIR を無効にしてください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-142691 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142691.json) |
