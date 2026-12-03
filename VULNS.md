@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/03 13:38(日本時間)
-- 登録: 7150 件 / 悪用確認あり: 76 件
+- 最終チェック: 12/03 14:38(日本時間)
+- 登録: 7156 件 / 悪用確認あり: 81 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/03 14:38 | **CVE-2026-81117**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 より前 | 通信のネゴシエーションで弱い暗号方式に格下げできるため、ローカルの低権限ユーザーに不正アクセスされるおそれがあります。DSA-2026-507 に従い 5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81117 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81117.json) |
+| 12/03 14:38 | **CVE-2021-21975**<br>VMware vRealize Operations Manager 8.4 より前 | API のサーバーサイドリクエストフォージェリにより、ネットワーク経由で管理者の認証情報を窃取されるおそれがあります。VMSA-2021-0004 の修正版へ更新し、API へのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2022-01-18 追加、CISA が記録を更新) | [CVE-2021-21975 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2021/21xxx/CVE-2021-21975.json) |
+| 12/03 14:38 | **CVE-2020-16846**<br>SaltStack Salt 3002 まで(Salt API と SSH クライアント有効時) | Salt API に細工したリクエストを送られると、シェルインジェクションで任意のコマンドを実行されるおそれがあります。修正版へ更新し、Salt API を外部に公開しないでください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、CISA が記録を更新) | [CVE-2020-16846 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/16xxx/CVE-2020-16846.json) |
+| 12/03 14:38 | **CVE-2020-0069**<br>Android(MediaTek Command Queue ドライバ搭載端末。2020年3月パッチ未適用) | MediaTek のドライバの入力検証不備により、ローカルのアプリが root 権限を取得できるおそれがあります。2020年3月以降のパッチを適用し、未対応端末の利用を避けてください。 | 7.8 (高)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(CISA が記録を更新) | [CVE-2020-0069 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/0xxx/CVE-2020-0069.json) |
+| 12/03 14:38 | **CVE-2020-0041**<br>Android(Linux カーネル binder。2020年3月パッチ未適用の端末) | binder の境界チェック不備による範囲外書き込みで、ローカルのアプリが権限昇格できるおそれがあります。2020年3月以降のセキュリティパッチを適用してください。 | 7.8 (高)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(CISA が記録を更新) | [CVE-2020-0041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/0xxx/CVE-2020-0041.json) |
+| 12/03 14:38 | **CVE-2019-2215**<br>Android(Linux カーネル binder ドライバ。2019年10月パッチ未適用の端末) | binder の解放後使用により、悪意あるアプリからカーネル権限へ昇格されるおそれがあります。2019年10月以降のセキュリティパッチを適用し、更新が提供されない古い端末は利用を見直してください。 | 7.8 (高)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、CISA が記録を更新) | [CVE-2019-2215 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2019/2xxx/CVE-2019-2215.json) |
 | 12/03 13:38 | **CVE-2026-84107**<br>IBM Guardium Data Protection 12.2 | 機密情報がログに平文で保存されるため、ローカルの低権限ユーザーにその情報を読み取られるおそれがあります。IBMの修正を適用し、ログへのアクセス権限を見直してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-84107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84107.json) |
 | 12/03 13:38 | **CVE-2026-133442**<br>Hibernate ORM 7.0.0.Beta2〜7.2.25.Final、7.3.0.CR1〜7.4.16.Final、8.0.0.Alpha1〜8.0.0.CR1 | SQLインジェクションにより、細工したSQLを送られるとバックエンドDBの情報を閲覧・追加・改ざん・削除されるおそれがあります。影響範囲より新しい修正版へ更新し、アプリで外部入力をクエリに直接組み込んでいないか確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133442 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133442.json) |
 | 12/03 13:38 | **CVE-2026-125618**<br>IBM Aspera HTTP Gateway 1.4.1〜2.3.5 | 入力値の検証不備により、認証なしの攻撃者が高い権限で任意のコマンドを実行できるおそれがあります。IBMのセキュリティ情報に従い修正版へ早急に更新し、それまで外部からのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125618 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125618.json) |
