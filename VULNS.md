@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 13:37(日本時間)
-- 登録: 7584 件 / 悪用確認あり: 82 件
+- 最終チェック: 12/04 14:37(日本時間)
+- 登録: 7587 件 / 悪用確認あり: 84 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 14:37 | **CVE-2020-3580**<br>Cisco ASA / Firepower Threat Defense(Web サービスインターフェース、修正版未適用) | Web サービスインターフェースの入力検証不備により、認証なしで利用者に対するクロスサイトスクリプティング攻撃を受けるおそれがあります。Cisco の修正版ソフトウェアへ更新してください。 | 6.1 (中)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、ランサムウェアでの悪用も既知) | [CVE-2020-3580 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/3xxx/CVE-2020-3580.json)<br>[CISA KEV カタログ(cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json) |
+| 12/04 14:37 | **CVE-2020-17144**<br>Microsoft Exchange Server 2010 SP3(Update Rollup 31 まで) | コマンドレット引数の検証不備により、認証済みの攻撃者にリモートで任意のコードを実行されるおそれがあります。2020年12月のセキュリティ更新を適用し、サポート終了済みの Exchange 2010 は移行を検討してください。 | 8.4 (高)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、CVE 記録が更新) | [CVE-2020-17144 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/17xxx/CVE-2020-17144.json)<br>[CISA KEV カタログ(cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json) |
+| 12/04 14:37 | **CVE-2020-17141**<br>Microsoft Exchange Server 2016 CU17/CU18、2019 CU6/CU7 | Exchange Server の不備により、リモートで任意のコードを実行されるおそれがあります。2020年12月のセキュリティ更新プログラムを適用してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2020-17141 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/17xxx/CVE-2020-17141.json) |
 | 12/04 13:37 | **CVE-2026-136988**<br>ThemeComplete Extra Product Options & Add-Ons for WooCommerce(WordPress)7.6.2 以前 | WooCommerce Bookings などと併用している場合、予約料金計算の処理経由でファイル形式の検査が働かず、未認証の攻撃者が PHP ファイルをアップロードしてサーバー上でコードを実行できるおそれがあります。修正版へ更新し、更新までは該当プラグインの無効化を検討してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-136988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136988.json) |
 | 12/04 12:38 | **CVE-2026-143219**<br>Linux カーネル ネットワーク(SO_CNX_ADVICE)(4.6 以降。7.4-rc3 で修正) | SO_CNX_ADVICE の処理が RCU で保護されず、ローカルで解放済みメモリ使用による権限昇格やクラッシュが起きるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-143219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143219.json) |
 | 12/04 12:38 | **CVE-2026-143218**<br>Linux カーネル ネットワーク(近隣確認)(4.11 以降。7.4-rc3 で修正) | sock_confirm_neigh() が完全なソケットか確認せず、ローカルで型の取り違えによるメモリ破壊やクラッシュが起きるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-143218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143218.json) |
