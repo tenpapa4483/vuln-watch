@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 21:37(日本時間)
-- 登録: 7615 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/04 22:37(日本時間)
+- 登録: 7619 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 22:37 | **CVE-2026-139866**<br>Liderahenk 3.5.7 未満 | ユーザーが指定するキーによる認可回避の不備があり、権限のない利用者が他者のデータや管理機能にアクセスできるおそれがあります。3.5.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-139866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139866.json) |
+| 12/04 22:37 | **CVE-2026-139828**<br>Liderahenk 3.5.7 未満 | LDAPクエリへの入力の無害化が不十分で、LDAPインジェクションにより認証情報や登録情報の不正な参照・操作が行われるおそれがあります。3.5.7 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-139828 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139828.json) |
+| 12/04 22:37 | **CVE-2026-137408**<br>Eclipse Yasson 1.0〜1.0.11、2.0〜2.0.4、3.0〜3.0.6 | 数値のデシリアライズ時に桁数制限がなく、非常に長い数値を含むJSONを送られるとCPUを長時間占有され、サービス拒否に陥るおそれがあります。1.0.12/2.0.5/3.0.7 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-137408 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137408.json) |
+| 12/04 22:37 | **CVE-2025-41016**<br>Davantis DFUSION 186.1 未満(177.7 で確認) | アクセス制御の不備により、認証なしでアラーム発生時の監視カメラの画像・動画を取得されるおそれがあります。修正版(186.1 以降)へ更新し、管理画面を外部公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2025-41016 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/41xxx/CVE-2025-41016.json) |
 | 12/04 21:37 | **CVE-2026-136376**<br>Joomla 拡張 JoomRecipe 1.0.0〜6.9.8 | レシピ検索の時間フィルタの検証不備により SQL インジェクションを受けるおそれがあります。修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136376 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136376.json) |
 | 12/04 21:37 | **CVE-2026-136372**<br>Joomla 拡張 JoomInvoice 1.0.0〜6.5.2 | メール送信した請求書 PDF が公開フォルダに保存され、認証なしで閲覧されるおそれがあります。修正版へ更新し、公開フォルダ内の PDF を削除・保護してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-136372 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136372.json) |
 | 12/04 21:37 | **CVE-2026-136369**<br>Joomla 拡張 JoomInvoice 1.0.0〜6.5.2 | 検索や日付フィルタの入力がエスケープされず、一部は認証なしで SQL インジェクションを受けるおそれがあります。修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136369 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136369.json) |
