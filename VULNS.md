@@ -2,8 +2,8 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 15:37(日本時間)
-- 登録: 7589 件 / 悪用確認あり: 84 件
+- 最終チェック: 12/04 16:37(日本時間)
+- 登録: 7589 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
@@ -333,7 +333,7 @@
 | 12/04 00:38 | **CVE-2026-137845**<br>Zimbra Collaboration Suite 10.1.0〜10.1.21 | Host ヘッダーで MTA 認証経路を装うことで、アプリ専用パスワードを通常の Web/SOAP セッションに交換できる認証不備です。ベンダーの修正版・回避策を確認し適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-137845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137845.json) |
 | 12/04 00:38 | **CVE-2026-133950**<br>WordPress プラグイン LearnPress 4.5.0 以前 | コース設定の値が安全でない形で逆シリアライズされ、認証済みユーザーが PHP オブジェクトを注入できます。他のプラグイン等に悪用可能なガジェットがあればコード実行に至るため、修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-133950 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133950.json) |
 | 12/04 00:38 | **CVE-2026-126725**<br>Drupal GraphQL Core Schema モジュール 1.0.29 未満 | Drupal 用 GraphQL Core Schema モジュールの認可不備により、本来アクセスできないデータや操作に到達されるおそれがあります。1.0.29 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-126725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126725.json) |
-| 12/03 23:38 | **CVE-2026-87887**<br>Acronis Backup plugin for cPanel & WHM(Linux)1.9.3.1031 未満・1.9.4、Acronis Backup extension for Plesk(Linux)1.8.12.659 未満 | 認可の不備により機密情報が漏えいする恐れがあります。修正ビルドへ更新し、1.9.4 利用者は 1.9.3 系の修正版へ戻してください。 | 7.5 (高)<br>v3.0 | 確認されていない | [CVE-2026-87887 (CVE Record, Acronis)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87887.json) |
+| 12/03 23:38 | **CVE-2026-87887**<br>Acronis Backup plugin for cPanel & WHM(Linux)1.9.3.1031 未満・1.9.4、Acronis Backup extension for Plesk(Linux)1.8.12.659 未満 | Acronis Backup の cPanel & WHM 向けプラグインおよび Plesk 向け拡張に認可の不備があり、機密情報が漏えいするおそれがあります。実際の悪用が確認されているため、直ちに修正ビルドへ更新してください(1.9.4 利用者は 1.9.3 系の修正版へ戻す)。 | 7.5 (高)<br>v3.0 | **悪用確認あり**<br>CISA KEV に追加(2026-12-03) | [CVE-2026-87887 (CVE Record, Acronis)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87887.json)<br>[CISA Known Exploited Vulnerabilities Catalog (cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json) |
 | 12/03 23:38 | **CVE-2026-143978**<br>Pale Moon 34.3.0〜35.0.3 未満 | TypedArray のコピー処理に境界外書き込みがあり、細工された Web ページを閲覧するだけで任意のネイティブコードを実行される恐れがあります。35.0.3 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-143978 (CVE Record, VulnCheck)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143978.json) |
 | 12/03 23:38 | **CVE-2026-143977**<br>expo-jwt 1.8.3 未満 | JWT ヘッダの alg を none にすると署名検証が省略されるため、任意の権限や他人になりすました偽トークンを受け入れてしまいます。1.8.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-143977 (CVE Record, VulnCheck)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143977.json) |
 | 12/03 23:38 | **CVE-2026-143973**<br>WordPress 用 HireZoot(WP Job Openings)4.2.1 未満 | 応募者の履歴書添付が公開状態を引き継ぐため、購読者権限や未認証の攻撃者が応募者名や履歴書の URL を取得できる恐れがあります。4.2.1 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-143973 (CVE Record, VulnCheck)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143973.json) |
