@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 18:37(日本時間)
-- 登録: 7599 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/04 19:37(日本時間)
+- 登録: 7601 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 19:37 | **CVE-2026-81143**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 重要な機能に認証が欠けており、低権限のローカル攻撃者がリモートからのコード実行につながる操作を行えるおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81143 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81143.json) |
+| 12/04 19:37 | **CVE-2026-144467**<br>Dolibarr ERP CRM 6.0.0〜24.0.0 未満 | ユーザーの銀行口座画面(user/bank.php)で bankid の所有者確認が欠けており、ログイン済みの攻撃者が他ユーザーや他エンティティの銀行口座情報を閲覧・変更・削除できるおそれがあります。24.0.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144467 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144467.json) |
 | 12/04 18:37 | **CVE-2026-81139**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | パストラバーサルの脆弱性があり、未認証のローカル攻撃者が本来アクセスできないファイルを改ざんするおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81139.json) |
 | 12/04 18:37 | **CVE-2026-81138**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | OS コマンドインジェクションの脆弱性があり、低権限のローカル攻撃者が任意のコマンドを実行するおそれがあります。5.36.00.16 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81138 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81138.json) |
 | 12/04 18:37 | **CVE-2026-81137**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | サーバーサイドリクエストフォージェリ(SSRF)の脆弱性があり、未認証のローカル攻撃者がコマンド実行につなげるおそれがあります。5.36.00.16 以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81137 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81137.json) |
