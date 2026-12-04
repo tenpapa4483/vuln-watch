@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 08:37(日本時間)
-- 登録: 7462 件 / 悪用確認あり: 82 件
+- 最終チェック: 12/04 09:37(日本時間)
+- 登録: 7463 件 / 悪用確認あり: 82 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 09:37 | **CVE-2026-144500**<br>ESA ASN1SCC 4.7.0.1 未満(-XER で生成したデコーダ) | ASN1SCC が生成する XER デコーダのランタイムが要素の長さを検査せずにバッファへ書き込むため、細工した XER 入力でクラッシュや任意コード実行が起きるおそれがあります。4.7.0.1 以降でデコーダを再生成し、アプリケーションを再ビルドしてください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144500 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144500.json) |
 | 12/04 08:37 | **CVE-2026-85785**<br>TP-Link Deco BE68 v1(ファームウェア 1.3.11 Build 26110312 より前) | 内部管理APIのOSコマンドインジェクションにより、LAN内で管理者認証情報を持つ攻撃者がroot権限で任意のコマンドを実行できるおそれがあります。最新ファームウェアへ更新し、管理者パスワードを適切に管理してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-85785 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85785.json) |
 | 12/04 08:37 | **CVE-2026-79954**<br>NASA CryptoLib 1.5.0 | 受信テレコマンドのSPIだけでセキュリティアソシエーションを選び、GVCIDとの対応を検証しないため、フレームを注入できる攻撃者が認証を迂回(平文SAへダウングレード)できるおそれがあります。修正版の提供状況を確認し、SAとVCIDの対応を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-79954 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79954.json) |
 | 12/04 08:37 | **CVE-2026-77884**<br>Gallery - Private Photo Vault(Android)1.0.41 | 認証なしのHTTPサーバーがポート8080で外部ストレージを公開するため、同じWi-Fi上の攻撃者がPINなしでファイルを一覧・取得できるおそれがあります。修正版の提供を確認し、それまでは信頼できないネットワークでの利用を避けてください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-77884 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77884.json) |
