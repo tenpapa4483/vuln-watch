@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 16:37(日本時間)
-- 登録: 7589 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/04 17:37(日本時間)
+- 登録: 7590 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 17:37 | **CVE-2026-137449**<br>DivvyDrive 4.8.3.2 以上 4.8.3.13 未満 | クロスサイトリクエストフォージェリ(CSRF)の脆弱性があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられてデータの改ざんやサービス停止につながるおそれがあります。4.8.3.13 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-137449 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137449.json) |
 | 12/04 15:37 | **CVE-2026-144736**<br>Interinfo S-HR 人事管理システム 8.1.1.0.0 より前 | 認証済みの攻撃者が絶対パス指定によるパストラバーサルでサーバー上の任意のファイルをダウンロードできるおそれがあります。ベンダーの修正版(8.1.1.0.0 以降)へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-144736 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144736.json) |
 | 12/04 15:37 | **CVE-2026-144510**<br>Discourse 2026.10.1 以前 | 新規登録時のカスタムユーザーフィールド処理に不備があり、認証不要のリモート攻撃者が本来設定できない属性を書き換え、権限昇格などにつながるおそれがあります(PoCが公開済み)。2026.10.2 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-144510 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144510.json) |
 | 12/04 14:37 | **CVE-2020-3580**<br>Cisco ASA / Firepower Threat Defense(Web サービスインターフェース、修正版未適用) | Web サービスインターフェースの入力検証不備により、認証なしで利用者に対するクロスサイトスクリプティング攻撃を受けるおそれがあります。Cisco の修正版ソフトウェアへ更新してください。 | 6.1 (中)<br>v3.1 | **悪用確認あり**<br>CISA KEV に掲載(2021-11-03 追加、ランサムウェアでの悪用も既知) | [CVE-2020-3580 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/3xxx/CVE-2020-3580.json)<br>[CISA KEV カタログ(cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json) |
