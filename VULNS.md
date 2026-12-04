@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 02:38(日本時間)
-- 登録: 7702 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/05 03:37(日本時間)
+- 登録: 7706 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/05 03:37 | **CVE-2026-77471**<br>ShellDAO shell-chain 0.27.1 未満 | ファイナリティ投票の集計が署名済みの対象情報と完全に結び付けられておらず、不整合な投票で誤ったブロックが確定扱いになるおそれがあります。0.27.1 以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-77471 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77471.json) |
+| 12/05 03:37 | **CVE-2026-145157**<br>orange-orm 5.6.1 未満(旧名 rdb 3.2.7〜3.10.1) | 認証済みクライアントがリクエストでサーバー側の baseFilter や readonly 設定を上書きでき、他テナントのデータの閲覧・改ざん・一括削除が可能になるおそれがあります。5.6.1 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-145157 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145157.json) |
+| 12/05 03:37 | **CVE-2026-144813**<br>Shenzhen Xiaopai Technology LC2310-CSD53 1.00.18 | RTSPサービスへの細工した通信により、遠隔から機器をサービス停止に追い込まれるおそれがあり、攻撃手法が公開済みです。ベンダーは未対応のため、RTSPポートを外部に公開しないなどの緩和策を取ってください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-144813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144813.json) |
+| 12/05 03:37 | **CVE-2026-144412**<br>Mullvad GotaTun 0.10.0 未満(Windows) | 認証不要の攻撃者が既定バッファより大きいUDPデータグラムを送ると、Windows上で受信処理が停止し、全ピアとの通信が途絶えるおそれがあります。0.10.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-144412 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144412.json) |
 | 12/05 02:38 | **CVE-2026-77526**<br>FacturaScripts 2025〜2026.3 未満 | アップロード時のファイル名に ../ を含めることで任意ディレクトリにファイルを書き込め、リモートコード実行に至るおそれがあります。2026.3 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-77526 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77526.json) |
 | 12/05 02:38 | **CVE-2026-77456**<br>openid4vp(openeudi)0.9.0 未満 | 保有者の所持証明やnonce束縛を検証しないため、一度見たプレゼンテーションを再利用してなりすましされるおそれがあります。0.9.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-77456 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77456.json) |
 | 12/05 02:38 | **CVE-2026-77432**<br>activity_notification(Ruby on Rails)2.7.0 未満 | 一括通知APIの custom_filter から未認証でSQLインジェクションが可能で、データの大量削除や情報漏えいにつながるおそれがあります。2.7.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-77432 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77432.json) |
