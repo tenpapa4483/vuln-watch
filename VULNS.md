@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 17:37(日本時間)
-- 登録: 7590 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/04 18:37(日本時間)
+- 登録: 7599 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 18:37 | **CVE-2026-81139**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | パストラバーサルの脆弱性があり、未認証のローカル攻撃者が本来アクセスできないファイルを改ざんするおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81139.json) |
+| 12/04 18:37 | **CVE-2026-81138**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | OS コマンドインジェクションの脆弱性があり、低権限のローカル攻撃者が任意のコマンドを実行するおそれがあります。5.36.00.16 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81138 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81138.json) |
+| 12/04 18:37 | **CVE-2026-81137**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | サーバーサイドリクエストフォージェリ(SSRF)の脆弱性があり、未認証のローカル攻撃者がコマンド実行につなげるおそれがあります。5.36.00.16 以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81137 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81137.json) |
+| 12/04 18:37 | **CVE-2026-81136**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 重要な機能に認証がなく、未認証のローカル攻撃者が機密情報を取得するおそれがあります。5.36.00.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81136.json) |
+| 12/04 18:37 | **CVE-2026-81135**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | OS コマンドインジェクションの脆弱性があり、低権限のローカル攻撃者が任意のコマンドを注入して実行するおそれがあります。5.36.00.16 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-81135 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81135.json) |
+| 12/04 18:37 | **CVE-2026-81133**<br>Dell Secure Connect Gateway - Virtual Edition 5.36.00.16 未満 | 証明書検証の不備により、低権限のローカル攻撃者が権限昇格やリモートでのコード実行に悪用するおそれがあります。5.36.00.16 以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-81133 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81133.json) |
+| 12/04 18:37 | **CVE-2026-138128**<br>WordPress プラグイン Vertical News Scroller 1.33 以前 | 格納型クロスサイトスクリプティングの脆弱性があり、利用者のブラウザ上で不正なスクリプトが実行されるおそれがあります。1.34 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-138128 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138128.json) |
+| 12/04 18:37 | **CVE-2026-136044**<br>WordPress プラグイン Responsive Filterable Portfolio 1.0.28 以前 | 格納型クロスサイトスクリプティングの脆弱性があり、利用者のブラウザ上で不正なスクリプトが実行されるおそれがあります。1.0.29 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-136044 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136044.json) |
+| 12/04 18:37 | **CVE-2026-118966**<br>Nokia SR Linux 24.10.9 / 25.10.7 / 26.10.1 未満(7215 IXS・7220 IXR・7250 IXR) | SSH サーバーの認証欠如により、隣接ネットワーク上の未認証の攻撃者が機器上で任意のシステムコマンドを実行できるおそれがあります。24.10.9・25.10.7・26.10.1 以降へ更新し、管理用 SSH へのアクセスを制限してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-118966 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118966.json) |
 | 12/04 17:37 | **CVE-2026-137449**<br>DivvyDrive 4.8.3.2 以上 4.8.3.13 未満 | クロスサイトリクエストフォージェリ(CSRF)の脆弱性があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられてデータの改ざんやサービス停止につながるおそれがあります。4.8.3.13 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-137449 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137449.json) |
 | 12/04 15:37 | **CVE-2026-144736**<br>Interinfo S-HR 人事管理システム 8.1.1.0.0 より前 | 認証済みの攻撃者が絶対パス指定によるパストラバーサルでサーバー上の任意のファイルをダウンロードできるおそれがあります。ベンダーの修正版(8.1.1.0.0 以降)へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-144736 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144736.json) |
 | 12/04 15:37 | **CVE-2026-144510**<br>Discourse 2026.10.1 以前 | 新規登録時のカスタムユーザーフィールド処理に不備があり、認証不要のリモート攻撃者が本来設定できない属性を書き換え、権限昇格などにつながるおそれがあります(PoCが公開済み)。2026.10.2 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-144510 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144510.json) |
