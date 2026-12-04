@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 12:38(日本時間)
-- 登録: 7583 件 / 悪用確認あり: 82 件
+- 最終チェック: 12/04 13:37(日本時間)
+- 登録: 7584 件 / 悪用確認あり: 82 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 13:37 | **CVE-2026-136988**<br>ThemeComplete Extra Product Options & Add-Ons for WooCommerce(WordPress)7.6.2 以前 | WooCommerce Bookings などと併用している場合、予約料金計算の処理経由でファイル形式の検査が働かず、未認証の攻撃者が PHP ファイルをアップロードしてサーバー上でコードを実行できるおそれがあります。修正版へ更新し、更新までは該当プラグインの無効化を検討してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-136988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136988.json) |
 | 12/04 12:38 | **CVE-2026-143219**<br>Linux カーネル ネットワーク(SO_CNX_ADVICE)(4.6 以降。7.4-rc3 で修正) | SO_CNX_ADVICE の処理が RCU で保護されず、ローカルで解放済みメモリ使用による権限昇格やクラッシュが起きるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-143219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143219.json) |
 | 12/04 12:38 | **CVE-2026-143218**<br>Linux カーネル ネットワーク(近隣確認)(4.11 以降。7.4-rc3 で修正) | sock_confirm_neigh() が完全なソケットか確認せず、ローカルで型の取り違えによるメモリ破壊やクラッシュが起きるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-143218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143218.json) |
 | 12/04 12:38 | **CVE-2026-143216**<br>Linux カーネル mac80211 mesh(6.4 以降。7.4-rc3 で修正) | メッシュ送信時に不要な SKB 線形化で古いポインタを使い、近隣の無線端末から解放済みメモリ使用やクラッシュを誘発されるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-143216 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143216.json) |
