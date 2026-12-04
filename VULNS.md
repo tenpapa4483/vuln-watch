@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/04 22:37(日本時間)
-- 登録: 7619 件 / 悪用確認あり: 85 件
+- 最終チェック: 12/04 23:37(日本時間)
+- 登録: 7621 件 / 悪用確認あり: 85 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/04 23:37 | **CVE-2026-144944**<br>Dolibarr ERP CRM 22.0.0〜24.0.4 未満 | EventAttendees REST API のプロジェクト権限確認に不備があり、低権限の API トークンを持つ利用者が閲覧権限のない非公開プロジェクトの参加者情報を作成・変更・削除したり、非公開メモを盗み見たりできるおそれがあります。24.0.4 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-144944 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144944.json) |
+| 12/04 23:37 | **CVE-2026-144743**<br>D-Link DIR-878 ファームウェア 1.20B05 | HNAP ハンドラ(/bin/prog.cgi の GetCAPTCHAsetting)に細工した uid を送るとヌルポインタ参照が起き、リモートから機器のサービスを停止させられるおそれがあり、攻撃手法も公開済みです。D-Link の最新情報を確認し、修正がなければ管理画面を外部に公開しない・機器の更新を検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-144743 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144743.json) |
 | 12/04 22:37 | **CVE-2026-139866**<br>Liderahenk 3.5.7 未満 | ユーザーが指定するキーによる認可回避の不備があり、権限のない利用者が他者のデータや管理機能にアクセスできるおそれがあります。3.5.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-139866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139866.json) |
 | 12/04 22:37 | **CVE-2026-139828**<br>Liderahenk 3.5.7 未満 | LDAPクエリへの入力の無害化が不十分で、LDAPインジェクションにより認証情報や登録情報の不正な参照・操作が行われるおそれがあります。3.5.7 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-139828 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139828.json) |
 | 12/04 22:37 | **CVE-2026-137408**<br>Eclipse Yasson 1.0〜1.0.11、2.0〜2.0.4、3.0〜3.0.6 | 数値のデシリアライズ時に桁数制限がなく、非常に長い数値を含むJSONを送られるとCPUを長時間占有され、サービス拒否に陥るおそれがあります。1.0.12/2.0.5/3.0.7 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-137408 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137408.json) |
