@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/06 03:37(日本時間)
-- 登録: 8029 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/06 04:37(日本時間)
+- 登録: 8034 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/06 04:37 | **CVE-2026-133732**<br>Apache OFBiz 24.09〜24.09.08(24.09.09 未満) | 製品機能の説明に保存した式が評価される式言語インジェクションにより、カタログ閲覧権限だけを持つ低権限ユーザーがサーバー上で任意のコードを実行できる恐れがあります。24.09.09以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133732 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133732.json) |
+| 12/06 04:37 | **CVE-2026-133711**<br>Apache OFBiz 24.09〜24.09.08(24.09.09 未満) | 人事(HR)の研修承認フォームで承認ステータスがGroovy条件式として評価されるため、HRの閲覧・作成権限を持つ低権限ユーザーが任意のコードを実行できる恐れがあります。24.09.09以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133711 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133711.json) |
+| 12/06 04:37 | **CVE-2026-133679**<br>Apache OFBiz 24.09〜24.09.08(24.09.09 未満) | SurveyWrapperで外部指定のテンプレートパスを受け入れるため、カタログ作成とコンテンツアップロード権限を持つ低権限ユーザーが自作のFreeMarkerテンプレートを実行し、管理者権限まで昇格できる恐れがあります。24.09.09以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133679 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133679.json) |
+| 12/06 04:37 | **CVE-2026-133677**<br>Apache OFBiz 24.09〜24.09.08(24.09.09 未満) | ScreenFactoryで外部から指定されたファイルパスを検証しないため、ファイルをアップロードできる低権限ユーザーが注文印刷・メール機能などを経由してサーバー上で任意のコードを実行できる恐れがあります。24.09.09以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133677 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133677.json) |
+| 12/06 04:37 | **CVE-2026-129841**<br>Apache OFBiz 24.09〜24.09.08(24.09.09 未満) | ポータルページのメニュー描画における式言語(EL)インジェクションにより、ポータルページを表示するアプリにアクセスできる認証済みユーザーがサーバー上で任意のコードを実行できる恐れがあります。24.09.09以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-129841 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129841.json) |
 | 12/06 03:37 | **CVE-2026-144994**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | Web管理画面のdownloadFlile.cgiでQUERY_STRINGを介したOSコマンドインジェクションが可能で、認証なしに遠隔から機器を乗っ取られる恐れがあります(PoC公開済み)。管理画面を外部に公開せず、修正版の提供状況をベンダーに確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144994 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144994.json) |
 | 12/06 02:37 | **CVE-2026-144993**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | Web管理画面のファームウェア更新処理(setUpgradeFW)でFileName引数によるOSコマンドインジェクションが可能で、遠隔から機器を乗っ取られる恐れがあります(PoC公開済み)。管理画面を外部に公開せず、修正版の提供状況をベンダーに確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144993 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144993.json) |
 | 12/06 02:37 | **CVE-2026-144246**<br>RabbitMQ Server 4.1.0〜4.1.16、4.2.0〜4.2.11、4.3.0〜4.3.6 | AMQP 1.0のネストしたマップを0.9.1形式に変換する際のキー長チェック漏れにより、共有エクスチェンジへの書き込み権限だけで0.9.1コンシューマーの接続を繰り返し切断させ、ログを肥大化させるサービス妨害が可能です。4.1.17/4.2.12/4.3.7以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-144246 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144246.json) |
