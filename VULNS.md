@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/06 00:37(日本時間)
-- 登録: 8019 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/06 01:37(日本時間)
+- 登録: 8026 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/06 01:37 | **CVE-2026-144991**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | ファームウェア更新機能のfwUrl/magicid引数を通じたOSコマンドインジェクションにより、遠隔から任意のコマンドを実行される恐れがあります。攻撃コードが公開済みのため、外部からのアクセスを制限し、ベンダーの修正情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144991 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144991.json) |
+| 12/06 01:37 | **CVE-2026-144990**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | NTP同期機能のhostTime引数を通じたOSコマンドインジェクションにより、遠隔から任意のコマンドを実行される恐れがあります。攻撃コードが公開済みのため、管理画面を外部に公開しない等の緩和策を取り、修正ファームウェアの有無を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144990.json) |
+| 12/06 01:37 | **CVE-2026-141087**<br>WordPress用 Mail Mint 1.32.2未満 | クロスサイトリクエストフォージェリにより、管理者に細工したページを開かせることで意図しない操作を実行させられる恐れがあります。1.32.2以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141087 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141087.json) |
+| 12/06 01:37 | **CVE-2026-141061**<br>WordPress用 WPFunnels 3.13.10未満 | 認可チェックの欠如により、権限のない利用者が本来アクセスできない機能を操作できる恐れがあります。3.13.10以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-141061 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141061.json) |
+| 12/06 01:37 | **CVE-2026-141056**<br>WordPress用 Quiz And Survey Master 11.3.3未満 | 信頼できないデータのデシリアライズによりPHPオブジェクトインジェクションが可能で、サイトの乗っ取りにつながる恐れがあります。11.3.3以降へ直ちに更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141056 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141056.json) |
+| 12/06 01:37 | **CVE-2026-141014**<br>WordPress用 EWWW Image Optimizer 8.9.3未満 | 蓄積型クロスサイトスクリプティングの脆弱性があり、管理画面などで不正なスクリプトが実行される恐れがあります。8.9.3以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-141014 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141014.json) |
+| 12/06 01:37 | **CVE-2026-136050**<br>WordPress用 W3 Total Cache 2.11.1未満 | 入力値の無害化が不十分なため、蓄積型クロスサイトスクリプティングにより閲覧者のブラウザで任意のスクリプトが実行される恐れがあります。2.11.1以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-136050 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136050.json) |
 | 12/06 00:37 | **CVE-2026-145572**<br>Verbb Formie for Craft CMS 1.4.22〜1.7.0 未満、2.x(2.2.34 未満)、3.x(3.1.37 未満) | 公開フォームのリダイレクトURLに含めたクエリパラメータが Twig テンプレートとして評価され、未認証の攻撃者に秘密情報を盗まれるおそれがあります。1.7.0、2.2.34、3.1.37 以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145572 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145572.json) |
 | 12/06 00:37 | **CVE-2026-145571**<br>Mesop 1.3.5 未満 | 細工した状態JSONによりクラス属性を書き換えられ、未認証の攻撃者が全セッションの設定や権限情報を改ざんできるおそれがあります。1.3.5 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-145571 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145571.json) |
 | 12/06 00:37 | **CVE-2026-145565**<br>SiYuan 3.9.0-alpha.14 未満 | 巨大な画像サイズを宣言した小さなPNGを貼り付け・取り込みさせることでメモリを枯渇させ、SiYuan カーネルを停止させられるおそれがあります。3.9.0-alpha.14 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145565 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145565.json) |
