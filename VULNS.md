@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 23:37(日本時間)
-- 登録: 8012 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/06 00:37(日本時間)
+- 登録: 8019 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/06 00:37 | **CVE-2026-145572**<br>Verbb Formie for Craft CMS 1.4.22〜1.7.0 未満、2.x(2.2.34 未満)、3.x(3.1.37 未満) | 公開フォームのリダイレクトURLに含めたクエリパラメータが Twig テンプレートとして評価され、未認証の攻撃者に秘密情報を盗まれるおそれがあります。1.7.0、2.2.34、3.1.37 以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145572 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145572.json) |
+| 12/06 00:37 | **CVE-2026-145571**<br>Mesop 1.3.5 未満 | 細工した状態JSONによりクラス属性を書き換えられ、未認証の攻撃者が全セッションの設定や権限情報を改ざんできるおそれがあります。1.3.5 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-145571 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145571.json) |
+| 12/06 00:37 | **CVE-2026-145565**<br>SiYuan 3.9.0-alpha.14 未満 | 巨大な画像サイズを宣言した小さなPNGを貼り付け・取り込みさせることでメモリを枯渇させ、SiYuan カーネルを停止させられるおそれがあります。3.9.0-alpha.14 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145565 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145565.json) |
+| 12/06 00:37 | **CVE-2026-145564**<br>ClassGraph 4.8.201 未満、5.x(5.0.3 未満)、6.x(6.0.3 未満) | 細工した jar/zip を読み込ませると展開時にメモリを使い果たし、スキャン中のJVMが停止するおそれがあります。4.8.201、5.0.3、6.0.3 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-145564 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145564.json) |
+| 12/06 00:37 | **CVE-2026-145563**<br>JaVers javers-persistence-sql 5.13.0〜7.13.1 未満 | 変更プロパティ名による検索でSQLインジェクションが起き、監査履歴や他のテーブルの内容を読み出されるおそれがあります。7.13.1 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-145563 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145563.json) |
+| 12/06 00:37 | **CVE-2026-144988**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | ログイン処理の認証不備により、遠隔の第三者が認証を回避して機器を操作できるおそれがあります。攻撃手法が公開済みのため、修正版がない場合はインターネットからの管理画面アクセスを遮断し、機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144988.json) |
+| 12/06 00:37 | **CVE-2026-119026**<br>Apache Camel(camel-oauth)4.11.0〜4.18.5、4.19.0〜4.22.2、4.23.x(4.24.0 未満) | Servlet バックエンドで OAuthBearerTokenProcessor を使う構成で認証が正しく行われず、不正なトークンで保護された処理にアクセスされるおそれがあります。4.18.6、4.22.3、4.24.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-119026 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119026.json) |
 | 12/05 23:37 | **CVE-2026-145558**<br>WuKongIM 2.0.8-20241129〜2.2.5-20260422 | 既定のJWT秘密鍵がハードコードされており、認証なしで管理APIにアクセスされメッセージ履歴の閲覧などをされるおそれがあります。修正版へ更新し、秘密鍵を変更してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145558 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145558.json) |
 | 12/05 23:37 | **CVE-2026-145556**<br>SiYuan 3.9.0-alpha.14 未満 | Webクリップした項目経由の格納型XSSにより、ノートの読み取りや改ざんにつながるおそれがあります。3.9.0-alpha.14 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145556 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145556.json) |
 | 12/05 23:37 | **CVE-2026-145552**<br>ProFTPD 1.3.9f 以前、1.3.10rc1〜rc6 | 認証済み利用者が DefaultRoot の制限を回避し、許可されたディレクトリ外のファイルにアクセスできるおそれがあります。修正版への更新を検討してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145552 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145552.json) |
