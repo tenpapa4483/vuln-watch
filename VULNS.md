@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 16:37(日本時間)
-- 登録: 7868 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/05 17:37(日本時間)
+- 登録: 7873 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/05 17:37 | **CVE-2026-42633**<br>Events Manager(WordPress)7.4.6以前 | ブラインドSQLインジェクションがあり、データベースの情報を不正に取得される恐れがあります。7.4.6より新しい修正版へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-42633 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42633.json) |
+| 12/05 17:37 | **CVE-2026-39795**<br>SendPress Newsletters(WordPress)1.26.1.20以前 | ブラインドSQLインジェクションがあり、データベースの情報を不正に取得される恐れがあります。修正版が提供されていれば更新し、ない場合はプラグインの無効化を検討してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-39795 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/39xxx/CVE-2026-39795.json) |
+| 12/05 17:37 | **CVE-2026-129138**<br>Fluent Forms(WordPress)6.2.17以前 | 決済完了メッセージの処理に不備があり、認証不要の攻撃者がスクリプトを埋め込み、Stripe決済完了ページを開いた利用者のブラウザで実行される恐れがあります(ストアドXSS)。6.2.17より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-129138 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129138.json) |
+| 12/05 17:37 | **CVE-2026-116760**<br>The Plus Addons for Elementor(WordPress)6.6.1以前 | 認証不要の攻撃者が replytocom パラメータ経由でスクリプトを保存でき、ページ閲覧者のブラウザで任意のスクリプトが実行される恐れがあります(ストアドXSS)。6.6.1より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-116760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116760.json) |
+| 12/05 17:37 | **CVE-2023-49566**<br>Apache Linkis 1.5.0以前 | DataSource Manager で DB2 接続パラメータの検証が不十分なため、認証済みの攻撃者がJNDIインジェクションを行える恐れがあります。1.6.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2023-49566 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/49xxx/CVE-2023-49566.json) |
 | 12/05 16:37 | **CVE-2026-144912**<br>SourceCodester Online Clothing Store 1.0 | check.php のパラメータ処理にSQLインジェクションがあり、リモートからデータベースを不正に操作される恐れがあり、攻撃手法も公開されています。修正版が確認できないため、外部公開を避けるなどの対策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-144912 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144912.json) |
 | 12/05 13:37 | **CVE-2026-142471**<br>faysalridoy Orphanage-Management-System(ローリングリリース) | ログイン処理(userLogin.php)の userid パラメータに SQL インジェクションがあり、未認証の遠隔攻撃者にデータベースを操作されるおそれがあります。攻撃手法が公開済みでベンダーの対応もないため、利用を停止するか入力検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142471 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142471.json) |
 | 12/05 12:37 | **CVE-2026-137042**<br>EU Withdrawal Button for WooCommerce(WordPressプラグイン)2.2.0以前 | 撤回申請フォームの「customer_name」の処理不備による格納型クロスサイトスクリプティングで、自ら注文した攻撃者が管理画面などに任意のスクリプトを埋め込めるおそれがあります。2.2.0より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-137042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137042.json) |
