@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 12:37(日本時間)
-- 登録: 7866 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/05 13:37(日本時間)
+- 登録: 7867 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/05 13:37 | **CVE-2026-142471**<br>faysalridoy Orphanage-Management-System(ローリングリリース) | ログイン処理(userLogin.php)の userid パラメータに SQL インジェクションがあり、未認証の遠隔攻撃者にデータベースを操作されるおそれがあります。攻撃手法が公開済みでベンダーの対応もないため、利用を停止するか入力検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-142471 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142471.json) |
 | 12/05 12:37 | **CVE-2026-137042**<br>EU Withdrawal Button for WooCommerce(WordPressプラグイン)2.2.0以前 | 撤回申請フォームの「customer_name」の処理不備による格納型クロスサイトスクリプティングで、自ら注文した攻撃者が管理画面などに任意のスクリプトを埋め込めるおそれがあります。2.2.0より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-137042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137042.json) |
 | 12/05 12:37 | **CVE-2026-136599**<br>CubeWP Framework(WordPressプラグイン)1.1.33以前 | 「mt_keywords[]」パラメータの処理不備による格納型DOMベースのクロスサイトスクリプティングで、購読者権限でもXML-RPC経由の権限付与の不備を突いてスクリプトを埋め込まれ、閲覧者のブラウザで実行されるおそれがあります。修正版への更新、または更新までプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-136599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136599.json) |
 | 12/05 12:37 | **CVE-2026-135643**<br>Video Gallery – Vimeo and YouTube Gallery(WordPressプラグイン)1.1.7以前 | クライアントIPを示すHTTPヘッダの値を使った時間ベースのSQLインジェクションにより、未認証の攻撃者がデータベースの情報を窃取できるおそれがあります。修正版が出ていれば更新し、なければプラグインの無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-135643 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135643.json) |
