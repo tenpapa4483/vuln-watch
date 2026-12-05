@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 11:37(日本時間)
-- 登録: 7862 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/05 12:37(日本時間)
+- 登録: 7866 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/05 12:37 | **CVE-2026-137042**<br>EU Withdrawal Button for WooCommerce(WordPressプラグイン)2.2.0以前 | 撤回申請フォームの「customer_name」の処理不備による格納型クロスサイトスクリプティングで、自ら注文した攻撃者が管理画面などに任意のスクリプトを埋め込めるおそれがあります。2.2.0より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-137042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137042.json) |
+| 12/05 12:37 | **CVE-2026-136599**<br>CubeWP Framework(WordPressプラグイン)1.1.33以前 | 「mt_keywords[]」パラメータの処理不備による格納型DOMベースのクロスサイトスクリプティングで、購読者権限でもXML-RPC経由の権限付与の不備を突いてスクリプトを埋め込まれ、閲覧者のブラウザで実行されるおそれがあります。修正版への更新、または更新までプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-136599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136599.json) |
+| 12/05 12:37 | **CVE-2026-135643**<br>Video Gallery – Vimeo and YouTube Gallery(WordPressプラグイン)1.1.7以前 | クライアントIPを示すHTTPヘッダの値を使った時間ベースのSQLインジェクションにより、未認証の攻撃者がデータベースの情報を窃取できるおそれがあります。修正版が出ていれば更新し、なければプラグインの無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-135643 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135643.json) |
+| 12/05 12:37 | **CVE-2026-133401**<br>Bit integrations(WordPressプラグイン)2.11.1以前 | 「_wpcf7」パラメータのSQLインジェクションにより、未認証の攻撃者がデータベースから機微情報を取り出せるおそれがあります(Contact Form 7 の特定バージョン併用時)。プラグインを修正版へ更新し、Contact Form 7 も最新版にしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-133401 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133401.json) |
 | 12/05 11:37 | **CVE-2026-145489**<br>tar-fs(npm)2.1.6未満、3.0.0〜3.1.3 | 細工されたtarアーカイブ内のシンボリックリンクと「..」を組み合わせることで展開先ディレクトリの外にリンクを作られ、任意のファイルの書き込みや読み取りにつながるおそれがあります。tar-fs 2.1.6 または 3.1.4 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145489 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145489.json) |
 | 12/05 09:37 | **CVE-2026-145488**<br>GPAC 26.07.0 まで | 値のないSDPのfmtpパラメータでNULL参照が起き、細工したSDPファイルやRTSP応答でクラッシュ(サービス妨害)するおそれがあります。修正版への更新と信頼できない入力の処理回避を行ってください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145488 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145488.json) |
 | 12/05 09:37 | **CVE-2026-144497**<br>Chaptarr 0.9.999 より前 | Hostヘッダーを検証しないため、DNSリバインディングでAPIキーが盗まれ、設定や保存済み認証情報を乗っ取られるおそれがあります。0.9.999以降へ更新し、ローカルアドレスの認証を有効にしてください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-144497 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144497.json) |
