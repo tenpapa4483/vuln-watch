@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/06 01:37(日本時間)
-- 登録: 8026 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/06 02:37(日本時間)
+- 登録: 8028 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/06 02:37 | **CVE-2026-144993**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | Web管理画面のファームウェア更新処理(setUpgradeFW)でFileName引数によるOSコマンドインジェクションが可能で、遠隔から機器を乗っ取られる恐れがあります(PoC公開済み)。管理画面を外部に公開せず、修正版の提供状況をベンダーに確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144993 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144993.json) |
+| 12/06 02:37 | **CVE-2026-144246**<br>RabbitMQ Server 4.1.0〜4.1.16、4.2.0〜4.2.11、4.3.0〜4.3.6 | AMQP 1.0のネストしたマップを0.9.1形式に変換する際のキー長チェック漏れにより、共有エクスチェンジへの書き込み権限だけで0.9.1コンシューマーの接続を繰り返し切断させ、ログを肥大化させるサービス妨害が可能です。4.1.17/4.2.12/4.3.7以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-144246 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144246.json) |
 | 12/06 01:37 | **CVE-2026-144991**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | ファームウェア更新機能のfwUrl/magicid引数を通じたOSコマンドインジェクションにより、遠隔から任意のコマンドを実行される恐れがあります。攻撃コードが公開済みのため、外部からのアクセスを制限し、ベンダーの修正情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144991 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144991.json) |
 | 12/06 01:37 | **CVE-2026-144990**<br>TOTOLINK CA1200-PoE 5.9c.3994_B20190326 | NTP同期機能のhostTime引数を通じたOSコマンドインジェクションにより、遠隔から任意のコマンドを実行される恐れがあります。攻撃コードが公開済みのため、管理画面を外部に公開しない等の緩和策を取り、修正ファームウェアの有無を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144990.json) |
 | 12/06 01:37 | **CVE-2026-141087**<br>WordPress用 Mail Mint 1.32.2未満 | クロスサイトリクエストフォージェリにより、管理者に細工したページを開かせることで意図しない操作を実行させられる恐れがあります。1.32.2以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141087 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141087.json) |
