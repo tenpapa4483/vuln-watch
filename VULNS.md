@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/05 18:37(日本時間)
-- 登録: 7886 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/05 19:37(日本時間)
+- 登録: 7894 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/05 19:37 | **CVE-2026-141997**<br>undici 6.26.0〜6.29.1、7.26.0〜7.30.3、8.3.0〜8.4.0 | バックプレッシャー中にサーバーが接続を閉じるとアサーションエラーが捕捉されずに発生し、プロセスが停止する恐れがあります。6.29.2/7.30.4/8.4.1以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-141997 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141997.json) |
+| 12/05 19:37 | **CVE-2026-141996**<br>undici 6.8.0〜6.29.1、7.0.0〜7.30.3、8.0.0〜8.14.0 | redirectインターセプターでの別オリジンへのリダイレクト時に最初のホスト名で証明書を検証してしまい、なりすましや通信の盗聴を許す恐れがあります。6.29.2/7.30.4/8.14.1以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-141996 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141996.json) |
+| 12/05 19:37 | **CVE-2026-139849**<br>undici 6.14.0〜6.29.1、7.0.0〜7.30.3、8.0.0〜8.14.0 | EnvHttpProxyAgentが経路(直接/プロキシ)によって指定したTLSオプションを適用せず、証明書検証が意図通りに行われない恐れがあります。6.29.2/7.30.4/8.14.1以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-139849 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139849.json) |
+| 12/05 19:37 | **CVE-2026-139829**<br>undici 7.0.0〜7.30.3、8.0.0〜8.14.0 | HTTP/2でstream APIとReadableのリクエストボディを使う場合、サーバー側のセッション破棄で捕捉されない例外が発生し、プロセスが停止する恐れがあります。7.30.4/8.14.1以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-139829 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139829.json) |
+| 12/05 19:37 | **CVE-2026-138000**<br>undici 8.12.0〜8.14.0 | retryインターセプターで配列形式のヘッダーを使う構成で、途中切断されたレスポンスの再開時に例外が発生しプロセスが停止する恐れがあります。8.14.1以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138000 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138000.json) |
+| 12/05 19:37 | **CVE-2026-137987**<br>undici 7.17.0〜7.30.3、8.0.0〜8.14.0 | 悪意あるHTTP/2サーバーがGOAWAYや切断を繰り返すと再接続と再送が無制限に続き、サービス妨害を起こされる恐れがあります。7.30.4/8.14.1以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-137987 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137987.json) |
+| 12/05 19:37 | **CVE-2026-137980**<br>undici 7.0.0〜7.30.3、8.0.0〜8.14.0 | 組み込みキャッシュが極小チャンクの大量送信に対してメモリ上限を正しく管理できず、メモリ枯渇によるサービス妨害を受ける恐れがあります。7.30.4/8.14.1以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-137980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137980.json) |
+| 12/05 19:37 | **CVE-2026-133890**<br>undici(Node.js HTTPクライアント)7.30.1〜7.30.3、8.12.2〜8.14.0 | キャッシュ有効時、「//」で始まるパスへのリダイレクト処理の誤りにより、攻撃者のレスポンスがキャッシュされ他ユーザーへ配信・漏えいする恐れがあります。7.30.4/8.14.1以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-133890 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133890.json) |
 | 12/05 18:37 | **CVE-2026-97018**<br>Events Manager(WordPress)7.4.8以前 | ゲスト予約が有効な場合に認証なしで格納型クロスサイトスクリプティングを仕込まれる恐れがあります。7.4.8より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-97018 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97018.json) |
 | 12/05 18:37 | **CVE-2026-142685**<br>Essential Widgets(WordPress)3.2.1以前 | ショートコード属性が未検証のままコールバックに渡されるため、管理者アカウントの乗っ取りによる権限昇格が起きる恐れがあります。3.2.1より新しい修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142685.json) |
 | 12/05 18:37 | **CVE-2026-142640**<br>FireBox(WordPress)3.1.17以前 | ショートコード属性の検証不備により、攻撃者が任意のPHP関数を呼び出して管理者アカウントを乗っ取れる恐れがあります。3.1.17より新しい修正版へ速やかに更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142640 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142640.json) |
