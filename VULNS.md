@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/06 21:38(日本時間)
-- 登録: 8063 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/06 22:37(日本時間)
+- 登録: 8066 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/06 22:37 | **CVE-2026-144031**<br>Nexter Extension(WordPressプラグイン)4.9.4未満 | 別経路の反射型XSSにより、細工されたリンクを開いた利用者のブラウザで任意のスクリプトが実行される恐れがあります。4.9.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144031 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144031.json) |
+| 12/06 22:37 | **CVE-2026-144030**<br>Nexter Extension(WordPressプラグイン)4.9.4未満 | 反射型XSSにより、細工されたリンクを開いた利用者のブラウザで任意のスクリプトが実行される恐れがあります。4.9.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144030 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144030.json) |
+| 12/06 22:37 | **CVE-2026-144026**<br>WP Travel Engine(WordPressプラグイン)6.9.2未満 | CSRFにより、管理者が細工されたページを開くと意図しない操作を実行させられ、サイトの改ざんなどにつながる恐れがあります。6.9.2以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144026 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144026.json) |
 | 12/06 21:38 | **CVE-2026-144180**<br>Featured Image from URL (FIFU) Premium(WordPress プラグイン)7.1.9 以前 | 反射型のクロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザでスクリプトが実行されるおそれがあります。修正版が提供されていれば更新し、なければ利用の停止を検討してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144180 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144180.json) |
 | 12/06 21:38 | **CVE-2026-144021**<br>Appsero Helper(WordPress プラグイン)1.3.7 未満 | 反射型のクロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザでスクリプトが実行されるおそれがあります。1.3.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144021 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144021.json) |
 | 12/06 21:38 | **CVE-2026-144016**<br>Simple Product Options for WooCommerce(WordPress プラグイン)1.0.2 未満 | 保存型のクロスサイトスクリプティングがあり、権限を持つ利用者が埋め込んだスクリプトが閲覧者のブラウザで実行されるおそれがあります。1.0.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144016 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144016.json) |
