@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 03:38(日本時間)
-- 登録: 8105 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 04:37(日本時間)
+- 登録: 8106 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 04:37 | **CVE-2026-145805**<br>Voxel51 FiftyOne 1.22.1 以下 | アプリの操作実行用エンドポイントにCSRF対策や認証がなく、利用者が悪意あるページを開くだけでサーバー上で任意のPythonコードを実行されるおそれがあります。修正版への更新と、アプリを信頼できないネットワークに公開しないことを推奨します。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145805.json) |
 | 12/07 03:38 | **CVE-2026-145832**<br>Team Fortress 2 ビルド 26876676 未満、Source SDK 2013 | VScript の SetPropString にヒープバッファオーバーフローがあり、コミュニティマップ等の悪意あるスクリプトでクライアントやサーバー上でコードを実行されるおそれがあります。最新ビルドへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145832 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145832.json) |
 | 12/07 03:38 | **CVE-2026-145831**<br>Tbed 20240319 以前 | アップロード時のファイル名にパストラバーサルがあり、認証なしの攻撃者がアプリが書き込める任意のファイルを上書き・削除できるおそれがあります。修正版がなければ公開を停止してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145831.json) |
 | 12/07 03:38 | **CVE-2026-145830**<br>Jupyter nbconvert 7.17.1〜7.17.2 | 画像埋め込み時のパス制限がシンボリックリンクで回避され、細工したノートブックを変換すると変換ユーザーが読めるファイルがHTMLに埋め込まれるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145830 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145830.json) |
