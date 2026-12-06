@@ -2,12 +2,24 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/06 23:37(日本時間)
-- 登録: 8066 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 00:37(日本時間)
+- 登録: 8078 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 00:37 | **CVE-2026-93466**<br>Zephyr RTOS(BBRAMドライバ、修正コミット適用前) | BBRAMのシステムコール検証でオフセットの桁あふれが見逃され、ユーザースレッドが範囲外のメモリを読み書きできるおそれがあります。修正コミットを取り込んだバージョンへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93466 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93466.json) |
+| 12/07 00:37 | **CVE-2026-145803**<br>ACF Frontend Admin(WordPressプラグイン)3.30.2〜3.30.6未満 | 購読者権限のユーザーが新規ユーザーフォームを悪用して編集者などの特権アカウントを作成できるおそれがあります。3.30.6以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145803.json) |
+| 12/07 00:37 | **CVE-2026-145801**<br>gensio 2.1.2〜2.8.15、3.0.0〜3.0.4 | muxチャネルの整数アンダーフローにより、リモート相手が最大64KBのヒープメモリを読み取りプロセスを停止させるおそれがあります。3.0.5以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145801.json) |
+| 12/07 00:37 | **CVE-2026-145800**<br>gensio 2.8.15、3.0.0〜3.0.4 | msgdelimフィルタのヒープバッファオーバーフローにより、認証なしのリモート相手がヒープを破壊しプロセスを異常終了させるおそれがあります。3.0.5以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-145800 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145800.json) |
+| 12/07 00:37 | **CVE-2026-145797**<br>Pi-hole FTL 6.8(Pi-hole Core 6.6未満) | 管理者権限を持つ攻撃者が設定APIからSQLインジェクションを行い、piholeユーザー権限でOSコマンドを実行できるおそれがあります。Pi-hole Core 6.6 / FTL 6.9以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145797 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145797.json) |
+| 12/07 00:37 | **CVE-2026-145796**<br>Lcapy 1.26以前 | 細工されたネットリストファイルを読み込むと、部品値に埋め込まれたPythonコードが利用者の権限で実行されるおそれがあります。修正版へ更新し、信頼できないネットリストを開かないでください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-145796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145796.json) |
+| 12/07 00:37 | **CVE-2026-145669**<br>JeecgBoot 3.9.6未満 | 低権限の認証済みユーザーが /online/api のエンドポイントでフォームごとの認可を迂回し、業務データを読み取り・追加・変更・削除できるおそれがあります。3.9.6以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145669 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145669.json) |
+| 12/07 00:37 | **CVE-2026-145668**<br>pyLoad(pyload-ng)0.5.0b3.dev1〜dev102未満 | 権限のない認証済みユーザーがAPI経由で管理者パスワードを制限なく総当たりでき、管理者アカウントを乗っ取るおそれがあります。0.5.0b3.dev102以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145668 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145668.json) |
+| 12/07 00:37 | **CVE-2026-145667**<br>pyLoad(pyload-ng)0.5.0b3.dev102未満 | 細工したtarアーカイブを展開するとsetuidビットが保持され、root権限で動作している環境ではローカル権限昇格につながるおそれがあります。0.5.0b3.dev102以降へ更新し、rootでの実行を避けてください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145667 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145667.json) |
+| 12/07 00:37 | **CVE-2026-145649**<br>JeecgBoot 3.9.6未満 | パスワード再設定用SMSコードの試行回数に制限がなく、認証なしの攻撃者が総当たりで管理者を含むアカウントを乗っ取るおそれがあります。3.9.6以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145649 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145649.json) |
+| 12/07 00:37 | **CVE-2026-145604**<br>Builderz Labs Mission Control 2.1.0〜2.4.0未満 | あるエージェントのAPIキーで同じワークスペース内の他エージェントのファイルや履歴を読み取り、権限によっては上書きできるおそれがあります。2.4.0以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145604 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145604.json) |
+| 12/07 00:37 | **CVE-2026-107469**<br>Zephyr RTOS(LwM2Mクライアント、修正コミット適用前) | 登録済みのLwM2Mサーバーが、JSON/SenML形式の書き込み要求のペイロード内パスを使ってアクセス制御を迂回し、Securityオブジェクトなど本来書き込めない領域を変更できるおそれがあります。修正コミットを取り込んだバージョンへ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-107469 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107469.json) |
 | 12/06 22:37 | **CVE-2026-144031**<br>Nexter Extension(WordPressプラグイン)4.9.4未満 | 別経路の反射型XSSにより、細工されたリンクを開いた利用者のブラウザで任意のスクリプトが実行される恐れがあります。4.9.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144031 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144031.json) |
 | 12/06 22:37 | **CVE-2026-144030**<br>Nexter Extension(WordPressプラグイン)4.9.4未満 | 反射型XSSにより、細工されたリンクを開いた利用者のブラウザで任意のスクリプトが実行される恐れがあります。4.9.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144030 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144030.json) |
 | 12/06 22:37 | **CVE-2026-144026**<br>WP Travel Engine(WordPressプラグイン)6.9.2未満 | CSRFにより、管理者が細工されたページを開くと意図しない操作を実行させられ、サイトの改ざんなどにつながる恐れがあります。6.9.2以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144026 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144026.json) |
