@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 06:37(日本時間)
-- 登録: 8106 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 07:37(日本時間)
+- 登録: 8107 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 07:37 | **CVE-2026-32985**<br>Xerte Online Toolkits 3.13.8 未満、3.14.0〜3.14.1 未満 | インポート処理に認証・権限チェックがなく、未認証の攻撃者が細工したテンプレートZIPでPHPファイルを公開ディレクトリに置き、Webサーバー権限で任意コードを実行できるおそれがあります。3.13.8 または 3.14.1 以降へ速やかに更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-32985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32985.json) |
 | 12/07 04:37 | **CVE-2026-145805**<br>Voxel51 FiftyOne 1.22.1 以下 | アプリの操作実行用エンドポイントにCSRF対策や認証がなく、利用者が悪意あるページを開くだけでサーバー上で任意のPythonコードを実行されるおそれがあります。修正版への更新と、アプリを信頼できないネットワークに公開しないことを推奨します。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145805.json) |
 | 12/07 03:38 | **CVE-2026-145832**<br>Team Fortress 2 ビルド 26876676 未満、Source SDK 2013 | VScript の SetPropString にヒープバッファオーバーフローがあり、コミュニティマップ等の悪意あるスクリプトでクライアントやサーバー上でコードを実行されるおそれがあります。最新ビルドへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145832 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145832.json) |
 | 12/07 03:38 | **CVE-2026-145831**<br>Tbed 20240319 以前 | アップロード時のファイル名にパストラバーサルがあり、認証なしの攻撃者がアプリが書き込める任意のファイルを上書き・削除できるおそれがあります。修正版がなければ公開を停止してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145831.json) |
