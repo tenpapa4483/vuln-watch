@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 01:37(日本時間)
-- 登録: 8078 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 02:37(日本時間)
+- 登録: 8085 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 02:37 | **CVE-2026-92988**<br>SendPress Newsletters WordPress プラグイン 1.26.1.20 以前 | 認証なしのリクエスト値がそのまま SQL に使われ、データベースの情報を窃取されるおそれがあります。修正版の提供を確認し、提供されるまでは無効化を検討してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-92988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92988.json) |
+| 12/07 02:37 | **CVE-2026-89273**<br>WP-BusinessDirectory WordPress プラグイン 4.0.2 以前 | reviewId パラメータの SQL インジェクションにより、認証なしでデータベースの機密情報を取得されるおそれがあります。修正版の提供を確認し、提供されるまでは無効化を検討してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-89273 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89273.json) |
+| 12/07 02:37 | **CVE-2026-89272**<br>WP-BusinessDirectory WordPress プラグイン 4.0.2 以前 | 認可・nonce の確認がない処理により、認証なしで掲載情報の所有者を書き換えられ、SQL インジェクションでデータベースの機密情報を取得されるおそれがあります。修正版の提供を確認し、提供されるまでは無効化を検討してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-89272 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89272.json) |
+| 12/07 02:37 | **CVE-2026-136104**<br>All-in-One WP Migration WordPress プラグイン 7.114 未満 | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションで、利用者の操作を介して任意コード実行などにつながるおそれがあります。7.114 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-136104 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136104.json) |
+| 12/07 02:37 | **CVE-2026-123045**<br>Mori Chatbot WordPress プラグイン 3.7.4 未満 | サイト全体の REST API の nonce 保護が無効化され、ログイン中の管理者に細工したページを開かせる CSRF で新しい管理者アカウントを作成されるおそれがあります。3.7.4 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-123045 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123045.json) |
+| 12/07 02:37 | **CVE-2026-118419**<br>WP Directory Kit WordPress プラグイン 1.6.5 未満 | Elementor ボタンのリンク先を外部から javascript: URI に差し替えられる反射型 XSS で、管理者がクリックするとスクリプトが実行されるおそれがあります。1.6.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-118419 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118419.json) |
+| 12/07 02:37 | **CVE-2026-116527**<br>A2Reviews WordPress プラグイン 1.3.0 未満 | 既定状態の認可確認が不十分で、認証なしの攻撃者が管理者に紐づく WooCommerce の読み書き可能な REST API キーを作成でき、ストアのデータを改ざん・窃取されるおそれがあります。1.3.0 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-116527 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116527.json) |
 | 12/07 00:37 | **CVE-2026-93466**<br>Zephyr RTOS(BBRAMドライバ、修正コミット適用前) | BBRAMのシステムコール検証でオフセットの桁あふれが見逃され、ユーザースレッドが範囲外のメモリを読み書きできるおそれがあります。修正コミットを取り込んだバージョンへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93466 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93466.json) |
 | 12/07 00:37 | **CVE-2026-145803**<br>ACF Frontend Admin(WordPressプラグイン)3.30.2〜3.30.6未満 | 購読者権限のユーザーが新規ユーザーフォームを悪用して編集者などの特権アカウントを作成できるおそれがあります。3.30.6以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-145803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145803.json) |
 | 12/07 00:37 | **CVE-2026-145801**<br>gensio 2.1.2〜2.8.15、3.0.0〜3.0.4 | muxチャネルの整数アンダーフローにより、リモート相手が最大64KBのヒープメモリを読み取りプロセスを停止させるおそれがあります。3.0.5以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-145801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145801.json) |
