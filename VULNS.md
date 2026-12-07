@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 07:37(日本時間)
-- 登録: 8430 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 08:37(日本時間)
+- 登録: 8439 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 08:37 | **CVE-2026-93027**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | SSH コネクタの認可不備により、保存済み SSH 認証情報の外部送出や、Backup Operator による管理対象 Linux ホストでの root 権限コマンド実行が可能になります。修正版へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93027.json) |
+| 12/08 08:37 | **CVE-2026-93025**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Backup Viewer ロールの利用者が保存済み認証情報を列挙し、パスワードを推測照合して回収できる恐れがあります。修正版(12.3.2.4934 / 13.1.2 以降)へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93025.json) |
+| 12/08 08:37 | **CVE-2026-87905**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Backup Viewer ロールの利用者が任意の UNC パスを指定させ、サーバーのマシンアカウントの NTLMv2 ハッシュを窃取してリレー等に悪用できる恐れがあります。修正版へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-87905 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87905.json) |
+| 12/08 08:37 | **CVE-2026-87904**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | SSH ファイル転送の認可不備により、Backup Operator が任意パスへファイルを書き込ませ SYSTEM 権限でコードを実行できる恐れがあります。修正版へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-87904 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87904.json) |
+| 12/08 08:37 | **CVE-2026-87903**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Restore Operator ロールの利用者がフェイルオーバー計画のスクリプトパスを差し替え、バックアップサーバー上で SYSTEM 権限のスクリプトを実行できる恐れがあります。修正版へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-87903 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87903.json) |
+| 12/08 08:37 | **CVE-2026-146692**<br>DB-GPT 0.8.0〜0.8.2 | Scheduled Task Serve API の list_tasks に認証がなく、リモートから認証なしで操作される恐れがあります。攻撃手法も公開済みのため 0.8.3 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-146692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146692.json) |
+| 12/08 08:37 | **CVE-2026-145760**<br>Perl Text::Minify::XS 0.7.10 未満 | 文字列以外(数値や参照)を渡すとプロセスが異常終了し、外部入力経由でサービス停止を招く恐れがあります。0.7.10 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-145760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145760.json) |
+| 12/08 08:37 | **CVE-2026-136756**<br>Perl Text::Minify::XS 0.3.0〜0.7.10 未満 | utf8 警告無効時に不正な UTF-8 を処理するとヒープバッファオーバーフローが発生します。0.7.10 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-136756 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136756.json) |
+| 12/08 08:37 | **CVE-2026-103639**<br>Genian ZTNA V6.0(6.0.26 LTS / 6.0.35 LTS / 6.0.47 / 6.0.48 等の修正リビジョン未満) | 入力検証の不備により認証回避と権限昇格が可能になる恐れがあります。ベンダーアドバイザリ GZ-SA-2026-004 の修正リビジョンへ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-103639 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103639.json) |
 | 12/08 07:37 | **CVE-2026-137701**<br>Crypt::OpenPGP(Perl)1.22 未満 | ユーザーIDの自己認証署名を確認しないため、書き換えられたユーザーIDが正規の署名の署名者として表示される恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-137701 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137701.json) |
 | 12/08 07:37 | **CVE-2026-134869**<br>Crypt::OpenPGP(Perl)1.22 未満 | pgplet --decrypt が署名を検証できない場合でも警告なしに終了コード0を返すため、改ざんや偽装を見逃す恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134869 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134869.json) |
 | 12/08 07:37 | **CVE-2026-134760**<br>Crypt::OpenPGP(Perl)1.22 未満 | 入力に署名済みメッセージが含まれる場合にそちらのデータを検証するため、署名者が署名していないデータを有効と報告する恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134760.json) |
