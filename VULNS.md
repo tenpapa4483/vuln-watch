@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 11:37(日本時間)
-- 登録: 8110 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 12:37(日本時間)
+- 登録: 8112 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 12:37 | **CVE-2026-145858**<br>Edimax BR-6288ACL 1.12 | /goform/mp の command パラメーターの処理にOSコマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145858 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145858.json) |
+| 12/07 12:37 | **CVE-2026-145836**<br>Tenda AC5 03.03.14.11 | Web管理画面の /js/aes/util.js に暗号鍵がハードコードされており、遠隔の攻撃者に通信や設定情報の暗号を解かれるおそれがあります。管理画面を外部に公開せず、修正ファームウェアの提供状況を確認して更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145836 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145836.json) |
 | 12/07 09:37 | **CVE-2026-145768**<br>Edimax BR-6288ACL 1.12 | /goform/formAutoFWupgrade の tftpsIP パラメーター処理にOSコマンドインジェクションがあり、遠隔から任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面へのアクセスを制限し、機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145768 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145768.json) |
 | 12/07 09:37 | **CVE-2026-145767**<br>Edimax BR-6288ACL 1.12 | /goform/formAccept の submit-url パラメーター処理にコマンドインジェクションがあり、遠隔から認証なしで任意のOSコマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145767 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145767.json) |
 | 12/07 09:37 | **CVE-2026-144700**<br>Octopus Server 3.0.0〜2026.2.13759 未満、2026.3.0〜2026.3.16213 未満 | Active Directory 認証を有効にしている環境で、ログイン時のユーザー名の検証が不十分なため、未認証の攻撃者が接続先サーバーを操作して内部ネットワークの探索やサービスアカウント資格情報の窃取を行えるおそれがあります。修正版(2026.2.13759 / 2026.3.16213 以降)へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-144700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144700.json) |
