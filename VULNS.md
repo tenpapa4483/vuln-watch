@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 18:37(日本時間)
-- 登録: 8131 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 19:37(日本時間)
+- 登録: 8136 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 19:37 | **CVE-2026-145883**<br>Tenda AC8 ファームウェア 02.03.01.90_multi | /goform/setWifi の wifiPwd 引数でスタックバッファオーバーフローが起き、遠隔から任意コード実行やサービス停止を招くおそれがあります(攻撃手法が公開済み)。修正版の有無を確認し、管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145883 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145883.json) |
+| 12/07 19:37 | **CVE-2026-145882**<br>Zhouc02 PHP_Library_Management_System(コミット aa983c2 まで) | changeAct.php に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります(攻撃手法が公開済み、開発者未対応)。利用を控えるか、外部からのアクセスを遮断してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145882 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145882.json) |
+| 12/07 19:37 | **CVE-2026-144940**<br>Tenda AC5 ファームウェア 03.03.14.11_multi_TDE01 | クラウド情報設定機能の sn 引数でスタックバッファオーバーフローが起き、遠隔から機器を乗っ取られるおそれがあります(攻撃手法が公開済み)。修正版の有無を確認し、管理画面を外部に公開しないでください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144940 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144940.json) |
+| 12/07 19:37 | **CVE-2026-125690**<br>TeamViewer Remote/Tensor/ONE 各クライアント(Full Client・Host・QuickSupport 等、15.84.7 未満ほか旧系列含む) | 複数の脆弱性の組み合わせにより、認証なしで遠隔からコードを実行されるおそれがあります。全プラットフォームで修正版が出ているため、直ちに最新版へ更新してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125690 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125690.json) |
+| 12/07 19:37 | **CVE-2024-7325**<br>IObit Driver Booster 11.0.0.0(12.4 で修正) | VCL120.BPL の読み込みパスが制御されておらず、ローカルの攻撃者に細工した DLL を読み込ませて権限を奪われるおそれがあります。12.4 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2024-7325 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/7xxx/CVE-2024-7325.json) |
 | 12/07 18:37 | **CVE-2026-146463**<br>Excellent Infotek 電子掲示板システム(Electronic Bulletin Board System)2026.04.24_v2 以前 | 任意のファイルをアップロードできる欠陥があり、未認証の遠隔攻撃者が Web シェルを設置してサーバー上で任意のコードを実行するおそれがあります。ベンダーの修正版へ更新し、それまでは外部公開を控えてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-146463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146463.json) |
 | 12/07 18:37 | **CVE-2026-145879**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 時点) | loginTeacProcess.php の ic 引数に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります(攻撃手法が公開済み、開発者は未対応)。利用を停止するか、入力値の検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145879 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145879.json) |
 | 12/07 18:37 | **CVE-2026-145878**<br>jprocms 1.7.0〜1.7.7 | ファイルアップロード API の directory 引数でパストラバーサルが可能で、遠隔から任意の場所にファイルを書き込まれるおそれがあります(攻撃手法が公開済み)。修正版の提供を確認し、アップロード API へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145878 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145878.json) |
