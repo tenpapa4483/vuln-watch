@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 17:37(日本時間)
-- 登録: 8126 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 18:37(日本時間)
+- 登録: 8131 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 18:37 | **CVE-2026-146463**<br>Excellent Infotek 電子掲示板システム(Electronic Bulletin Board System)2026.04.24_v2 以前 | 任意のファイルをアップロードできる欠陥があり、未認証の遠隔攻撃者が Web シェルを設置してサーバー上で任意のコードを実行するおそれがあります。ベンダーの修正版へ更新し、それまでは外部公開を控えてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-146463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146463.json) |
+| 12/07 18:37 | **CVE-2026-145879**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 時点) | loginTeacProcess.php の ic 引数に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります(攻撃手法が公開済み、開発者は未対応)。利用を停止するか、入力値の検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145879 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145879.json) |
+| 12/07 18:37 | **CVE-2026-145878**<br>jprocms 1.7.0〜1.7.7 | ファイルアップロード API の directory 引数でパストラバーサルが可能で、遠隔から任意の場所にファイルを書き込まれるおそれがあります(攻撃手法が公開済み)。修正版の提供を確認し、アップロード API へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145878 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145878.json) |
+| 12/07 18:37 | **CVE-2026-145877**<br>D-Link DIR-842R5 4.5.1 | TR-069/CWMP の tr069 処理で特定の設定値を操作するとヌルポインタ参照が起き、遠隔からサービス停止を引き起こされるおそれがあります(攻撃手法が公開済み)。修正ファームウェアの有無を D-Link に確認し、TR-069 管理機能への不要なアクセスを遮断してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-145877 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145877.json) |
+| 12/07 18:37 | **CVE-2026-142118**<br>ONLYOFFICE Workspace 12.8.0 以前 | 認証トークンの署名に全環境共通の既定鍵が使われているため、鍵を知る未認証の遠隔攻撃者がトークンを偽造してポータルの管理者権限を得るおそれがあります。12.9.0 以降へ更新し、更新までは外部からのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142118 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142118.json) |
 | 12/07 17:37 | **CVE-2026-145875**<br>TOTOLINK LR350 9.3.5u | cstecgi.cgi の setModemImei 処理で imei 引数を通じた OS コマンドインジェクションが可能で、遠隔から機器上で任意のコマンドを実行されるおそれがあります(攻撃コードが公開済み)。修正ファームウェアの有無をベンダーに確認し、管理画面を外部に公開しないでください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145875 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145875.json) |
 | 12/07 17:37 | **CVE-2026-142121**<br>ONLYOFFICE Workspace 12.8 以前(Docker 環境) | onlyoffice サービスアカウントにパスワード不要の過剰な sudo 権限が与えられており、このアカウントを使える攻撃者がコンテナ内で root 権限を取得できるおそれがあります。修正版(12.9 以降)へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-142121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142121.json) |
 | 12/07 17:37 | **CVE-2026-142119**<br>ONLYOFFICE Workspace 12.8 以前(Mono 上で動作する環境) | 認証ページで ViewState の整合性が検証されないため、認証されていない遠隔の攻撃者が ONLYOFFICE のサービスアカウント権限で任意のコマンドを実行できるおそれがあります。修正版(12.9 以降)へ更新し、更新までは外部からのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142119 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142119.json) |
