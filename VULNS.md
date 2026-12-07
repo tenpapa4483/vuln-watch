@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 13:37(日本時間)
-- 登録: 8117 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 14:37(日本時間)
+- 登録: 8119 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 14:37 | **CVE-2026-145863**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/event_save.php で what パラメーターの扱いに SQL インジェクションがあり、遠隔からデータベースの情報を読み書きされるおそれがあり、攻撃コードも公開されています。インターネットに公開している場合は利用を停止するか、入力検証の修正やアクセス制限を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145863 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145863.json) |
+| 12/07 14:37 | **CVE-2026-145861**<br>Edimax BR-6288ACL 1.12 | /goform/formWlSiteSurvey5G の ifname パラメーター処理にバッファオーバーフローがあり、ログイン済みの遠隔の攻撃者に任意コード実行や機器の乗っ取りをされるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145861 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145861.json) |
 | 12/07 13:37 | **CVE-2026-145860**<br>Edimax BR-6288ACL 1.12 | /goform/formWlSiteSurvey の ifname パラメーター処理にバッファオーバーフローがあり、管理者権限を持つ遠隔の攻撃者に任意コード実行や機器の乗っ取りをされるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145860 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145860.json) |
 | 12/07 13:37 | **CVE-2026-145859**<br>Edimax BR-6288ACL 1.12 | Web管理画面の /goform/formINTSch で MacAddr パラメーターの処理に範囲外書き込みがあり、認証なしの遠隔攻撃で機器を停止させられるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145859 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145859.json) |
 | 12/07 13:37 | **CVE-2026-130415**<br>absinthe_relay 0.9.0〜2.0.0 未満(Elixir) | ページングの after カーソルに巨大な数値を指定されると、認証なしでサーバーのCPUを使い果たされサービス拒否に陥るおそれがあります。2.0.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-130415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130415.json) |
