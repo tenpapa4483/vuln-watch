@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 08:37(日本時間)
-- 登録: 8107 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 09:37(日本時間)
+- 登録: 8110 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 09:37 | **CVE-2026-145768**<br>Edimax BR-6288ACL 1.12 | /goform/formAutoFWupgrade の tftpsIP パラメーター処理にOSコマンドインジェクションがあり、遠隔から任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面へのアクセスを制限し、機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145768 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145768.json) |
+| 12/07 09:37 | **CVE-2026-145767**<br>Edimax BR-6288ACL 1.12 | /goform/formAccept の submit-url パラメーター処理にコマンドインジェクションがあり、遠隔から認証なしで任意のOSコマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145767 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145767.json) |
+| 12/07 09:37 | **CVE-2026-144700**<br>Octopus Server 3.0.0〜2026.2.13759 未満、2026.3.0〜2026.3.16213 未満 | Active Directory 認証を有効にしている環境で、ログイン時のユーザー名の検証が不十分なため、未認証の攻撃者が接続先サーバーを操作して内部ネットワークの探索やサービスアカウント資格情報の窃取を行えるおそれがあります。修正版(2026.2.13759 / 2026.3.16213 以降)へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-144700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144700.json) |
 | 12/07 07:37 | **CVE-2026-32985**<br>Xerte Online Toolkits 3.13.8 未満、3.14.0〜3.14.1 未満 | インポート処理に認証・権限チェックがなく、未認証の攻撃者が細工したテンプレートZIPでPHPファイルを公開ディレクトリに置き、Webサーバー権限で任意コードを実行できるおそれがあります。3.13.8 または 3.14.1 以降へ速やかに更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-32985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32985.json) |
 | 12/07 04:37 | **CVE-2026-145805**<br>Voxel51 FiftyOne 1.22.1 以下 | アプリの操作実行用エンドポイントにCSRF対策や認証がなく、利用者が悪意あるページを開くだけでサーバー上で任意のPythonコードを実行されるおそれがあります。修正版への更新と、アプリを信頼できないネットワークに公開しないことを推奨します。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145805.json) |
 | 12/07 03:38 | **CVE-2026-145832**<br>Team Fortress 2 ビルド 26876676 未満、Source SDK 2013 | VScript の SetPropString にヒープバッファオーバーフローがあり、コミュニティマップ等の悪意あるスクリプトでクライアントやサーバー上でコードを実行されるおそれがあります。最新ビルドへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145832 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145832.json) |
