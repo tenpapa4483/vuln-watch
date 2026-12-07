@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 19:37(日本時間)
-- 登録: 8136 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 20:37(日本時間)
+- 登録: 8141 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 20:37 | **CVE-2026-145886**<br>chrisvel tududi 1.5.0 以前(1.6.0-rc.1 で修正) | OIDC SSO のユーザー自動作成処理に不適切な認証があり、遠隔から不正にアカウントを作成・利用されるおそれがあります。1.6.0-rc.1 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145886 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145886.json) |
+| 12/07 20:37 | **CVE-2026-141995**<br>eSSL eTimeTrackLite 12.3 | API エンドポイントのパラメータに SQL インジェクションがあり、認証なしの遠隔攻撃者がデータベースの閲覧・改ざんや OS コマンド実行を行えるおそれがあります。ベンダーの修正版の提供を確認し、インターネットからのアクセスを制限してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-141995 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141995.json) |
+| 12/07 20:37 | **CVE-2023-39916**<br>NLnet Labs Routinator 0.9.0〜0.12.1、0.14.0〜0.14.2 | 既定で無効の keep-rrdp-responses 機能を有効にしている場合、細工した URL により指定ディレクトリ外へファイルを書き込まれるパストラバーサルのおそれがあります。修正版へ更新するか、この機能を無効のままにしてください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2023-39916 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/39xxx/CVE-2023-39916.json) |
+| 12/07 20:37 | **CVE-2023-39915**<br>NLnet Labs Routinator 0.12.1 以前 | 細工した不正な RPKI オブジェクトの解析時にクラッシュし、サービス停止につながるおそれがあります。0.12.2 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2023-39915 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/39xxx/CVE-2023-39915.json) |
+| 12/07 20:37 | **CVE-2023-39914**<br>NLnet Labs bcder 0.7.2 以前 | 不正な入力データのデコード時にエラーを返さずパニックするため、遠隔からサービス停止を引き起こされるおそれがあります。0.7.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2023-39914 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/39xxx/CVE-2023-39914.json) |
 | 12/07 19:37 | **CVE-2026-145883**<br>Tenda AC8 ファームウェア 02.03.01.90_multi | /goform/setWifi の wifiPwd 引数でスタックバッファオーバーフローが起き、遠隔から任意コード実行やサービス停止を招くおそれがあります(攻撃手法が公開済み)。修正版の有無を確認し、管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145883 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145883.json) |
 | 12/07 19:37 | **CVE-2026-145882**<br>Zhouc02 PHP_Library_Management_System(コミット aa983c2 まで) | changeAct.php に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります(攻撃手法が公開済み、開発者未対応)。利用を控えるか、外部からのアクセスを遮断してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145882 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145882.json) |
 | 12/07 19:37 | **CVE-2026-144940**<br>Tenda AC5 ファームウェア 03.03.14.11_multi_TDE01 | クラウド情報設定機能の sn 引数でスタックバッファオーバーフローが起き、遠隔から機器を乗っ取られるおそれがあります(攻撃手法が公開済み)。修正版の有無を確認し、管理画面を外部に公開しないでください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144940 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144940.json) |
