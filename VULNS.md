@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 16:38(日本時間)
-- 登録: 8123 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 17:37(日本時間)
+- 登録: 8126 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 17:37 | **CVE-2026-145875**<br>TOTOLINK LR350 9.3.5u | cstecgi.cgi の setModemImei 処理で imei 引数を通じた OS コマンドインジェクションが可能で、遠隔から機器上で任意のコマンドを実行されるおそれがあります(攻撃コードが公開済み)。修正ファームウェアの有無をベンダーに確認し、管理画面を外部に公開しないでください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145875 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145875.json) |
+| 12/07 17:37 | **CVE-2026-142121**<br>ONLYOFFICE Workspace 12.8 以前(Docker 環境) | onlyoffice サービスアカウントにパスワード不要の過剰な sudo 権限が与えられており、このアカウントを使える攻撃者がコンテナ内で root 権限を取得できるおそれがあります。修正版(12.9 以降)へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-142121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142121.json) |
+| 12/07 17:37 | **CVE-2026-142119**<br>ONLYOFFICE Workspace 12.8 以前(Mono 上で動作する環境) | 認証ページで ViewState の整合性が検証されないため、認証されていない遠隔の攻撃者が ONLYOFFICE のサービスアカウント権限で任意のコマンドを実行できるおそれがあります。修正版(12.9 以降)へ更新し、更新までは外部からのアクセスを制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-142119 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142119.json) |
 | 12/07 16:36 | **CVE-2026-146441**<br>Lookyloo(影響バージョン未特定) | キャプチャの転送機能にサーバーサイドリクエストフォージェリ(SSRF)があり、認証済みユーザーが内部サービスやクラウドのメタデータへアクセスしたり、キャプチャを外部へ持ち出したりできるおそれがあります。修正コミットを適用し、転送先 URL の制限も検討してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-146441 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146441.json) |
 | 12/07 16:36 | **CVE-2026-146432**<br>Pandora (pandora-analysis) 1.14.0 | Web 画面の一部ルート(タスクのダウンロードや観測データ表示)で権限確認が欠けており、自動ログインされる匿名ユーザーでも提出されたファイルや解析データを取得できるおそれがあります。修正コミットを適用してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-146432 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146432.json) |
 | 12/07 16:36 | **CVE-2026-146430**<br>Lookyloo 1.43.2 | CapturePrivate API が認証や所有者確認なしにアクセス用シードを発行するため、キャプチャの UUID を知る第三者が非公開キャプチャの内容を閲覧できるおそれがあります。修正コミットを適用し、修正が不完全とされている点にも注意して API へのアクセスを制限してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-146430 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146430.json) |
