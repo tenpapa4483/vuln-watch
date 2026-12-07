@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 12:37(日本時間)
-- 登録: 8112 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 13:37(日本時間)
+- 登録: 8117 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 13:37 | **CVE-2026-145860**<br>Edimax BR-6288ACL 1.12 | /goform/formWlSiteSurvey の ifname パラメーター処理にバッファオーバーフローがあり、管理者権限を持つ遠隔の攻撃者に任意コード実行や機器の乗っ取りをされるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145860 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145860.json) |
+| 12/07 13:37 | **CVE-2026-145859**<br>Edimax BR-6288ACL 1.12 | Web管理画面の /goform/formINTSch で MacAddr パラメーターの処理に範囲外書き込みがあり、認証なしの遠隔攻撃で機器を停止させられるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145859 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145859.json) |
+| 12/07 13:37 | **CVE-2026-130415**<br>absinthe_relay 0.9.0〜2.0.0 未満(Elixir) | ページングの after カーソルに巨大な数値を指定されると、認証なしでサーバーのCPUを使い果たされサービス拒否に陥るおそれがあります。2.0.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-130415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130415.json) |
+| 12/07 13:37 | **CVE-2026-125657**<br>ash_graphql 1.13.0〜1.13.1 未満(Elixir) | relay_ids を有効にした環境で node(id:) クエリに depth_limit が適用されず、深い関連の辿りを強制されてサービス拒否に陥るおそれがあります。1.13.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-125657 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125657.json) |
+| 12/07 13:37 | **CVE-2026-118892**<br>beam_mcp 0.6.0〜1.0.1 未満(Elixir) | HTTP/2 で1バイトずつ分割したリクエスト本文を送られると、本文サイズ上限を大きく超えるメモリを消費させられ、サービス拒否に陥るおそれがあります。1.0.1 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-118892 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118892.json) |
 | 12/07 12:37 | **CVE-2026-145858**<br>Edimax BR-6288ACL 1.12 | /goform/mp の command パラメーターの処理にOSコマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145858 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145858.json) |
 | 12/07 12:37 | **CVE-2026-145836**<br>Tenda AC5 03.03.14.11 | Web管理画面の /js/aes/util.js に暗号鍵がハードコードされており、遠隔の攻撃者に通信や設定情報の暗号を解かれるおそれがあります。管理画面を外部に公開せず、修正ファームウェアの提供状況を確認して更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145836 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145836.json) |
 | 12/07 09:37 | **CVE-2026-145768**<br>Edimax BR-6288ACL 1.12 | /goform/formAutoFWupgrade の tftpsIP パラメーター処理にOSコマンドインジェクションがあり、遠隔から任意コマンドを実行されるおそれがあり、攻撃コードも公開されています。管理画面へのアクセスを制限し、機器の更新や置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145768 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145768.json) |
