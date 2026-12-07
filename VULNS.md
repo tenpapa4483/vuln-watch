@@ -2,12 +2,23 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 06:37(日本時間)
-- 登録: 8419 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 07:37(日本時間)
+- 登録: 8430 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 07:37 | **CVE-2026-137701**<br>Crypt::OpenPGP(Perl)1.22 未満 | ユーザーIDの自己認証署名を確認しないため、書き換えられたユーザーIDが正規の署名の署名者として表示される恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-137701 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137701.json) |
+| 12/08 07:37 | **CVE-2026-134869**<br>Crypt::OpenPGP(Perl)1.22 未満 | pgplet --decrypt が署名を検証できない場合でも警告なしに終了コード0を返すため、改ざんや偽装を見逃す恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134869 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134869.json) |
+| 12/08 07:37 | **CVE-2026-134760**<br>Crypt::OpenPGP(Perl)1.22 未満 | 入力に署名済みメッセージが含まれる場合にそちらのデータを検証するため、署名者が署名していないデータを有効と報告する恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134760.json) |
+| 12/08 07:37 | **CVE-2026-134729**<br>Crypt::OpenPGP(Perl)1.22 未満 | テキスト署名の検証時に末尾空白の有無の両方で照合するため、末尾に空白を加えた改変テキストも有効な署名として受け入れられる恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134729 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134729.json) |
+| 12/08 07:37 | **CVE-2026-134728**<br>Crypt::OpenPGP(Perl)1.22 未満 | サブ鍵のバインディング署名を確認しないため、鍵ブロックに追加された第三者のサブ鍵による署名が鍵所有者の署名として検証される恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134728 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134728.json) |
+| 12/08 07:37 | **CVE-2026-134727**<br>Crypt::OpenPGP(Perl)1.22 未満 | 改ざん検知コード(MDC)のない暗号化メッセージも復号するため、攻撃者による暗号文の改変が検知されずに平文が書き換えられる恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-134727 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134727.json) |
+| 12/08 07:37 | **CVE-2026-134725**<br>Crypt::OpenPGP(Perl)1.22 未満 | verify や decrypt が不正な形式のメッセージでエラーを返さず異常終了するため、細工されたメッセージでアプリケーションを停止させられる恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134725.json) |
+| 12/08 07:37 | **CVE-2026-134622**<br>Crypt::OpenPGP(Perl)1.22 未満 | 短い鍵IDの末尾一致で鍵を探すため、鍵IDが衝突する別の鍵が本来の鍵の代わりに暗号化・署名検証に使われる恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-134622 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134622.json) |
+| 12/08 07:37 | **CVE-2026-125429**<br>Crypt::OpenPGP(Perl)1.22 未満 | verify が署名種別を確認しないため、鍵の認証署名など別用途の署名が文書署名として受け入れられ、署名検証を偽装される恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125429 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125429.json) |
+| 12/08 07:37 | **CVE-2026-107442**<br>Crypt::OpenPGP(Perl)1.22 未満 | 圧縮データパケットの展開サイズに上限がないため、細工されたメッセージでメモリを使い果たしサービス不能に陥る恐れがあります。Crypt::OpenPGP 1.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-107442 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107442.json) |
+| 12/08 07:37 | **CVE-2026-100282**<br>WD Drive Utilities / WD Security(Windows)2.1.6.524 未満 | インストーラーのTOCTOU競合状態により、一般ユーザー権限のローカル攻撃者が管理者権限で任意のコードを実行できる恐れがあります。2.1.6.524 以降のインストーラーを使用してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-100282 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100282.json) |
 | 12/08 06:37 | **CVE-2026-96784**<br>MaxKey 4.2.0 未満 | 既定で有効なパスキー登録APIがログインや本人確認をしないため、第三者が任意アカウントに自分のパスキーを登録して認証を突破できます。4.2.0 以降へ更新してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-96784 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96784.json) |
 | 12/08 06:37 | **CVE-2026-96783**<br>MaxKey 4.1.12 以前(公式イメージ) | 公式イメージに既定のRSA秘密鍵を含む鍵ストアが同梱されており、攻撃者がJWTを偽造して任意ユーザーとしてログインできます。修正版へ更新し、鍵ストアを再生成してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-96783 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96783.json) |
 | 12/08 06:37 | **CVE-2026-96782**<br>MaxKey 4.2.0 未満 | 管理APIのユーザー操作でテナント所属を確認しないため、あるテナントの管理者が他テナントのユーザー情報を参照・変更できます。4.2.0 以降へ更新してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-96782 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96782.json) |
