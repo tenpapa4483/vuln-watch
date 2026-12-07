@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 21:39(日本時間)
-- 登録: 8223 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 22:37(日本時間)
+- 登録: 8231 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 22:37 | **CVE-2026-145894**<br>D-Link DCS-6501LH 3.03.02(mydlink StreamProxy GetContentlen) | StreamProxy の Content-Length 処理にスタックバッファオーバーフローがあり、認証なしの遠隔攻撃で任意コード実行のおそれがあります。攻撃コードが公開済みのため、ネットワークから隔離しベンダーの対応を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145894 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145894.json) |
+| 12/07 22:37 | **CVE-2026-145893**<br>D-Link DCS-6501LH 3.03.02(mydlink StreamProxy ExecuteOneAccept) | StreamProxy が受け取る Content-Length 値によってスタックバッファオーバーフローが起き、遠隔から任意コード実行されるおそれがあります。攻撃コードが公開済みのため、外部からのアクセスを遮断しファームウェア更新情報を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145893 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145893.json) |
+| 12/07 22:37 | **CVE-2026-145892**<br>D-Link DCS-6501LH 3.03.02(RTSP サーバー) | RTSP サーバーの認証ヘッダ検証で長いユーザー名を送るとスタックバッファオーバーフローが起き、遠隔から機器を乗っ取られるおそれがあります。攻撃コードが公開済みのため、RTSP ポートを外部に公開しないでください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145892 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145892.json) |
+| 12/07 22:37 | **CVE-2026-138024**<br>Eclipse Amlen 1.0〜1.1.1未満 | HTTPフレーマが巨大な Content-Length を符号付き32bitで扱うため、認証前の1回のHTTPリクエストで境界外書き込みが起きサーバーがクラッシュします(DoS)。1.1.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138024 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138024.json) |
+| 12/07 22:37 | **CVE-2026-133541**<br>Mogh Tech Komodo Periphery 2.3.4 以前(Git ブランチ指定) | クローン時のブランチ名が検証されず git オプションを注入でき、攻撃者のリポジトリのフックを root で実行させられるおそれがあります。ブランチ設定・実行権限を信頼できるユーザーに限定し、修正版を確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133541 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133541.json) |
+| 12/07 22:37 | **CVE-2026-133540**<br>Mogh Tech Komodo Periphery 2.3.4 以前(Deployment 設定) | Deployment の追加引数・コマンド・ネットワーク名・環境変数がエスケープされずシェルに渡るため、書き込み・実行権限を持つユーザーが root でコマンド実行できます。権限付与を最小限にし、修正版の公開を確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-133540 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133540.json) |
+| 12/07 22:37 | **CVE-2026-133539**<br>Mogh Tech Komodo Periphery 1.19.5 以前(v1系、サポート終了) | パスキー未設定の既定状態では HTTP JSON-RPC が認証なしで使え、root 権限でのコマンド実行や Docker ホストの乗っ取りにつながります。エンドポイントが削除された Periphery v2.0.0 以降へ移行してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-133539 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133539.json) |
+| 12/07 22:37 | **CVE-2026-133538**<br>Mogh Tech Komodo 1.13.0〜2.3.4 | ログイントークン署名用シークレットに公開された既定値が使われていると、認証なしで任意ユーザー(System ユーザー含む)のトークンを偽造され API を乗っ取られます。KOMODO_JWT_SECRET を独自の値に変更するか空にしてランダム生成させてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-133538 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133538.json) |
 | 12/07 21:39 | **CVE-2026-90926**<br>Logsign SIEM 6.4.101 以上 6.4.117 未満 | コードインジェクションにより、認証済みの攻撃者がシステム上で任意のコードを実行するおそれがあります。6.4.117 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-90926 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90926.json) |
 | 12/07 21:39 | **CVE-2026-90925**<br>Logsign SIEM 6.4.101 以上 6.4.117 未満 | パストラバーサルにより、本来アクセスできないファイルを読み書きされるおそれがあります。6.4.117 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-90925 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90925.json) |
 | 12/07 21:39 | **CVE-2026-90924**<br>Logsign SIEM 6.4.101 以上 6.4.117 未満 | 既定の認証情報が残っており、遠隔の攻撃者が管理者としてログインできるおそれがあります。6.4.117 以降へ更新し、既定のパスワードを変更してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-90924 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90924.json) |
