@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/07 15:37(日本時間)
-- 登録: 8120 件 / 悪用確認あり: 88 件
+- 最終チェック: 12/07 16:38(日本時間)
+- 登録: 8123 件 / 悪用確認あり: 88 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/07 16:36 | **CVE-2026-146441**<br>Lookyloo(影響バージョン未特定) | キャプチャの転送機能にサーバーサイドリクエストフォージェリ(SSRF)があり、認証済みユーザーが内部サービスやクラウドのメタデータへアクセスしたり、キャプチャを外部へ持ち出したりできるおそれがあります。修正コミットを適用し、転送先 URL の制限も検討してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-146441 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146441.json) |
+| 12/07 16:36 | **CVE-2026-146432**<br>Pandora (pandora-analysis) 1.14.0 | Web 画面の一部ルート(タスクのダウンロードや観測データ表示)で権限確認が欠けており、自動ログインされる匿名ユーザーでも提出されたファイルや解析データを取得できるおそれがあります。修正コミットを適用してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-146432 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146432.json) |
+| 12/07 16:36 | **CVE-2026-146430**<br>Lookyloo 1.43.2 | CapturePrivate API が認証や所有者確認なしにアクセス用シードを発行するため、キャプチャの UUID を知る第三者が非公開キャプチャの内容を閲覧できるおそれがあります。修正コミットを適用し、修正が不完全とされている点にも注意して API へのアクセスを制限してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-146430 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146430.json) |
 | 12/07 15:37 | **CVE-2026-145867**<br>eosphoros-ai DB-GPT 0.8.0〜0.8.2 | データソース管理機能で user_id や db_name の値が適切に処理されず、認証なしで遠隔から SQL インジェクションを受けるおそれがあります(攻撃コードは公開済み)。0.8.3 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145867 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145867.json) |
 | 12/07 14:37 | **CVE-2026-145863**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/event_save.php で what パラメーターの扱いに SQL インジェクションがあり、遠隔からデータベースの情報を読み書きされるおそれがあり、攻撃コードも公開されています。インターネットに公開している場合は利用を停止するか、入力検証の修正やアクセス制限を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-145863 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145863.json) |
 | 12/07 14:37 | **CVE-2026-145861**<br>Edimax BR-6288ACL 1.12 | /goform/formWlSiteSurvey5G の ifname パラメーター処理にバッファオーバーフローがあり、ログイン済みの遠隔の攻撃者に任意コード実行や機器の乗っ取りをされるおそれがあり、攻撃コードも公開されています。管理画面を外部に公開せず、サポート状況を確認のうえ機器の更新や置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145861 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145861.json) |
