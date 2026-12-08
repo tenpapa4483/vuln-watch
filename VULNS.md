@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 09:37(日本時間)
-- 登録: 8440 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 10:37(日本時間)
+- 登録: 8444 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 10:37 | **CVE-2026-146839**<br>coturn 4.19.0 未満 | 管理用 telnet CLI でパスワード誤入力や終了コマンドの直後に IAC バイトが続くと解放済みメモリを使用し、クラッシュや任意コード実行につながるおそれがあります。4.19.0 以降へ更新し、管理 CLI を外部に公開しないでください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-146839 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146839.json) |
+| 12/08 10:37 | **CVE-2026-146729**<br>D-Link DCS-931L / DCS-932L ファームウェア 1.12.02 / 1.12.03(サポート終了製品) | 無線設定機能 setSystemWireless の APKey1 引数を通じて OS コマンドインジェクションが可能で、遠隔から任意コマンドを実行されるおそれがあります。攻撃コードが公開済みで修正予定はないため、機器のリプレースや外部からのアクセス遮断を行ってください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-146729 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146729.json) |
+| 12/08 10:37 | **CVE-2026-146728**<br>D-Link DCS-931L ファームウェア 1.12.02 / 1.12.03(サポート終了製品) | alphapd の setSystemNetwork で BonjourName 引数を通じた OS コマンドインジェクションが可能で、遠隔から任意コマンドを実行されるおそれがあります。攻撃コードが公開済みで修正予定はないため、機器の更新(リプレース)やネットワークからの切り離しを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-146728 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146728.json) |
+| 12/08 10:37 | **CVE-2026-144465**<br>Payload(payloadcms)3.0.0〜3.89.0 未満、4.0.0-canary.0〜4.0.0-canary.29 未満 | 内部の payload-jobs コレクションにアクセス制御が設定されておらず、ログイン済みの任意のユーザーが REST/GraphQL API 経由でジョブ文書を作成・閲覧・改ざん・削除できるおそれがあります。3.89.0(または 4.0.0-canary.29)以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-144465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144465.json) |
 | 12/08 09:37 | **CVE-2026-146836**<br>GitKraken Desktop 12.7.1 未満 | 細工されたリポジトリの .git/config に core.fsmonitor を仕込まれると、GitKraken Desktop で開いただけで利用者権限の任意コマンドが実行されるおそれがあります。12.7.1 以降へ更新し、出所不明のリポジトリを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-146836 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146836.json) |
 | 12/08 08:37 | **CVE-2026-93027**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | SSH コネクタの認可不備により、保存済み SSH 認証情報の外部送出や、Backup Operator による管理対象 Linux ホストでの root 権限コマンド実行が可能になります。修正版へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93027.json) |
 | 12/08 08:37 | **CVE-2026-93025**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Backup Viewer ロールの利用者が保存済み認証情報を列挙し、パスワードを推測照合して回収できる恐れがあります。修正版(12.3.2.4934 / 13.1.2 以降)へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93025.json) |
