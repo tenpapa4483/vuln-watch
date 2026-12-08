@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 08:37(日本時間)
-- 登録: 8439 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 09:37(日本時間)
+- 登録: 8440 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 09:37 | **CVE-2026-146836**<br>GitKraken Desktop 12.7.1 未満 | 細工されたリポジトリの .git/config に core.fsmonitor を仕込まれると、GitKraken Desktop で開いただけで利用者権限の任意コマンドが実行されるおそれがあります。12.7.1 以降へ更新し、出所不明のリポジトリを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-146836 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146836.json) |
 | 12/08 08:37 | **CVE-2026-93027**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | SSH コネクタの認可不備により、保存済み SSH 認証情報の外部送出や、Backup Operator による管理対象 Linux ホストでの root 権限コマンド実行が可能になります。修正版へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93027.json) |
 | 12/08 08:37 | **CVE-2026-93025**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Backup Viewer ロールの利用者が保存済み認証情報を列挙し、パスワードを推測照合して回収できる恐れがあります。修正版(12.3.2.4934 / 13.1.2 以降)へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-93025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93025.json) |
 | 12/08 08:37 | **CVE-2026-87905**<br>Veeam Backup & Replication 12.3.2.4934 未満 / 13.0〜13.1.2 未満 | Backup Viewer ロールの利用者が任意の UNC パスを指定させ、サーバーのマシンアカウントの NTLMv2 ハッシュを窃取してリレー等に悪用できる恐れがあります。修正版へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-87905 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87905.json) |
