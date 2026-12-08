@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 11:37(日本時間)
-- 登録: 8463 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 12:37(日本時間)
+- 登録: 8464 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 12:37 | **CVE-2026-66792**<br>Red Hat Advanced Cluster Management for Kubernetes 2.x / Multicluster Global Hub 1.4〜1.6(multicloud-operators-subscription) | マネージドクラスタ上のユーザーが細工したアノテーション付きの Subscription を作成すると、コントローラのサービスアカウント権限で任意の名前空間にリソースを展開でき、クラスタ全体の権限昇格につながるおそれがあります。Red Hat のエラータ(RHSA-2026:60386 等)に従い修正版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-66792 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/66xxx/CVE-2026-66792.json) |
 | 12/08 11:37 | **CVE-2026-89132**<br>SAP NetWeaver(SNC / CommonCryptoLib、カーネル 7.22〜9.x 系) | SNC の入力検証不備により、未認証の攻撃者が細工したリクエストでコンポーネントを停止させられるおそれがあります。SAP ノート 3769768 等の修正を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-89132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89132.json) |
 | 12/08 11:37 | **CVE-2026-89123**<br>SAP NetWeaver AS ABAP(CommonCryptoLib、カーネル 7.22〜9.x 系) | 暗号ライブラリでの算術エラーを未認証の攻撃者が誘発でき、ワークプロセスの異常終了を繰り返させてサービス停止に至るおそれがあります。SAP ノート 3769768 等の修正を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-89123 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89123.json) |
 | 12/08 11:37 | **CVE-2026-89109**<br>SAP NetWeaver AS ABAP / ABAP Platform(ICM、SAP_BASIS 700〜) | 権限チェック不足により、特定の権限を持つ低権限ユーザーがキャッシュ応答に任意の内容を注入し、他ユーザーへ配信される内容を改変できるおそれがあります。SAP ノート 3801685 の修正を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-89109 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89109.json) |
