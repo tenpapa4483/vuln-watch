@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/08 21:37(日本時間)
-- 登録: 8657 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/08 22:38(日本時間)
+- 登録: 8660 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/08 22:38 | **CVE-2026-147294**<br>MISP(2.5.54 未満、CustomAuth 外部認証利用時) | 外部認証用のユーザーキーが組織管理者向けの画面・API応答やログに平文で出力され、キーを入手した者がそのアカウントになりすませるおそれがあります。MISP 2.5.54 以降へ更新し、既存の外部認証キーやログに残った秘密情報(TOTPシード等)の再発行・削除を検討してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-147294 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147294.json) |
+| 12/08 22:38 | **CVE-2026-141250**<br>SDMC NME5410_MESH ルーター(S09.44.03.105 未満) | 診断用 ping 機能の宛先入力がシェルにそのまま渡されるため、root 権限で任意のOSコマンドを実行され機器を乗っ取られるおそれがあり、CVE-2026-141248 の認証回避と組み合わせると認証不要になります。S09.44.03.105 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-141250 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141250.json) |
+| 12/08 22:38 | **CVE-2026-141248**<br>SDMC NME5410_MESH ルーター(S09.44.03.105 未満) | 管理機能のアクセス制御が空のセッションIDを有効な特権セッションとして扱うため、同一LAN上の攻撃者が認証なしで管理APIやWeb画面を操作できるおそれがあります。ファームウェアを S09.44.03.105 以降に更新し、更新までは管理画面へのアクセスを信頼できる端末に限定してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-141248 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141248.json) |
 | 12/08 21:37 | **CVE-2026-63354**<br>SIMATIC Drive Controller / ET 200SP CPU / S7-1500 系 CPU ほか(全バージョン) | CSV トレースファイルのマーカー情報が無害化されずに表示されるため、細工したファイルを読み込ませるとスクリプトが実行され PLC 操作に悪用されるおそれがあります。信頼できないトレースファイルを取り込まないでください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-63354 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63354.json) |
 | 12/08 21:37 | **CVE-2026-63353**<br>SIMATIC Drive Controller / ET 200SP CPU / S7-1500 系 CPU ほか(全バージョン) | トレースファイルのコメント欄が無害化されずに表示されるため、細工したファイルを読み込ませるとスクリプトが実行され PLC 操作に悪用されるおそれがあります。信頼できないトレースファイルを取り込まないでください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-63353 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63353.json) |
 | 12/08 21:37 | **CVE-2026-63350**<br>SIMATIC Drive Controller / ET 200SP CPU / S7-1500 系 CPU ほか(全バージョン) | 取り込んだトレースファイル内の実行可能コンテンツを制限しておらず、診断閲覧権限を持つ利用者に読み込ませるとブラウザでスクリプトが実行され PLC 操作に悪用されるおそれがあります。出所不明のトレースファイルを取り込まず、Siemens の緩和策に従ってください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-63350 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63350.json) |
