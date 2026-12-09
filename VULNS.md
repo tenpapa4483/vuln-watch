@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 07:37(日本時間)
-- 登録: 10667 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 08:37(日本時間)
+- 登録: 10676 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 08:37 | **CVE-2026-25401**<br>WordPress プラグイン WPCargo Track & Trace 8.0.5 まで | 権限チェックの欠如により、本来許可されていない利用者が保護された機能を操作できるおそれがあります。修正版が出ていれば更新し、出ていなければプラグインの無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-25401 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/25xxx/CVE-2026-25401.json) |
+| 12/10 08:37 | **CVE-2026-149140**<br>SGLang 1.0.0 まで | マルチアイテムスコアリング有効時、認証なしの攻撃者が不正な区切り位置を含むリクエストを /generate や /v1/score に1回送るだけでサーバープロセスを停止させられるおそれがあります。修正版へ更新するか、当該機能を無効化し API を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-149140 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149140.json) |
+| 12/10 08:37 | **CVE-2026-149139**<br>AlchemyCMS 8.4.0〜8.4.8 未満 | Editor や Author 権限のユーザーが添付ファイル名やページ名に仕込んだマークアップが管理画面でエスケープされずに実行され(格納型 XSS)、他の管理者の権限で操作されるおそれがあります。8.4.8 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-149139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149139.json) |
+| 12/10 08:37 | **CVE-2026-145769**<br>Edimax BR-6288ACL 1.12 まで | /goform/formWlanMP のパラメータ処理に OS コマンドインジェクションがあり、リモートから任意コマンドを実行されるおそれがあり、攻撃手法も公開されています。管理画面を外部に公開せず、修正版の有無を確認のうえ機器の置き換えも検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145769 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145769.json) |
+| 12/10 08:37 | **CVE-2026-145613**<br>MONAI 1.0.0〜1.6.2 未満(Auto3DSeg AutoRunner) | YAML 設定の work_dir に含まれたシェルのメタ文字がそのままシェル経由で実行され、パイプライン実行ユーザーの権限で任意コマンドを実行されるおそれがあります。1.6.2 以降へ更新し、外部から受け取った設定ファイルを使わないでください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-145613 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145613.json) |
+| 12/10 08:37 | **CVE-2026-145609**<br>MONAI 1.6.2 未満 | nnUNet バンドルの plans.json に書かれたクラス名をそのまま解決するため、悪意あるバンドルを読み込むと任意ファイルの上書きやコード実行につながるおそれがあります。1.6.2 以降へ更新し、信頼できないバンドルを読み込まないでください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-145609 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145609.json) |
+| 12/10 08:37 | **CVE-2026-145603**<br>Guzzle(PHP)7.16.5 未満、8.0.0〜8.5.4 未満 | cURL ハンドラが不正な形式のプロキシ URL を検証せず libcurl に渡すため、プロキシが無視されて通信が直接送られ、プロキシによるフィルタリングやログを回避されるおそれがあります。7.16.5 / 8.5.4 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-145603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145603.json) |
+| 12/10 08:37 | **CVE-2026-137111**<br>GitLab CE/EE 18.4〜19.4.11、19.5〜19.5.9、19.6〜19.6.2 | 認可チェックの誤りにより、複合 ID トークンを持つ認証済みユーザーが、本来許可されていない保護ブランチ・タグでパイプラインを実行できる場合があります。19.4.12 / 19.5.10 / 19.6.3 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-137111 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137111.json) |
+| 12/10 08:37 | **CVE-2026-0342**<br>Palo Alto Networks PAN-OS 11.1〜12.2(修正版未満)、Prisma Access(PA/VMシリーズ、Panorama) | SAML 認証の検証不備により、認証なしの攻撃者が細工した SAML 応答でファイアウォールを再起動・メンテナンスモードに追い込んだり、内部サービスへ不正なリクエストを送らせたりできるおそれがあります。ベンダーの修正版へ更新し、SAML 認証を使う管理・ポータル画面へのアクセスを制限してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-0342 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/0xxx/CVE-2026-0342.json) |
 | 12/10 07:37 | **CVE-2026-95858**<br>CircleCI MCP Server 0.16.1〜0.19.2 未満 | リモート接続でトークン要求を無効にして外部公開すると、未認証の攻撃者が組織トークンでパイプラインを投入しCI環境でコードを実行できるおそれがあります。0.19.2 以降へ更新し、トークン要求を有効にしてください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-95858 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95858.json) |
 | 12/10 07:37 | **CVE-2026-95857**<br>CircleCI MCP Server 0.19.1 未満 | ツール引数の出力先パスを検証しないため、プロンプトインジェクション等を通じて任意のファイルを読み書きされるおそれがあります。0.19.1 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-95857 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95857.json) |
 | 12/10 07:37 | **CVE-2026-95856**<br>CircleCI MCP Server 0.16.1 未満 | 評価テスト機能のファイル名がシェルコマンドにそのまま埋め込まれ、未認証の攻撃者がCIジョブ内で任意コマンドを実行し秘密情報を取得するおそれがあります。0.16.1 以降へ更新してください。 | 9.5 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-95856 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95856.json) |
