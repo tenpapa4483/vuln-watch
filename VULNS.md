@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 14:37(日本時間)
-- 登録: 10203 件 / 悪用確認あり: 90 件
+- 最終チェック: 12/09 15:37(日本時間)
+- 登録: 10204 件 / 悪用確認あり: 90 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 15:37 | **CVE-2020-35198**<br>Wind River VxWorks 7 | VxWorks 7 のメモリ割り当て処理(cacheDmaMalloc/mmap64 など)でサイズ計算が整数オーバーフローし、確保領域が不足してメモリ破損が起きるおそれがあります。Wind River のセキュリティ情報に従い修正パッチを適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2020-35198 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/35xxx/CVE-2020-35198.json) |
 | 12/09 14:37 | **CVE-2026-72898**<br>Metabase x.58.0〜x.58.23、x.59.0〜x.59.20、x.60.0〜x.60.16 ほか | Metabase のパスワードリセット用エンドポイントに SQL インジェクションがあり、認証なしの攻撃者が管理者権限を奪取できるおそれがあります。既に悪用が確認されているため、修正版へ直ちに更新し、侵害の痕跡がないか確認してください。 | 10.0 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2026-08-11) | [CVE-2026-72898 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72898.json)<br>[CISA Known Exploited Vulnerabilities Catalog (JSON, cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json) |
 | 12/09 14:37 | **CVE-2026-145164**<br>domutils (npm) 2.8.0 以上 4.1.0 未満 | domutils の getFeed() で、入れ子にした item/entry 要素を含むフィードを処理するとメモリを使い果たし、Node.js プロセスが強制終了する(サービス拒否)おそれがあります。4.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145164.json) |
 | 12/09 14:37 | **CVE-2026-144496**<br>Livebook 0.10.0〜0.18.7、0.19.0〜0.19.11 | Mermaid 図の解析エラー表示がサニタイズ後に HTML として挿入されるため、細工したノートブックを開くだけでスクリプトが実行され、利用者が評価していないコードセルまで実行されるおそれがあります。0.18.8 / 0.19.12 以降へ更新し、信頼できないノートブックを開かないでください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144496 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144496.json) |
