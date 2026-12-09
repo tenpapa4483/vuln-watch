@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 08:38(日本時間)
-- 登録: 9988 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/09 09:37(日本時間)
+- 登録: 9990 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 09:37 | **CVE-2026-147484**<br>Finsys Dockhand 1.0.54以前 | Stack Compose 更新処理のパストラバーサルにより、遠隔から任意の場所のファイルを操作されるおそれがあります(攻撃手法は公開済み)。1.0.55 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-147484 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147484.json) |
+| 12/09 09:37 | **CVE-2026-147482**<br>ABUS Secvest 3.01.31以前 | 内蔵Webサーバーのスタックバッファオーバーフローにより、遠隔から任意コード実行やサービス停止を引き起こされるおそれがあります(攻撃手法は公開済み)。ファームウェアを 3.01.32 以降へ更新してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-147482 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147482.json) |
 | 12/09 08:38 | **CVE-2026-147847**<br>Palmr 3.3.2-beta 以前 | ユーザーが1人以下のとき JWT 検証が省略され、認証不要の攻撃者に SMTP パスワード等の秘密情報を読まれたり認証設定を改ざんされるおそれがあります。修正版へ更新し、初期設定直後の公開を避けてください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-147847 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147847.json) |
 | 12/09 08:38 | **CVE-2026-147846**<br>Wiredoor 1.8.2 未満 | マスアサインメントにより、任意ノードのトークンを持つ攻撃者が他ノードの公開サービス設定を上書きできるおそれがあります。1.8.2 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-147846 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147846.json) |
 | 12/09 08:38 | **CVE-2026-147845**<br>Horde Imap_Client 3.3.4 未満 | 引用文字列内の改行等を検証しないため IMAP コマンドを注入されるおそれがあります。3.3.4 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-147845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147845.json) |
