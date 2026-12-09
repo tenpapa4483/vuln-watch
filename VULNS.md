@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 18:37(日本時間)
-- 登録: 10225 件 / 悪用確認あり: 90 件
+- 最終チェック: 12/09 19:37(日本時間)
+- 登録: 10229 件 / 悪用確認あり: 90 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 19:37 | **CVE-2026-144079**<br>Testimonial Slider(WordPressプラグイン)3.0.5 未満 | 格納型クロスサイトスクリプティング(XSS)により、埋め込まれたスクリプトがページ閲覧者のブラウザで実行されるおそれがあります。3.0.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144079 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144079.json) |
+| 12/09 19:37 | **CVE-2026-144076**<br>Zotpress(WordPressプラグイン)7.4.6 未満 | DOMベースのクロスサイトスクリプティング(XSS)により、細工されたページを開いた利用者のブラウザで任意のスクリプトを実行されるおそれがあります。7.4.6 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144076 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144076.json) |
+| 12/09 19:37 | **CVE-2026-140996**<br>Yoast SEO(WordPressプラグイン)28.9 以前 | ユーザー操作を伴うクロスサイトリクエストフォージェリ(CSRF)により、ログイン中の管理者が細工されたページを開くと意図しない操作を実行させられ、サイトの機密性・完全性・可用性に影響が及ぶおそれがあります。Yoast SEO 29.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-140996 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140996.json) |
+| 12/09 19:37 | **CVE-2026-136017**<br>Everest Backup(WordPressプラグイン)2.3.16 未満 | 反射型クロスサイトスクリプティング(XSS)により、細工されたリンクを開いた利用者のブラウザで任意のスクリプトを実行されるおそれがあります。2.3.16 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-136017 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136017.json) |
 | 12/09 18:37 | **CVE-2026-148592**<br>XWiki Platform Repository Application(4.0-milestone-1 以降、16.10.18 / 17.10.10 / 18.4.1 未満) | 追加導入した Repository Application のページで変数のエスケープが不十分なため、編集権限を持つ認証済みユーザーが任意のコードを実行させられるおそれがあります。XWiki 16.10.18、17.10.10、18.4.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-148592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148592.json) |
 | 12/09 17:37 | **CVE-2026-148488**<br>OpenStack Ironic 39.0.0 未満(29.0.0〜32.2.0、33.0.0〜35.2.0、36.0.0〜38.x) | グラフィカルコンソールを有効にした場合、コンダクターホスト上の一般ユーザーがホストの認証情報を含みうる quadlet 定義ファイルを読めるおそれがあります。32.2.1 / 35.2.1 / 39.0.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148488 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148488.json) |
 | 12/09 17:37 | **CVE-2026-148486**<br>AREC CI-T10 自動追尾 PTZ 会議用カメラ 8.1.31-32M-lens0 以前 | 安全でない初期設定により、認証なしの遠隔攻撃者がシステム設定の閲覧・変更や再起動を行えるおそれがあります。ベンダーの修正版を適用し、管理画面をインターネットに公開しないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-148486 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148486.json) |
