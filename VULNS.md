@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 15:37(日本時間)
-- 登録: 10204 件 / 悪用確認あり: 90 件
+- 最終チェック: 12/09 16:38(日本時間)
+- 登録: 10210 件 / 悪用確認あり: 90 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 16:38 | **CVE-2026-95678**<br>Formidable Forms Pro(WordPressプラグイン)6.35 以下 | 依存 Lookup フィールド(ラジオボタン/チェックボックス)を含む公開フォームがある場合、認証なしの攻撃者がページに任意のスクリプトを埋め込めるおそれがあります(格納型 XSS)。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-95678 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95678.json) |
+| 12/09 16:38 | **CVE-2026-93837**<br>Sucuri Security(WordPressプラグイン)2.8.1 以下 | サイト上のコメントなどに仕込まれた文字列がマルウェアスキャン結果経由で管理画面に表示され、管理者のブラウザで任意のスクリプトが実行されるおそれがあります(格納型 XSS)。修正版への更新と、コメント自動公開設定の見直しを推奨します。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-93837 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93837.json) |
+| 12/09 16:38 | **CVE-2026-133417**<br>Seraphinite Accelerator(WordPressプラグイン)2.31.2 以下 | 特定の構成(Batcache 利用かつ wp-config.php が書き込み可能など)では、購読者権限以上のユーザーが wp-config.php に PHP コードを注入し、リモートでコードを実行できるおそれがあります。修正版への更新と、wp-config.php の書き込み権限の見直しを推奨します。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-133417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133417.json) |
+| 12/09 16:38 | **CVE-2026-132624**<br>SiteOrigin Widgets Bundle(WordPressプラグイン)1.76.0 以下 | Price Table ウィジェット有効時、細工したショートコード入りコメントを管理者が承認して表示されると、サーバー上の任意の .php ファイルが読み込まれ、コード実行や情報漏えいにつながるおそれがあります。修正版への更新と、コメント承認時の確認を推奨します。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132624 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132624.json) |
+| 12/09 16:38 | **CVE-2026-120525**<br>Code Snippets(WordPressプラグイン)4.1.0 以下 | スニペット実行処理の CSRF 対策が不十分で、管理者に細工したリンクを踏ませると、認証なしの攻撃者がサーバー上で任意の PHP コードを実行できるおそれがあります。修正版へ更新し、管理者は不審なリンクを開かないよう注意してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-120525 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120525.json) |
+| 12/09 16:38 | **CVE-2026-119633**<br>BackWPup(WordPressプラグイン)5.7.8 以下 | 購読者権限以上のユーザーが細工したデータを仕込み、管理者が URL 移行機能付きでバックアップを復元するとサーバー上で任意のコードが実行されるおそれがあります。修正版への更新と、不要なユーザー登録の制限を推奨します。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-119633 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119633.json) |
 | 12/09 15:37 | **CVE-2020-35198**<br>Wind River VxWorks 7 | VxWorks 7 のメモリ割り当て処理(cacheDmaMalloc/mmap64 など)でサイズ計算が整数オーバーフローし、確保領域が不足してメモリ破損が起きるおそれがあります。Wind River のセキュリティ情報に従い修正パッチを適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2020-35198 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2020/35xxx/CVE-2020-35198.json) |
 | 12/09 14:37 | **CVE-2026-72898**<br>Metabase x.58.0〜x.58.23、x.59.0〜x.59.20、x.60.0〜x.60.16 ほか | Metabase のパスワードリセット用エンドポイントに SQL インジェクションがあり、認証なしの攻撃者が管理者権限を奪取できるおそれがあります。既に悪用が確認されているため、修正版へ直ちに更新し、侵害の痕跡がないか確認してください。 | 10.0 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2026-08-11) | [CVE-2026-72898 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72898.json)<br>[CISA Known Exploited Vulnerabilities Catalog (JSON, cisagov/kev-data)](https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json) |
 | 12/09 14:37 | **CVE-2026-145164**<br>domutils (npm) 2.8.0 以上 4.1.0 未満 | domutils の getFeed() で、入れ子にした item/entry 要素を含むフィードを処理するとメモリを使い果たし、Node.js プロセスが強制終了する(サービス拒否)おそれがあります。4.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-145164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145164.json) |
