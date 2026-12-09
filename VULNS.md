@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 11:38(日本時間)
-- 登録: 10196 件 / 悪用確認あり: 89 件
+- 最終チェック: 12/09 12:37(日本時間)
+- 登録: 10197 件 / 悪用確認あり: 89 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 12:37 | **CVE-2026-104060**<br>Worklenz 3.3.0 未満 | レポート機能のメンバー集計APIでパラメータがSQLに直接埋め込まれるため、ログイン済みの攻撃者が他テナントを含むデータベースの内容を読み出せるおそれがあります。3.3.0以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-104060 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104060.json) |
 | 12/09 11:37 | **CVE-2026-148124**<br>Google Chrome 159.0.8154.58 未満 | WebRTC の解放済みメモリ使用(UAF)により、細工した HTML ページを介してサンドボックス内で任意のコードを実行されるおそれがあります(Chromium 深刻度: High)。Chrome を 159.0.8154.58 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148124 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148124.json) |
 | 12/09 11:37 | **CVE-2026-148117**<br>Google Chrome 159.0.8154.58 未満 | Ruby の解放済みメモリ使用(UAF)により、細工した HTML ページを介してサンドボックス内で任意のコードを実行されるおそれがあります(Chromium 深刻度: High)。Chrome を 159.0.8154.58 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148117 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148117.json) |
 | 12/09 11:37 | **CVE-2026-148107**<br>Google Chrome 159.0.8154.58 未満 | DOM の解放済みメモリ使用(UAF)により、細工した HTML ページを介してサンドボックス内で任意のコードを実行されるおそれがあります(Chromium 深刻度: High)。Chrome を 159.0.8154.58 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148107.json) |
