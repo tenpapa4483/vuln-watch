@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/09 17:37(日本時間)
-- 登録: 10224 件 / 悪用確認あり: 90 件
+- 最終チェック: 12/09 18:37(日本時間)
+- 登録: 10225 件 / 悪用確認あり: 90 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/09 18:37 | **CVE-2026-148592**<br>XWiki Platform Repository Application(4.0-milestone-1 以降、16.10.18 / 17.10.10 / 18.4.1 未満) | 追加導入した Repository Application のページで変数のエスケープが不十分なため、編集権限を持つ認証済みユーザーが任意のコードを実行させられるおそれがあります。XWiki 16.10.18、17.10.10、18.4.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-148592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148592.json) |
 | 12/09 17:37 | **CVE-2026-148488**<br>OpenStack Ironic 39.0.0 未満(29.0.0〜32.2.0、33.0.0〜35.2.0、36.0.0〜38.x) | グラフィカルコンソールを有効にした場合、コンダクターホスト上の一般ユーザーがホストの認証情報を含みうる quadlet 定義ファイルを読めるおそれがあります。32.2.1 / 35.2.1 / 39.0.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148488 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148488.json) |
 | 12/09 17:37 | **CVE-2026-148486**<br>AREC CI-T10 自動追尾 PTZ 会議用カメラ 8.1.31-32M-lens0 以前 | 安全でない初期設定により、認証なしの遠隔攻撃者がシステム設定の閲覧・変更や再起動を行えるおそれがあります。ベンダーの修正版を適用し、管理画面をインターネットに公開しないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-148486 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148486.json) |
 | 12/09 17:37 | **CVE-2026-147431**<br>Netty HTTP/2 コーデック(netty-codec-http2。OpenShift Serverless ほか) | HTTP/2 から HTTP/1 への変換時に :authority のユーザー情報部分が検証されずに Host ヘッダーへ転送され、宛先の取り違えやアクセス制御の回避につながるおそれがあります。修正版の Netty へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-147431 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147431.json) |
