@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 06:32(日本時間)
-- 登録: 11106 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/11 07:32(日本時間)
+- 登録: 11114 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 07:32 | **CVE-2026-97685**<br>LimeSurvey Community Edition 7.3.0 | アンケート作成権限を持つ利用者が REST API 経由で他人のアンケートの質問や回答を書き換えられるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-97685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97685.json) |
+| 12/11 07:32 | **CVE-2026-91775**<br>LimeSurvey Community Edition 7.0.14 | 細工したアンケート(LSS)ファイルをインポートさせると、警告表示時に JavaScript が実行されるおそれがあります。修正版へ更新し、出所不明のファイルを取り込まないでください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-91775 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91775.json) |
+| 12/11 07:32 | **CVE-2026-149921**<br>MongoDB Python Driver(PyMongo)4.12.0〜4.20.2 | GridFS のファイル操作で外部入力のファイル名がクエリ条件として解釈され、保存ファイルが意図せず変更・削除されるおそれがあります。修正版へ更新し、ファイル名を文字列として検証してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-149921 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149921.json) |
+| 12/11 07:32 | **CVE-2026-149920**<br>Craft CMS 4.0.0〜4.18.10 未満、5.0.0〜5.12.6 未満、6.0.0-beta.1〜beta.4 未満 | 匿名クエリを許可した公開 GraphQL エンドポイントから、認証なしで任意の SQL を実行されるおそれがあります。4.18.10 / 5.12.6 以降へ更新し、すぐ更新できない場合は公開 GraphQL スキーマを無効化してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-149920 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149920.json) |
+| 12/11 07:32 | **CVE-2026-147819**<br>Zerogic SMS Forwarder(Android)10.09.24 未満 | PC Sync 機能の HTTP サーバーに認証がなく、同一ネットワークの攻撃者や同居アプリに SMS を読み取り・送信されるおそれがあります。10.09.24 以降へ更新し、不要なら PC Sync を無効にしてください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147819 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147819.json) |
+| 12/11 07:32 | **CVE-2026-139933**<br>Microsoft Teams SDK 1.0.0〜2.2.2 未満(npm / PyPI / NuGet) | 暗号署名の検証が不十分なため、ネットワーク経由で認証なしになりすましを行われるおそれがあります。2.2.2 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-139933 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139933.json) |
+| 12/11 07:32 | **CVE-2026-137676**<br>LimeSurvey Community Edition 7.12.1〜7.14.0 | 参加者データベースの属性編集画面に格納型 XSS があり、権限を持つ利用者の画面でスクリプトが実行されるおそれがあります。修正済みリリースへ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-137676 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137676.json) |
+| 12/11 07:32 | **CVE-2026-101194**<br>Siemens Building X Access(Android / iOS)V2.3.2 未満 | OAuth の state 値が固定のため、細工した認可フローで認証の流れを操作されるおそれがあります。V2.3.2 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-101194 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/101xxx/CVE-2026-101194.json) |
 | 12/11 06:32 | **CVE-2026-149870**<br>Postiz(postiz-app)2.26.3 未満 | パスワード再設定リンクが使用後も無効化されず、古いリンクでアカウントを奪われるおそれがあります。2.26.3 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-149870 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149870.json) |
 | 12/11 06:32 | **CVE-2026-138613**<br>openEQUELLA 2026.1.1 未満 | REST APIの権限チェック回避によりOAuthクライアントの秘密情報が漏れ、アカウントを乗っ取られるおそれがあります。2026.1.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138613 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138613.json) |
 | 12/11 06:32 | **CVE-2026-138612**<br>openEQUELLA 2026.1.1 未満 | 細工したIMS/SCORMパッケージのパストラバーサルにより、他機関のデータを含むサーバー上のXMLファイルを読み取られるおそれがあります。2026.1.1 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-138612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138612.json) |
