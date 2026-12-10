@@ -2,12 +2,23 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 07:32(日本時間)
-- 登録: 11114 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/11 08:32(日本時間)
+- 登録: 11125 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 08:32 | **CVE-2026-96779**<br>NewClaw 2.0.1 未満 | ダッシュボードのセッショントークンが空または既知のHMAC鍵で署名されるため、リモートの攻撃者がトークンを偽造して認証を回避できるおそれがあります。2.0.1 以降へ更新し、パスワードを設定してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-96779 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96779.json) |
+| 12/11 08:32 | **CVE-2026-86010**<br>Move Examples Gallery 0.1.1 未満 | ファイル取得APIにパストラバーサルがあり、リモートから認証なしでサーバー上の任意ファイルを読み取られるおそれがあります。修正版(0.1.1、公開未確認)または修正コミットを適用してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-86010 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86010.json) |
+| 12/11 08:32 | **CVE-2026-85729**<br>TinyWeb 2.05 未満 | 接続数カウンタのずれにより同時接続上限が効かなくなり、認証不要の攻撃者がSlowloris型でサービス拒否を起こせるおそれがあります。2.05 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-85729 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85729.json) |
+| 12/11 08:32 | **CVE-2026-85280**<br>go-openapi swag 0.27.1 未満 | YAMLToJSON がエイリアス展開を制限しないため、細工したYAML(billion laughs)で資源を枯渇させるサービス拒否攻撃を受けるおそれがあります。0.27.1 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-85280 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85280.json) |
+| 12/11 08:32 | **CVE-2026-85275**<br>Hashview 0.8.3 未満 | アップロードしたワードリスト/ルールのファイル名がOSコマンドに埋め込まれ、認証済みユーザーがサーバー上で任意コマンドを実行できるおそれがあります。0.8.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-85275 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85275.json) |
+| 12/11 08:32 | **CVE-2026-79612**<br>Postiz(postiz-app)2.26.0 未満 | 課金系の操作に管理者権限チェックがなく、一般の組織メンバーがサブスクリプションの変更・解約や返金要求を行えるおそれがあります。2.26.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-79612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79612.json) |
+| 12/11 08:32 | **CVE-2026-149994**<br>Postiz(postiz-app)2.25.2 未満 | 通知一覧でチャンネル名がエスケープされず格納型XSSが起きるため、組織メンバーが他メンバーのセッションでスクリプトを実行できるおそれがあります。2.25.2 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-149994 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149994.json) |
+| 12/11 08:32 | **CVE-2026-149993**<br>Postiz(postiz-app)2.6.0 以上 2.26.2 未満 | 認証不要の動画ストリーム用エンドポイントで反射型XSSがあり、細工したリンクを開いたログイン中ユーザーのブラウザで任意のスクリプトが実行されるおそれがあります。2.26.2 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-149993 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149993.json) |
+| 12/11 08:32 | **CVE-2026-149482**<br>ServiceStack.AI.Chat 10.1.0 以上 10.6.0 未満 | キャッシュパス処理にパストラバーサルがあり、認証済みユーザーが他ユーザーのファイル(プロバイダ認証情報やMCP設定など)を読み取れるおそれがあります。10.6.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-149482 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149482.json) |
+| 12/11 08:32 | **CVE-2026-149400**<br>MikoPBX Core 2026.6.99 未満 | 音声ファイル再生APIにパストラバーサルがあり、認証済みユーザーが通話録音やボイスメールなど許可外の音声ファイルを読み取れるおそれがあります。2026.6.99 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-149400 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149400.json) |
+| 12/11 08:32 | **CVE-2026-149396**<br>NotrinosERP 1.1.0 以前 | GL監査証跡レポートのパラメータにSQLインジェクションがあり、権限を持つ認証済みユーザーがパスワードハッシュを含むDB内容を読み取れるおそれがあります。修正コミットを適用した版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-149396 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149396.json) |
 | 12/11 07:32 | **CVE-2026-97685**<br>LimeSurvey Community Edition 7.3.0 | アンケート作成権限を持つ利用者が REST API 経由で他人のアンケートの質問や回答を書き換えられるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-97685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97685.json) |
 | 12/11 07:32 | **CVE-2026-91775**<br>LimeSurvey Community Edition 7.0.14 | 細工したアンケート(LSS)ファイルをインポートさせると、警告表示時に JavaScript が実行されるおそれがあります。修正版へ更新し、出所不明のファイルを取り込まないでください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-91775 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91775.json) |
 | 12/11 07:32 | **CVE-2026-149921**<br>MongoDB Python Driver(PyMongo)4.12.0〜4.20.2 | GridFS のファイル操作で外部入力のファイル名がクエリ条件として解釈され、保存ファイルが意図せず変更・削除されるおそれがあります。修正版へ更新し、ファイル名を文字列として検証してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-149921 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149921.json) |
