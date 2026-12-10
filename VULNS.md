@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 21:37(日本時間)
-- 登録: 10811 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 22:38(日本時間)
+- 登録: 10814 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 22:38 | **CVE-2026-25666**<br>Ericsson Packet Core Gateway(PCG)1.33 未満、Packet Core Controller(PCC)1.42 未満 | Timer Wheel コンポーネントにスタックバッファオーバーフローがあり、隣接ネットワークの攻撃者によりサービス停止(DoS)を引き起こされるおそれがあります。PCG 1.33 / PCC 1.42 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-25666 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/25xxx/CVE-2026-25666.json) |
+| 12/10 22:38 | **CVE-2026-144879**<br>Payara Server 7.5.0 未満、6.43.0 未満、5.92.0 未満、4.1.2.191.60 未満(各系列の旧版) | ガジェット処理のテンプレート描画で式言語(EL)が無害化されずに評価されるため、リモートの攻撃者がサーバー上で任意のコマンドを実行し、ホストを完全に乗っ取るおそれがあります。修正版(7.5.0 / 6.43.0 / 5.92.0 など)へ早急に更新してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144879 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144879.json) |
+| 12/10 22:38 | **CVE-2026-144878**<br>Payara Server 7.5.0 未満、6.43.0 未満、5.92.0 未満、4.1.2.191.60 未満(各系列の旧版) | 管理コンソールに認証後のリモートコード実行の脆弱性があり、管理画面にアクセスできる利用者が細工したリクエストでサーバー上の任意のOSコマンドを実行できるおそれがあります。修正版(7.5.0 / 6.43.0 / 5.92.0 など)へ更新し、管理コンソールへのアクセスを制限してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144878 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144878.json) |
 | 12/10 21:37 | **CVE-2026-80468**<br>Talentsoft e-BAP(49555 未満) | 認証不要のブラインド SQL インジェクションがあり、攻撃者がデータベース内の情報を不正に取得できるおそれがあります。修正版(49555 以降)へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-80468 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80468.json) |
 | 12/10 21:37 | **CVE-2026-144167**<br>Kali Forms(WordPress プラグイン、2.4.35 未満) | クロスサイトリクエストフォージェリ(CSRF)の脆弱性があり、管理者が細工されたページを開くと意図しない操作を実行させられ、サイトの改ざんにつながるおそれがあります。2.4.35 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144167.json) |
 | 12/10 21:37 | **CVE-2026-144162**<br>Stripe Payments(WordPress プラグイン、2.1.7 未満) | 反射型クロスサイトスクリプティングの脆弱性があり、細工されたリンクやページを通じて閲覧者・管理者のブラウザで任意のスクリプトが実行されるおそれがあります。2.1.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144162 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144162.json) |
