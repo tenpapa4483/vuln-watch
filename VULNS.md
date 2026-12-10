@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 08:37(日本時間)
-- 登録: 10676 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 09:37(日本時間)
+- 登録: 10680 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 09:37 | **CVE-2026-81855**<br>Wärtsilä FOS-Onboard(Navi-Planner 5/Smartlog Desktop 5.08、IoT Gateway/MFD4000/MNS35 5.07 ほか、修正版未満) | FOS-Onboard のテスト用コンポーネントにクライアント認証用の鍵がハードコードされており、鍵を入手した攻撃者が正規の端末になりすまして接続できるおそれがあります。ベンダーの修正版へ更新し、該当システムを外部ネットワークから隔離してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-81855 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81855.json) |
+| 12/10 09:37 | **CVE-2026-78225**<br>Wärtsilä FOS-Onboard(IoT Gateway/MFD4000/MNS35 5.07、Navi-Planner 5/Smartlog Desktop 5.08 ほか、修正版未満) | 船舶向け FOS-Onboard の更新管理コンポーネント(deployer-ng)にハードコードされた暗号鍵があり、攻撃者が更新サーバーを偽装するなどして不正なソフトウェアを配布できるおそれがあります。Wärtsilä が提供する修正版(5.07.0976.01 / 5.08.4059.01 など)へ更新し、船内ネットワークへのアクセスを制限してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-78225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78225.json) |
+| 12/10 09:37 | **CVE-2026-148952**<br>D-Link DIR-685(ファームウェア 1.01 / 2.02b02) | cm.cgi の時刻パラメータ(starttime)処理にスタックバッファオーバーフローがあり、リモートから任意コード実行や機器停止につながるおそれがあります。攻撃コードが公開されており、サポート終了機器の可能性が高いため、管理画面へのアクセスを遮断し、機器の更新・置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-148952 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148952.json) |
+| 12/10 09:37 | **CVE-2026-148951**<br>D-Link DIR-830M / DWR-921(20261118 までのファームウェア) | Web 管理機能(anweb)の JSON 解析処理に再帰の上限がなく、リモートから細工したリクエストを送られるとサービス停止に陥るおそれがあります。攻撃コードが公開されているため、管理画面を外部に公開しないようにし、ベンダーの修正ファームウェアや後継機への置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-148951 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148951.json) |
 | 12/10 08:37 | **CVE-2026-25401**<br>WordPress プラグイン WPCargo Track & Trace 8.0.5 まで | 権限チェックの欠如により、本来許可されていない利用者が保護された機能を操作できるおそれがあります。修正版が出ていれば更新し、出ていなければプラグインの無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-25401 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/25xxx/CVE-2026-25401.json) |
 | 12/10 08:37 | **CVE-2026-149140**<br>SGLang 1.0.0 まで | マルチアイテムスコアリング有効時、認証なしの攻撃者が不正な区切り位置を含むリクエストを /generate や /v1/score に1回送るだけでサーバープロセスを停止させられるおそれがあります。修正版へ更新するか、当該機能を無効化し API を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-149140 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149140.json) |
 | 12/10 08:37 | **CVE-2026-149139**<br>AlchemyCMS 8.4.0〜8.4.8 未満 | Editor や Author 権限のユーザーが添付ファイル名やページ名に仕込んだマークアップが管理画面でエスケープされずに実行され(格納型 XSS)、他の管理者の権限で操作されるおそれがあります。8.4.8 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-149139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149139.json) |
