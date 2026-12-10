@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 14:37(日本時間)
-- 登録: 10731 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 15:37(日本時間)
+- 登録: 10733 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 15:37 | **CVE-2026-137113**<br>LimeSurvey 7.10.0〜7.14.0 | アンケート作成権限を持つ利用者がアーカイブのインポート経由で不正なHTMLを仕込むと、クォータ画面を開いた他の利用者のセッション上でスクリプトが実行されるおそれがあります(格納型XSS)。7.14.0 より新しい修正版へ更新し、アンケート作成権限の付与を最小限にしてください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-137113](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137113.json) |
+| 12/10 15:37 | **CVE-2026-105000**<br>WordPress用 Mine CloudVod プラグイン 2.6.5 以前 | SMS提供元の認証情報が未設定(既定状態)のままだとSMS認証が省略され、未認証の攻撃者が電話番号だけで管理者を含む任意のユーザーとしてログインしたり、アカウントを勝手に作成したりできるおそれがあります。修正版への更新、またはプラグインの無効化を行ってください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-105000](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105000.json) |
 | 12/10 14:37 | **CVE-2026-94182**<br>PaperCut NG/MF 25.0.14 未満、26.0.0 以上 26.0.7 未満 | XML-RPC の認証の弱さにより、攻撃者が有効なトークンを入手して制限された機能を悪用できるおそれがあります。25.0.14 または 26.0.7 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-94182 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94182.json) |
 | 12/10 14:37 | **CVE-2026-136465**<br>HP Advance(AC Prints & Scan/Gateway V1R4.0.28 未満、Output Central V1R4.0.31 未満) | HP Advance サーバーで権限昇格、サービス停止、情報漏えい、リモートコード実行につながるおそれのある脆弱性です。HP のアドバイザリに従い修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136465.json) |
 | 12/10 14:37 | **CVE-2026-136464**<br>HP Advance(AC Prints & Scan/Gateway V1R4.0.28 未満、Output Central V1R4.0.31 未満) | HP Advance サーバーで権限昇格、サービス停止、情報漏えい、リモートコード実行につながるおそれのある脆弱性です。HP のアドバイザリに従い修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136464 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136464.json) |
