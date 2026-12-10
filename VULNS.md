@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 16:37(日本時間)
-- 登録: 10758 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 17:37(日本時間)
+- 登録: 10763 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 17:37 | **CVE-2026-149061**<br>WordPress プラグイン BuddyPress 14.5.2 以前 | 購読者以上の権限を持つログイン利用者が、プロフィール項目の逆シリアル化処理を悪用してPHPオブジェクトを注入でき、条件次第でリモートからコードを実行されるおそれがあります。14.5.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-149061](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149061.json) |
+| 12/10 17:37 | **CVE-2026-146709**<br>librelp(Red Hat Enterprise Linux 10 ほか) | TLSで許可ピアを設定していても認証モードを明示していないと匿名接続を受け入れてしまい、ネットワーク上の攻撃者がRELPのログ送受信先になりすましてログを偽造・傍受できるおそれがあります。修正版パッケージへ更新し、認証モードを明示的に設定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-146709](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146709.json) |
+| 12/10 17:37 | **CVE-2026-131691**<br>WordPress プラグイン Email Encoder 2.5.5 以前 | 保護方式を「Automatic (no JavaScript)」に設定している場合、未認証の利用者がコメント経由でスクリプトを埋め込み、閲覧者のブラウザで実行させられるおそれがあります(既定設定は影響なし)。修正版へ更新するか、保護方式を既定に戻してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-131691](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131691.json) |
+| 12/10 17:37 | **CVE-2026-128114**<br>WordPress プラグイン Media Cloud(Offload Media to S3 / R2 / CDN)4.7.5 以前 | デバッグログ有効時に、未認証の攻撃者がリクエスト本文にスクリプトを仕込み、管理者がデバッグログ画面を開いたときに実行させられるおそれがあります。修正版へ更新するまでデバッグログを無効にしてください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-128114](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128114.json) |
+| 12/10 17:37 | **CVE-2026-119100**<br>WordPress プラグイン Custom WooCommerce Checkout Fields Editor 1.3.4 以前 | パスワード型のカスタム項目を注文詳細に表示する設定の場合、未認証の利用者がチェックアウト経由でスクリプトを埋め込み、注文画面を開いた利用者のブラウザで実行させられるおそれがあります。修正版が出るまで該当項目の設定を見直すか、プラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-119100](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119100.json) |
 | 12/10 16:37 | **CVE-2026-87934**<br>WordPress用 WP Ghost(Hide My WP Ghost)プラグイン 7.0.09 以前 | Hostヘッダーを悪用したSSRFにより、未認証の攻撃者がサーバーから任意の宛先へリクエストを送らせ、内部サービスの情報取得や操作を行えるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-87934](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87934.json) |
 | 12/10 16:37 | **CVE-2026-75168**<br>MBS Single-A / Double-A Profibus ゲートウェイ 1.0.0〜6.0.12 | Standard権限の利用者が設定ディレクトリ内のファイルに任意の内容を書き込め、機器全体の乗っ取りにつながるおそれがあります。修正版へ更新し、管理画面へのアクセスを制限してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-75168](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/75xxx/CVE-2026-75168.json) |
 | 12/10 16:37 | **CVE-2026-75167**<br>MBS Single-A / Double-A Profibus ゲートウェイ 1.0.0〜6.0.12 | アクセス制御の不備により、Standard権限の利用者が他のアカウント(管理者を含む)のパスワードを変更して乗っ取れるおそれがあります。修正版へ更新し、アカウントのパスワードを確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-75167](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/75xxx/CVE-2026-75167.json) |
