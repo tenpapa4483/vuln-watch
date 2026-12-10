@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 19:38(日本時間)
-- 登録: 10778 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 20:37(日本時間)
+- 登録: 10787 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 20:37 | **CVE-2026-149364**<br>Dimerco Data System Privileged Account Management System 1.0.1.5以前 | 固定の暗号鍵が埋め込まれているため、認証済みの攻撃者が特定のAPIで管理者の暗号化パスワードを取得・復号できるおそれがあります。ベンダーの修正版を適用し、管理者パスワードを変更してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-149364 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149364.json) |
+| 12/10 20:37 | **CVE-2026-149363**<br>Dimerco Data System Privileged Access Management System 1.0.1.5以前 | 利用者が悪意あるWebサイトを閲覧すると、認証不要の攻撃者が製品のエージェントに不正なプログラムをダウンロード・実行させられるおそれがあります。ベンダーの修正版を適用してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-149363 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149363.json) |
+| 12/10 20:37 | **CVE-2026-144156**<br>WP Event Solution(WordPressプラグイン)4.1.32未満 | クロスサイトリクエストフォージェリにより、ログイン中の管理者が細工したページを開くと意図しない操作を実行させられるおそれがあります。4.1.32以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144156 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144156.json) |
+| 12/10 20:37 | **CVE-2026-144113**<br>ShopBuilder – Elementor WooCommerce Builder Addons(WordPressプラグイン)3.4.6未満 | 格納型クロスサイトスクリプティングにより、ページを閲覧した利用者のブラウザで任意のスクリプトが実行されるおそれがあります。3.4.6以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144113 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144113.json) |
+| 12/10 20:37 | **CVE-2026-144065**<br>Product Table for WooCommerce(WordPressプラグイン)6.1.7以前 | 格納型クロスサイトスクリプティングにより、ページを閲覧した利用者のブラウザで任意のスクリプトが実行されるおそれがあります。6.1.8以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144065 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144065.json) |
+| 12/10 20:37 | **CVE-2026-144044**<br>annasta Woocommerce Product Filters(WordPressプラグイン)1.8.5以前 | DOMベースのクロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。1.8.5.1以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144044 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144044.json) |
+| 12/10 20:37 | **CVE-2026-141202**<br>Aimy extensions for Joomla(Sitemap、Canonical など9製品の各既存版) | 更新サーバーが暗号化されていないHTTPで登録されているため、通信経路上の攻撃者に更新情報を差し替えられ、管理者が更新を適用した際に悪意あるパッケージが導入されるおそれがあります。HTTPS対応の修正版を入手し、信頼できる経路で更新してください。 | 8.9 (高)<br>v4.0 | 確認されていない | [CVE-2026-141202 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141202.json) |
+| 12/10 20:37 | **CVE-2026-121807**<br>Phoenix Framework 0.11.0〜1.5.17未満、1.6系1.6.19未満、1.7系1.7.26未満 ほか | ロングポーリングやWebSocketで巨大なメッセージを受け付けるため、認証なしの攻撃者にメモリを枯渇させられサービス停止に陥るおそれがあります。修正版へ更新し、WebSocketの最大フレームサイズを設定してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-121807 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121807.json) |
+| 12/10 20:37 | **CVE-2026-104685**<br>Pardus USB Formatter 0.7.0〜0.7.2未満 | パス名の検証不備により、細工した入力でroot権限のまま任意のファイルを上書きされるおそれがあります。0.7.2以降へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-104685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104685.json) |
 | 12/10 19:38 | **CVE-2026-94303**<br>Janitza UMG 509/512/604/605-PRO(ファームウェア 5.029 を含む) | ファームウェア更新時に署名が検証されないため、改ざんしたファームウェアを導入・実行されるおそれがあり、CVE-2026-94302 と組み合わせると認証情報なしで悪用される可能性があります。ベンダーの対策を適用し、初期パスワードを変更してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-94303 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94303.json) |
 | 12/10 19:38 | **CVE-2026-94302**<br>Janitza UMG 509/512/604/605-PRO(ファームウェア 5.029 を含む) | 認証前にHTTPパラメータやModbus経由で設定を書き込めるため、認証なしの遠隔攻撃者が機器・ネットワーク設定の変更、ファームウェア更新の開始、リセットを行えるおそれがあります。ベンダーの対策を適用し、機器をインターネットから隔離してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-94302 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94302.json) |
 | 12/10 19:38 | **CVE-2026-147166**<br>lwIP 2.2.1 以下(修正コミット 3b94c1a より前) | 確立済みTCP接続上で細工した順序外セグメントを送ると受信ウィンドウ計算が崩れ、バッファ枯渇やアサート停止によりネットワークスタック全体がサービス不能になるおそれがあります。修正コミットを取り込んだ版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-147166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147166.json) |
