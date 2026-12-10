@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 17:37(日本時間)
-- 登録: 10763 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 18:37(日本時間)
+- 登録: 10766 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 18:37 | **CVE-2026-141196**<br>m-privacy TightGate-Pro ビューア 4.10.6 未満 | ビューアが音声無効時もPulseAudioの認証クッキーをサーバーへ送信するため、悪意のある、または侵害されたサーバーが利用者端末のサウンドデーモンに認証済みでアクセスできるおそれがあります。4.10.6 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-141196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141196.json) |
+| 12/10 18:37 | **CVE-2026-141195**<br>m-privacy TightGate-Pro ビューア 4.10.6 未満 | 悪意のある、または侵害されたTightGateサーバーがファイル転送を通じて利用者端末の任意のパス(.bashrc など)にファイルを書き込み、利用者権限でのコマンド実行につながるおそれがあります。4.10.6 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-141195 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141195.json) |
+| 12/10 18:37 | **CVE-2026-10728**<br>Mbed TLS 3.6.6 以下、4.0.0〜4.1.0 | X.509証明書のBasicConstraints拡張の解釈誤りにより、CAではない証明書をCAとして扱い、それが署名した証明書を受け入れてしまうおそれがあり、TLS通信のなりすましや盗聴・改ざんにつながる可能性があります。修正版のMbed TLSへ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-10728 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/10xxx/CVE-2026-10728.json) |
 | 12/10 17:37 | **CVE-2026-149061**<br>WordPress プラグイン BuddyPress 14.5.2 以前 | 購読者以上の権限を持つログイン利用者が、プロフィール項目の逆シリアル化処理を悪用してPHPオブジェクトを注入でき、条件次第でリモートからコードを実行されるおそれがあります。14.5.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-149061](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149061.json) |
 | 12/10 17:37 | **CVE-2026-146709**<br>librelp(Red Hat Enterprise Linux 10 ほか) | TLSで許可ピアを設定していても認証モードを明示していないと匿名接続を受け入れてしまい、ネットワーク上の攻撃者がRELPのログ送受信先になりすましてログを偽造・傍受できるおそれがあります。修正版パッケージへ更新し、認証モードを明示的に設定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-146709](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146709.json) |
 | 12/10 17:37 | **CVE-2026-131691**<br>WordPress プラグイン Email Encoder 2.5.5 以前 | 保護方式を「Automatic (no JavaScript)」に設定している場合、未認証の利用者がコメント経由でスクリプトを埋め込み、閲覧者のブラウザで実行させられるおそれがあります(既定設定は影響なし)。修正版へ更新するか、保護方式を既定に戻してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Record (cvelistV5): CVE-2026-131691](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131691.json) |
