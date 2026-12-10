@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/10 13:38(日本時間)
-- 登録: 10724 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/10 14:37(日本時間)
+- 登録: 10731 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/10 14:37 | **CVE-2026-94182**<br>PaperCut NG/MF 25.0.14 未満、26.0.0 以上 26.0.7 未満 | XML-RPC の認証の弱さにより、攻撃者が有効なトークンを入手して制限された機能を悪用できるおそれがあります。25.0.14 または 26.0.7 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-94182 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94182.json) |
+| 12/10 14:37 | **CVE-2026-136465**<br>HP Advance(AC Prints & Scan/Gateway V1R4.0.28 未満、Output Central V1R4.0.31 未満) | HP Advance サーバーで権限昇格、サービス停止、情報漏えい、リモートコード実行につながるおそれのある脆弱性です。HP のアドバイザリに従い修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136465.json) |
+| 12/10 14:37 | **CVE-2026-136464**<br>HP Advance(AC Prints & Scan/Gateway V1R4.0.28 未満、Output Central V1R4.0.31 未満) | HP Advance サーバーで権限昇格、サービス停止、情報漏えい、リモートコード実行につながるおそれのある脆弱性です。HP のアドバイザリに従い修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-136464 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136464.json) |
+| 12/10 14:37 | **CVE-2026-12369**<br>PaperCut Print Provider 111.3.5 未満 | ジョブ削除処理で無害化前のジョブ属性がそのままシェルコマンドに使われるため、属性を操作できる攻撃者に任意のコマンドを実行されるおそれがあります。111.3.5 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-12369 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12369.json) |
+| 12/10 14:37 | **CVE-2026-12368**<br>PaperCut Print Provider 111.3.5 未満 | ファイルコピー時のシェルコマンド組み立てでパスのエスケープが不十分なため、ファイル名を操作できる攻撃者に任意のコマンドを実行されるおそれがあります。111.3.5 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-12368 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12368.json) |
+| 12/10 14:37 | **CVE-2026-11955**<br>PaperCut Print Provider 111.3.5 未満(Linux/macOS、カスタム印刷テンプレート利用時) | 管理者が独自の印刷コマンドテンプレートを設定している場合、細工した印刷ジョブで入力の無害化を回避され、任意の OS コマンドを実行されるおそれがあります。111.3.5 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-11955 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/11xxx/CVE-2026-11955.json) |
+| 12/10 14:37 | **CVE-2026-101119**<br>PaperCut NG/MF 25.0.14 未満、26.0.0 以上 26.0.7 未満 | 管理者権限を持ち、悪意あるクラスファイルをディスク上に置ける攻撃者が、外部クラスの読み込みを通じて任意のコードを実行できるおそれがあります。25.0.14 または 26.0.7 以降へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-101119 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/101xxx/CVE-2026-101119.json) |
 | 12/10 13:38 | **CVE-2026-92574**<br>CRI-O 1.34.0〜1.34.13、1.35.0〜1.35.8、1.36.0〜1.36.5 | 悪意あるチェックポイントからコンテナを復元すると、移行先のセキュリティ設定が適用されず、権限を保ったままコンテナの境界を越えるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-92574 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92574.json) |
 | 12/10 13:38 | **CVE-2026-89091**<br>ansible-core(ansible-galaxy collection install) | 細工したコレクションのアーカイブを展開すると、シンボリックリンクを経由してインストール先の外にファイルが書き込まれるおそれがあります。修正版へ更新し、信頼できないコレクションをインストールしないでください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-89091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89091.json) |
 | 12/10 13:38 | **CVE-2026-87743**<br>Quarkus HTTP セキュリティ(Red Hat build of Quarkus など) | パス正規化の食い違いにより、未認証の攻撃者が保護されたエンドポイントへアクセスできる認可回避のおそれがあります。修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-87743 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87743.json) |
