@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 05:32(日本時間)
-- 登録: 11099 件 / 悪用確認あり: 96 件
+- 最終チェック: 12/11 06:32(日本時間)
+- 登録: 11106 件 / 悪用確認あり: 96 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 06:32 | **CVE-2026-149870**<br>Postiz(postiz-app)2.26.3 未満 | パスワード再設定リンクが使用後も無効化されず、古いリンクでアカウントを奪われるおそれがあります。2.26.3 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-149870 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149870.json) |
+| 12/11 06:32 | **CVE-2026-138613**<br>openEQUELLA 2026.1.1 未満 | REST APIの権限チェック回避によりOAuthクライアントの秘密情報が漏れ、アカウントを乗っ取られるおそれがあります。2026.1.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138613 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138613.json) |
+| 12/11 06:32 | **CVE-2026-138612**<br>openEQUELLA 2026.1.1 未満 | 細工したIMS/SCORMパッケージのパストラバーサルにより、他機関のデータを含むサーバー上のXMLファイルを読み取られるおそれがあります。2026.1.1 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-138612 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138612.json) |
+| 12/11 06:32 | **CVE-2026-138609**<br>openEQUELLA 2026.1.0 未満 | 一般の認証済みユーザーがパスワードハッシュを含むユーザー一覧を取得でき、アカウントを不正利用されるおそれがあります。2026.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138609 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138609.json) |
+| 12/11 06:32 | **CVE-2026-138608**<br>openEQUELLA 2026.1.0 未満 | 一般の認証済みユーザーが署名鍵などの設定情報を取得でき、管理者を含む任意ユーザーになりすまされるおそれがあります。2026.1.0 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-138608 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138608.json) |
+| 12/11 06:32 | **CVE-2026-137352**<br>LimeSurvey Community Edition 7.12.1〜7.14.0 | 地図形式の質問の回答に未認証の回答者がスクリプトを保存でき、管理者が再開リンクを開くと管理操作を乗っ取られるおそれがあります。修正版へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-137352 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137352.json) |
+| 12/11 06:32 | **CVE-2026-129842**<br>Signum Teknoloji windesk.fm(2026-02-27〜2026-12-01 版) | SQLインジェクションにより、データベースの情報窃取や改ざんが行われるおそれがあります。ベンダーの修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-129842 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129842.json) |
 | 12/11 05:32 | **CVE-2026-93415**<br>HAProxy OpenManager 1.8.10 未満 | 閲覧権限のユーザーでもエージェント用スクリプトテンプレートを書き換えられ、HAProxyノード上でroot権限のコードを実行されるおそれがあります。1.8.10 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-93415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93415.json) |
 | 12/11 05:32 | **CVE-2026-92696**<br>HAProxy OpenManager 1.8.10 未満 | エージェント・設定・SSL・ヘルスチェック等のAPIで認証が欠如しており、設定や機密情報を不正に操作・取得されるおそれがあります。1.8.10 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-92696 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92696.json) |
 | 12/11 05:32 | **CVE-2026-92264**<br>Lutece Blobstore プラグイン 2.1.3 未満 | 認証不要のダウンロード用エンドポイントにパストラバーサルがあり、サーバー上の任意のファイルを読み取られるおそれがあります。2.1.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92264 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92264.json) |
