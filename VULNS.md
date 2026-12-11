@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 20:32(日本時間)
-- 登録: 11215 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 21:31(日本時間)
+- 登録: 11221 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 21:31 | **CVE-2026-147299**<br>WordPress プラグイン Falang multilanguage(1.4.10 より前) | クロスサイトリクエストフォージェリ(CSRF)により、ログイン中の管理者が細工されたページを開くと意図しない設定変更などが行われるおそれがあります。1.4.10 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-147299 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147299.json) |
+| 12/11 21:31 | **CVE-2026-141082**<br>WordPress プラグイン AutomatorWP(6.1.6 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、条件次第で任意コード実行などにつながるおそれがあります。6.1.6 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141082 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141082.json) |
+| 12/11 21:31 | **CVE-2026-135218**<br>fastify(5.0.0〜5.12.8) | 小さなチャンクに分割したリクエストボディを送られるとメモリを大量に消費し、少数の未認証接続でプロセスが停止するおそれがあります。5.12.9 以降へ更新し、requestTimeout などのタイムアウトを設定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-135218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135218.json) |
+| 12/11 21:31 | **CVE-2026-133326**<br>fastify(5.0.0〜5.12.8、サポート終了の 4.x も影響) | 認証フックがリクエストを拒否した後でもクライアントが即座に切断すると保護されたハンドラが実行され、未認証でデータ削除などの副作用を起こされるおそれがあります。5.12.9 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-133326 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133326.json) |
+| 12/11 21:31 | **CVE-2026-126983**<br>Samba(4.15.0〜4.23.13、4.24.0〜4.24.9、4.25.0〜4.25.2) | SMB3 署名(AES-128-GMAC)でナンスが再利用されるため、通信を傍受できる攻撃者が署名を偽造し、そのユーザーのファイルを閲覧・改ざんできるおそれがあります。4.23.14 / 4.24.10 / 4.25.3 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-126983 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126983.json) |
+| 12/11 21:31 | **CVE-2026-118236**<br>WordPress プラグイン Rencontre – Dating Site(3.14 以前) | 自動ログイン用トークンの暗号処理に改ざん検知がなく、購読者権限のユーザーが IV を書き換えて管理者を含む他ユーザーとしてログインできるおそれがあります。修正版が出るまでプラグインの無効化を検討してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-118236 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118236.json) |
 | 12/11 20:32 | **CVE-2026-148133**<br>WordPress プラグイン Easy Optimizer(2.9.0 より前) | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。2.9.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148133 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148133.json) |
 | 12/11 20:32 | **CVE-2026-144041**<br>WordPress プラグイン Conversational Forms for ChatBot(1.5.4 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、認証なしの攻撃者がサイトを侵害できるおそれがあります。1.5.4 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144041.json) |
 | 12/11 20:32 | **CVE-2026-143984**<br>WordPress プラグイン PDF for WPForms(7.2.1 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、認証なしの攻撃者がサイトを侵害できるおそれがあります。7.2.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-143984 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143984.json) |
