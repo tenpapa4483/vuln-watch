@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 00:32(日本時間)
-- 登録: 11245 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/12 01:32(日本時間)
+- 登録: 11255 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 01:32 | **CVE-2026-150137**<br>libnetconf2 2.0.1〜4.6.4 | helloメッセージのルート要素を検証しないため、認証済みSSHクライアントによるサーバーのクラッシュや、悪意あるサーバーによるクライアントのクラッシュが起きるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150137 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150137.json) |
+| 12/12 01:32 | **CVE-2026-150136**<br>libnetconf2 3.5.1〜4.6.4 | 悪意あるNETCONFサーバーに接続すると未初期化ポインタが解放され、クライアントがセッション確立時にクラッシュするおそれがあります。修正版へ更新し、信頼できないサーバーへ接続しないでください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150136.json) |
+| 12/12 01:32 | **CVE-2026-150135**<br>Sudo 1.9.8〜1.9.17p2(sudo_logsrvd) | 認証なしのリモート攻撃者が特定の順序のメッセージを送るとsudo_logsrvdがNULLポインタ参照で停止し、集中ログ収集が止まるおそれがあります。修正版へ更新するか、ログサーバーへの接続元を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150135 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150135.json) |
+| 12/12 01:32 | **CVE-2026-150129**<br>faye-websocket(Ruby)0.11.0 以上 0.13.1 未満 | wss接続でサーバー証明書の検証前にハンドシェイクを送信するため、攻撃者のサーバーに誘導されるとカスタムヘッダー内の認証情報などを盗まれるおそれがあります。0.13.1 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-150129 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150129.json) |
+| 12/12 01:32 | **CVE-2026-150128**<br>Open5GS 2.8.0 以前(UDM) | UDRがセッション削除後に遅れて応答すると解放済みメモリへの書き込みが起き、UDMが停止するおそれがあります。修正コミットを含む版へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-150128 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150128.json) |
+| 12/12 01:32 | **CVE-2026-150008**<br>Open5GS 2.8.0 以前(PCF) | UDRがセッション削除後に応答を返すと解放済みメモリが書き換えられ、PCFが停止するおそれがあります。修正コミットを含む版へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-150008 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150008.json) |
+| 12/12 01:32 | **CVE-2026-150007**<br>Open5GS 2.8.0 以前(AMF) | SBI上の相手(SMF)がセッション削除後に応答すると解放済みメモリへの書き込みが起き、AMFが停止するおそれがあります。修正コミットを含む版へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-150007 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150007.json) |
+| 12/12 01:32 | **CVE-2026-150006**<br>Webmin 2.003 以上 2.660 未満 | System Logsモジュールの利用者が、/etc/shadow など任意のファイルの所有者や権限をroot権限で変更でき、機密ファイルの漏えいや改変につながるおそれがあります。2.660 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150006 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150006.json) |
+| 12/12 01:32 | **CVE-2026-150005**<br>ITK itk-ioscanco 1.0.1 以上 1.0.3 未満 | 細工したScanco .aimファイルを読み込むとヒープバッファオーバーフローが起き、アプリケーションのクラッシュやメモリ破壊につながるおそれがあります。1.0.3 以降へ更新し、信頼できないファイルを開かないでください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-150005 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150005.json) |
+| 12/12 01:32 | **CVE-2026-150002**<br>@tinyhttp/send 2.2.13 未満 | sendFile() にディレクトリ名を渡されると未処理例外でNode.jsサーバープロセスが停止し、認証なしでサービス拒否を起こされるおそれがあります。2.2.13 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150002 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150002.json) |
 | 12/12 00:32 | **CVE-2026-6482**<br>Rapid7 Insight Agent(Windows、4.1.0.2 未満) | サービス起動時に一般ユーザーが書き込める場所から OpenSSL 設定ファイルを読み込むため、ローカルユーザーが SYSTEM 権限を奪取できるおそれがあります。4.1.0.2 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-6482 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/6xxx/CVE-2026-6482.json) |
 | 12/12 00:32 | **CVE-2026-56107**<br>Iocharger 充電器ファームウェア(20261027 より前) | 認証なしの UDP メッセージで製造テストモードを有効化でき、攻撃者が電源リレーや保護接地などを操作して安全上の危険を生じさせるおそれがあります。20261027 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-56107 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56107.json) |
 | 12/12 00:32 | **CVE-2026-56106**<br>Iocharger 充電器ファームウェア(20261027 より前) | 制御ボードのサービスが認証なしの UDP メッセージを受け付け、同一ネットワーク上の攻撃者が充電の開始・停止やケーブルロック解除、再起動を行えるおそれがあります。20261027 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-56106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56106.json) |
