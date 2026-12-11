@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 11:32(日本時間)
-- 登録: 11160 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 12:32(日本時間)
+- 登録: 11162 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 12:32 | **CVE-2026-9254**<br>TP-Link Archer BE800 V1(1.4.2 Build 260708 未満)、BE3600 V1(1.2.6 Build 20260617 未満)、AX75 V1(1.1.6 Build 260716 未満)、AX55 V1 | ペアレンタルコントロール機能のパラメーター処理に OS コマンドインジェクションがあり、同じ LAN 内の認証されていない攻撃者が root 権限で任意のコマンドを実行し、ルーターを乗っ取るおそれがあります。TP-Link が提供する修正版ファームウェアへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-9254 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9254.json) |
+| 12/11 12:32 | **CVE-2026-123885**<br>Spring Tools for Eclipse 5.4.1 以前、Spring Tools for VSCode / Cursor / Theia 2.4.1 以前 | Spring Tools のライブ情報モードを有効にして Spring Boot アプリを起動すると、そのアプリが JMX 経由のリモートコード実行を受けるおそれがあります。修正版へ更新し、それまではライブ情報モードを無効にしてください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-123885 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123885.json) |
 | 12/11 11:32 | **CVE-2026-57593**<br>Hikvision HikCentral Professional V2.3.0〜V3.1.1 | バックアップ機能の入力検証不備によるコマンドインジェクションで、攻撃者が細工したメッセージにより任意のコマンドを実行できるおそれがあります。修正版へ更新し、外部からのアクセスを制限してください。 | 9.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57593.json) |
 | 12/11 11:32 | **CVE-2026-57592**<br>Hikvision HikCentral Professional V2.6.0〜V3.1.1 | アクセス制御の不備により、認証なしの攻撃者が権限のないリソースにアクセスして管理者権限を取得できるおそれがあります。修正版へ速やかに更新し、管理画面をインターネットに公開しないでください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57592.json) |
 | 12/11 11:32 | **CVE-2026-57591**<br>Hikvision HikCentral Professional V2.0〜V3.1.1 | ISAPI プロトコルの入力検証不備によるコマンドインジェクションで、有効な認証情報を持つ攻撃者が任意のコマンドを実行できるおそれがあります。Hikvision のアドバイザリに従い修正版へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57591 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57591.json) |
