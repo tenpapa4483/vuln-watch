@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 16:32(日本時間)
-- 登録: 11180 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 17:32(日本時間)
+- 登録: 11184 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 17:32 | **CVE-2026-145550**<br>Fancy Product Designer 6.5.4 以前(WordPress プラグイン) | 共有機能の 'product' パラメーターに保存型 XSS があり、共有ボタンを無効にしていても認証されていない攻撃者がスクリプトを埋め込めるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-145550 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145550.json) |
+| 12/11 17:32 | **CVE-2026-143798**<br>KEYENCE KV STUDIO Ver.12.42 以前、KV REPLAY VIEWER Ver.3.42 以前 | 解放済みメモリ使用(use-after-free)の脆弱性があり、細工されたファイルを開くと情報漏えいや任意コード実行につながるおそれがあります。ベンダーの修正版へ更新し、信頼できないファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-143798 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143798.json) |
+| 12/11 17:32 | **CVE-2026-125010**<br>NOPARCELS / MultiParcels Shipping For WooCommerce 1.30.47 以前(WordPress プラグイン) | 'set_sender_location' パラメーターに保存型 XSS があり、認証されていない攻撃者が仕込んだスクリプトが該当ページの閲覧者のブラウザーで実行されるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-125010 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125010.json) |
+| 12/11 17:32 | **CVE-2026-110538**<br>Samba 4.0.0〜4.23.13、4.24.0〜4.24.9、4.25.0〜4.25.2(AD DC) | AD LDAP ディレクトリモジュールの認可チェック不備により、ディレクトリに認証済みの低権限ユーザーが内部レコードを操作し、AD DC の乗っ取りにつながるおそれがあります。4.23.14 / 4.24.10 / 4.25.3 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-110538 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/110xxx/CVE-2026-110538.json) |
 | 12/11 16:32 | **CVE-2026-3420**<br>Advanced Access Manager 7.0.11 以前(WordPress プラグイン) | 'aam-post-list' ショートコード経由のローカルファイルインクルードにより、寄稿者以上の権限を持つ攻撃者がサーバー上の PHP ファイルを読み込ませて任意のコードを実行するおそれがあります。7.0.11 より新しい修正版へ更新し、寄稿者アカウントの管理も見直してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-3420 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/3xxx/CVE-2026-3420.json) |
 | 12/11 16:32 | **CVE-2026-144400**<br>JetFormBuilder 3.6.8.3 以前(WordPress プラグイン) | 公開フォームの WYSIWYG フィールド送信に保存型 XSS があり、認証されていない攻撃者が仕込んだスクリプトが送信内容を閲覧した利用者のブラウザーで実行されるおそれがあります。3.6.8.3 より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144400 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144400.json) |
 | 12/11 16:32 | **CVE-2026-144221**<br>HivePress 1.8.3 以前(WordPress プラグイン) | ユーザー属性値の処理に保存型 XSS があり、認証されていない攻撃者が仕込んだスクリプトがページ閲覧者のブラウザーで実行されるおそれがあります。1.8.3 より新しい修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144221 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144221.json) |
