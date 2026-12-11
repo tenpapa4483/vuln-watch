@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 02:32(日本時間)
-- 登録: 11255 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/12 03:32(日本時間)
+- 登録: 11261 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 03:32 | **CVE-2026-81874**<br>KeyGuard Express(Express.js用ミドルウェア)0.4.0 未満 | ある組織用のorg_adminトークンを持つ者が、他組織のAPIキーをローテーション・失効させられる組織間の認可回避があります。0.4.0 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-81874 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81874.json) |
+| 12/12 03:32 | **CVE-2026-24424**<br>sane-airscan 0.99.38 以下 | 同一ネットワーク上の認証なしの攻撃者が細工したWS-Discoveryパケットを送ることで、バッファ外書き込みが起きスキャナーのバックエンドが停止するおそれがあります。修正版が出たら更新し、それまでは信頼できないネットワークでの利用を避けてください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-24424 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/24xxx/CVE-2026-24424.json) |
+| 12/12 03:32 | **CVE-2026-150266**<br>Bruno 3.3.0 以上 4.4.0 未満 | Gitクローン用のディープリンクを開いてクローンを実行すると、利用者のGitHubトークンが攻撃者のサーバーへ送られ、非公開リポジトリにアクセスされるおそれがあります。4.4.0 以降へ更新し、不審なリンクを開かないでください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150266 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150266.json) |
+| 12/12 03:32 | **CVE-2026-150205**<br>@tinyhttp/res 2.3.3 未満、@tinyhttp/app 3.0.19 未満 | res.download() のパス検査順序の不備により、認証なしの攻撃者が '../' 等を含む値でサーバー上の任意のファイルを読み取れるおそれがあります。@tinyhttp/res 2.3.3 / @tinyhttp/app 3.0.19 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150205 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150205.json) |
+| 12/12 03:32 | **CVE-2026-144168**<br>WP w3all phpBB(WordPressプラグイン)3.2.8.9 未満 | 不適切な権限割り当てにより、攻撃者がサイト上で権限を昇格できるおそれがあります。3.2.8.9 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144168 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144168.json) |
+| 12/12 03:32 | **CVE-2026-127338**<br>Tutor LMS Pro(WordPressプラグイン)4.2.0 以下 | 購読者以上の認証済みユーザーが細工した入力を送ると、安全でないデシリアライズによりPHPオブジェクトを注入されるおそれがあります(他のプラグイン等にPOPチェーンがあればファイル削除やコード実行につながりえます)。修正版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-127338 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127338.json) |
 | 12/12 01:32 | **CVE-2026-150137**<br>libnetconf2 2.0.1〜4.6.4 | helloメッセージのルート要素を検証しないため、認証済みSSHクライアントによるサーバーのクラッシュや、悪意あるサーバーによるクライアントのクラッシュが起きるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150137 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150137.json) |
 | 12/12 01:32 | **CVE-2026-150136**<br>libnetconf2 3.5.1〜4.6.4 | 悪意あるNETCONFサーバーに接続すると未初期化ポインタが解放され、クライアントがセッション確立時にクラッシュするおそれがあります。修正版へ更新し、信頼できないサーバーへ接続しないでください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150136.json) |
 | 12/12 01:32 | **CVE-2026-150135**<br>Sudo 1.9.8〜1.9.17p2(sudo_logsrvd) | 認証なしのリモート攻撃者が特定の順序のメッセージを送るとsudo_logsrvdがNULLポインタ参照で停止し、集中ログ収集が止まるおそれがあります。修正版へ更新するか、ログサーバーへの接続元を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150135 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150135.json) |
