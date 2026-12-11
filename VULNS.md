@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 18:32(日本時間)
-- 登録: 11197 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 19:32(日本時間)
+- 登録: 11207 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 19:32 | **CVE-2026-150086**<br>XOOPS Tad Evaluation 3(台南市政府教育局) | 特権を持つリモートの攻撃者が OS コマンドを注入し、サーバー上で任意のコマンドを実行できるおそれがあります。開発元の修正版を確認して適用し、管理者権限の利用を制限してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150086 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150086.json) |
+| 12/11 19:32 | **CVE-2026-150085**<br>XOOPS Tad Assignment 3.2(台南市政府教育局) | 特権を持つリモートの攻撃者が PHP コードを注入し、サーバー上で任意のコードを実行できるおそれがあります。開発元の修正版を確認して適用し、管理者権限の利用を制限してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150085 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150085.json) |
+| 12/11 19:32 | **CVE-2026-147320**<br>WP Event Aggregator 1.9.7 未満(WordPress プラグイン) | 格納型クロスサイトスクリプティングにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.9.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147320 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147320.json) |
+| 12/11 19:32 | **CVE-2026-147315**<br>WPIDE – File Manager & Code Editor 3.6.7 未満(WordPress プラグイン) | DOM ベースのクロスサイトスクリプティングにより、管理者などのブラウザでスクリプトが実行されるおそれがあります。3.6.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147315 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147315.json) |
+| 12/11 19:32 | **CVE-2026-147309**<br>WordPress Team Members – GS Plugins 2.8.6 未満(WordPress プラグイン) | DOM ベースのクロスサイトスクリプティングにより、細工されたリンク経由で利用者のブラウザ上でスクリプトが実行されるおそれがあります。2.8.6 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147309 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147309.json) |
+| 12/11 19:32 | **CVE-2026-144059**<br>Greenshift 13.2.5 未満(WordPress プラグイン) | 格納型クロスサイトスクリプティングにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。13.2.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144059 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144059.json) |
+| 12/11 19:32 | **CVE-2026-138541**<br>Qi Blocks 1.5.7 未満(WordPress プラグイン) | 格納型クロスサイトスクリプティングにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.5.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-138541 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138541.json) |
+| 12/11 19:32 | **CVE-2026-12603**<br>Eclipse Implementation of JAXB 4.0.8 未満(Java 8〜23 使用時) | 深くネストした XML を処理させると再帰処理でスレッドスタックが枯渇し、処理スレッドが停止するサービス妨害が起きるおそれがあります。4.0.8 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-12603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12603.json) |
+| 12/11 19:32 | **CVE-2025-10263**<br>Arm C1-Ultra/Premium、Neoverse V1〜V3/N1/N2、Cortex-X1〜X925、Cortex-A76〜A710 など | 対象の Arm CPU で、下位の例外レベルから上位の例外レベルが所有するリソースへ書き込めるおそれがあり、権限昇格や隔離の破壊につながる可能性があります。Arm の勧告と OS・ハイパーバイザー側の緩和策を確認して適用してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2025-10263 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/10xxx/CVE-2025-10263.json) |
+| 12/11 19:32 | **CVE-2025-0647**<br>Arm Neoverse-N2/V2/V3、Cortex-X2〜X925、Cortex-A710、C1-Premium/Ultra など | 特定の Arm CPU で CPP RCTX 命令の実行により TLB 無効化が妨げられ、古い TLB エントリが残ってメモリ分離が破られるおそれがあります。Arm および OS・ファームウェアベンダーの緩和策を確認して適用してください。 | 7.9 (高)<br>v3.1 | 確認されていない | [CVE-2025-0647 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0647.json) |
 | 12/11 18:32 | **CVE-2026-53902**<br>MyComplianceOffice MCO 25.3.3.1 | グループ所属を変更する API の認可チェック不備により、認証済みユーザーが自分を任意のグループに追加して権限昇格できるおそれがあります。ベンダーの修正版を確認して適用してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-53902 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/53xxx/CVE-2026-53902.json) |
 | 12/11 18:32 | **CVE-2026-149121**<br>GamiPress 8.2.3 以前(WordPress プラグイン) | REST API の 'filter[date_query]' パラメーターに SQL インジェクションがあり、認証されていない攻撃者にデータベースの情報を窃取されるおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-149121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149121.json) |
 | 12/11 18:32 | **CVE-2026-147825**<br>WP Directory Kit 1.6.5 以前(WordPress プラグイン) | 'field_type' パラメーターによるローカルファイルインクルードがあり、認証されていない攻撃者がサーバー上の PHP ファイルを読み込ませ、情報漏えいやコード実行につながるおそれがあります。修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147825 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147825.json) |
