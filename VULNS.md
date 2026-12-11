@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 03:32(日本時間)
-- 登録: 11261 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/12 04:32(日本時間)
+- 登録: 11269 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 04:32 | **CVE-2026-96517**<br>scap-security-guide(Red Hat Enterprise Linux 10 ほか) | Ansible修復プレイブックがホームディレクトリ内のシンボリックリンクをたどって所有者を再帰的に変更するため、一般ユーザーが /etc などの所有権を奪い権限昇格できるおそれがあります。修正版パッケージを適用し、修正まではrootでの該当修復の実行を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-96517 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96517.json) |
+| 12/12 04:32 | **CVE-2026-7478**<br>Arm Valhall/第5世代GPU Kbaseカーネルドライバ r41p0〜r56p0 | 権限のないローカルプロセスがGPUメモリ操作で解放済みメモリにアクセスでき、権限昇格などにつながるおそれがあります。r56p1 以降のドライバを適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-7478 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/7xxx/CVE-2026-7478.json) |
+| 12/12 04:32 | **CVE-2026-72002**<br>Homarr 1.65.0〜2.5.0 未満 | MCP OAuth 認可エンドポイントのCSRFにより、ログイン中の利用者を罠ページへ誘導するだけで、その利用者(管理者を含む)の権限を持つ永続的なAPIキーを攻撃者に取得されるおそれがあります。2.5.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-72002 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72002.json) |
+| 12/12 04:32 | **CVE-2026-19096**<br>Arm Valhall/第5世代GPU Kbaseカーネルドライバ r40p0〜r56p0 | 権限のないローカルプロセスがGPUメモリ操作を通じて解放済みメモリにアクセスでき、情報漏えいやシステム停止を招くおそれがあります。r56p1 以降のドライバを適用してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-19096 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19096.json) |
+| 12/12 04:32 | **CVE-2026-19095**<br>Arm Bifrost/Valhall/第5世代GPU Kbaseカーネルドライバ r43p0〜r56p0 の一部 | 権限のないローカルプロセスがGPUメモリ操作を通じて解放済みメモリにアクセスでき、情報漏えいやシステム停止を招くおそれがあります。修正済みドライバ(r56p1 以降など)を適用してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-19095 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19095.json) |
+| 12/12 04:32 | **CVE-2026-147063**<br>Firefox 162 未満、Firefox ESR 153.9 未満、Thunderbird 162 / 153.9 未満 | DOMのナビゲーション処理の不備により同一オリジンポリシーが回避され、細工したページを開くと他サイトの情報窃取や改ざんにつながるおそれがあります。Firefox 162 / ESR 153.9、Thunderbird 162 / 153.9 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147063 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147063.json) |
+| 12/12 04:32 | **CVE-2026-13160**<br>Arm Mali-G78AE(全版)、Mali G2-Pro/G2-Premium/G2-Ultra NX r0p2 未満 | 権限のないローカルプロセスが、仮想マシン切り替え時にGPUを不正な状態のまま残させ、機密性・完全性・可用性に影響を与えるおそれがあります。Armおよび端末ベンダーの修正版ドライバ/ファームウェアを適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-13160 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13160.json) |
+| 12/12 04:32 | **CVE-2026-102262**<br>DYMO ID(Newell Brands)1.5.1.71〜1.6.0 未満 | 細工したジョブファイルを悪意あるモジュール/DLLと同じフォルダに置かれ、利用者が開くと、その利用者の権限で任意のコードが実行されるおそれがあります。1.6.0 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-102262 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/102xxx/CVE-2026-102262.json) |
 | 12/12 03:32 | **CVE-2026-81874**<br>KeyGuard Express(Express.js用ミドルウェア)0.4.0 未満 | ある組織用のorg_adminトークンを持つ者が、他組織のAPIキーをローテーション・失効させられる組織間の認可回避があります。0.4.0 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-81874 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81874.json) |
 | 12/12 03:32 | **CVE-2026-24424**<br>sane-airscan 0.99.38 以下 | 同一ネットワーク上の認証なしの攻撃者が細工したWS-Discoveryパケットを送ることで、バッファ外書き込みが起きスキャナーのバックエンドが停止するおそれがあります。修正版が出たら更新し、それまでは信頼できないネットワークでの利用を避けてください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-24424 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/24xxx/CVE-2026-24424.json) |
 | 12/12 03:32 | **CVE-2026-150266**<br>Bruno 3.3.0 以上 4.4.0 未満 | Gitクローン用のディープリンクを開いてクローンを実行すると、利用者のGitHubトークンが攻撃者のサーバーへ送られ、非公開リポジトリにアクセスされるおそれがあります。4.4.0 以降へ更新し、不審なリンクを開かないでください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150266 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150266.json) |
