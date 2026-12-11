@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 19:32(日本時間)
-- 登録: 11207 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 20:32(日本時間)
+- 登録: 11215 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 20:32 | **CVE-2026-148133**<br>WordPress プラグイン Easy Optimizer(2.9.0 より前) | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。2.9.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148133 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148133.json) |
+| 12/11 20:32 | **CVE-2026-144041**<br>WordPress プラグイン Conversational Forms for ChatBot(1.5.4 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、認証なしの攻撃者がサイトを侵害できるおそれがあります。1.5.4 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144041.json) |
+| 12/11 20:32 | **CVE-2026-143984**<br>WordPress プラグイン PDF for WPForms(7.2.1 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、認証なしの攻撃者がサイトを侵害できるおそれがあります。7.2.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-143984 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143984.json) |
+| 12/11 20:32 | **CVE-2026-141170**<br>Magnolia DX Core / Magnolia CMS Community Edition(6.2.78-sp1・6.3.28-sp1・6.4.11-sp1 より前) | メール生成の FreeMarker テンプレート処理にテンプレートインジェクションがあり、認証なしの攻撃者が公開フォームやユーザー登録経由でサーバー上の任意コードを実行できるおそれがあります。各系列の修正版(sp1)へ早急に更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141170 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141170.json) |
+| 12/11 20:32 | **CVE-2026-141081**<br>WordPress プラグイン Serial Numbers for WooCommerce – License Manager(2.4.0 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、ログイン済みの低権限ユーザーがサイトを侵害できるおそれがあります。2.4.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141081 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141081.json) |
+| 12/11 20:32 | **CVE-2026-132226**<br>CAPEv2(サードパーティーダウンロード機能、修正前のコミット) | ダウンロード依頼のファイル名が検証されないため、認証なしの攻撃者が任意のパスにファイルを置き、サービス再起動時に任意コードを実行できるおそれがあります。最新版へ更新し、外部からのアクセスを制限してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-132226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132226.json) |
+| 12/11 20:32 | **CVE-2026-132225**<br>CAPEv2(YARA アップローダー有効時、修正前のコミット) | yara_uploader API が YARA ルールのメタデータを無害化せずに保存先パスを作るため、攻撃者が検知用ルールを上書きして検知回避やサービス停止を引き起こすおそれがあります。最新版へ更新し、不要なら YARA アップローダーを無効のままにしてください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-132225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132225.json) |
+| 12/11 20:32 | **CVE-2026-113701**<br>Payara Server(7.7.0 / 7.2026.12 / 6.45.0 / 5.94.0 より前) | 管理用ペイロードのアップロード処理にパストラバーサルがあり、管理者権限を持つ攻撃者が意図しないディレクトリのファイルを書き込み・削除できるおそれがあります。修正版(7.7.0、7.2026.12、6.45.0 など)へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-113701 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/113xxx/CVE-2026-113701.json) |
 | 12/11 19:32 | **CVE-2026-150086**<br>XOOPS Tad Evaluation 3(台南市政府教育局) | 特権を持つリモートの攻撃者が OS コマンドを注入し、サーバー上で任意のコマンドを実行できるおそれがあります。開発元の修正版を確認して適用し、管理者権限の利用を制限してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150086 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150086.json) |
 | 12/11 19:32 | **CVE-2026-150085**<br>XOOPS Tad Assignment 3.2(台南市政府教育局) | 特権を持つリモートの攻撃者が PHP コードを注入し、サーバー上で任意のコードを実行できるおそれがあります。開発元の修正版を確認して適用し、管理者権限の利用を制限してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150085 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150085.json) |
 | 12/11 19:32 | **CVE-2026-147320**<br>WP Event Aggregator 1.9.7 未満(WordPress プラグイン) | 格納型クロスサイトスクリプティングにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.9.7 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147320 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147320.json) |
