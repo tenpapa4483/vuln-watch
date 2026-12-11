@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 10:33(日本時間)
-- 登録: 11153 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 11:32(日本時間)
+- 登録: 11160 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 11:32 | **CVE-2026-57593**<br>Hikvision HikCentral Professional V2.3.0〜V3.1.1 | バックアップ機能の入力検証不備によるコマンドインジェクションで、攻撃者が細工したメッセージにより任意のコマンドを実行できるおそれがあります。修正版へ更新し、外部からのアクセスを制限してください。 | 9.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57593.json) |
+| 12/11 11:32 | **CVE-2026-57592**<br>Hikvision HikCentral Professional V2.6.0〜V3.1.1 | アクセス制御の不備により、認証なしの攻撃者が権限のないリソースにアクセスして管理者権限を取得できるおそれがあります。修正版へ速やかに更新し、管理画面をインターネットに公開しないでください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57592 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57592.json) |
+| 12/11 11:32 | **CVE-2026-57591**<br>Hikvision HikCentral Professional V2.0〜V3.1.1 | ISAPI プロトコルの入力検証不備によるコマンドインジェクションで、有効な認証情報を持つ攻撃者が任意のコマンドを実行できるおそれがあります。Hikvision のアドバイザリに従い修正版へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-57591 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57591.json) |
+| 12/11 11:32 | **CVE-2026-150030**<br>Postiz(postiz-app)2.20.0〜2.26.4 未満 | OAuth アプリに発行したトークンが、承認したメンバーの削除後も管理者権限で使い続けられるため、除名・無効化されたメンバーが組織データを読み書き・削除できるおそれがあります。2.26.4 以降へ更新し、既存の OAuth トークンを見直してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-150030 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150030.json) |
+| 12/11 11:32 | **CVE-2026-145755**<br>Shibboleth OpenSAML C++ 3.3.2 未満(Shibboleth Service Provider で使用、例: Windows 版 SP 3.6.1 未満) | 既定で有効な SAML 2 ECP エンドポイントなどで偽造した SAML アサーションが受け入れられ、認証なしの攻撃者が任意の IdP になりすましてセッションを作成し、保護されたリソースのアクセス制御を回避できるおそれがあります。OpenSAML 3.3.2 / 修正版 SP へ更新し、更新まで ECP を無効化することを検討してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-145755 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145755.json) |
+| 12/11 11:32 | **CVE-2026-115932**<br>Postiz(postiz-app)2.23.0〜2.25.3 未満 | 投稿メディアのパス検証不備により、登録ユーザーなら誰でもサーバー上の任意ファイルを読み出して外部へ送らせることができます(初期設定では誰でも登録可能)。2.25.3 以降へ更新し、不要なら自己登録を無効にしてください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-115932 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115932.json) |
+| 12/11 11:32 | **CVE-2025-62673**<br>TP-Link Archer AX53 v1.0(1.3.1 Build 20241120 以前)、AX12 v1(1.5.1 Build 20260721 未満)、AX21 v5.60(1.2.2 Build 20261117 未満) | ルーターの tdpserver モジュールにヒープバッファオーバーフローがあり、同一ネットワーク上の攻撃者が細工したパケットで機器を停止させたり任意のコードを実行したりできるおそれがあります。TP-Link が提供する修正版ファームウェアへ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2025-62673 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/62xxx/CVE-2025-62673.json) |
 | 12/11 10:33 | **CVE-2026-150026**<br>Gravitational Teleport 9.0.0 以降(19.0.2、18.11.14 を含む) | Kubernetes セッション参加時の WebSocket 受信サイズが無制限で、参加権限を持つ利用者が巨大メッセージでメモリを枯渇させるおそれがあります。修正版の提供状況を確認し、更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150026 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150026.json) |
 | 12/11 10:33 | **CVE-2026-150025**<br>Gravitational Teleport 15.0.0 以降(19.0.2、18.11.14 を含む) | デスクトップ接続のプロトコルメッセージ長を制限していないため、クライアントが巨大な長さを指定してプロキシのメモリを枯渇させるおそれがあります。修正版の提供状況を確認し、更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150025.json) |
 | 12/11 10:33 | **CVE-2026-150016**<br>Gravitational Teleport 17.2.0〜19.0.0 未満 | Git プロキシの push 監査でデータを無制限にメモリへ溜め込むため、攻撃者がメモリを枯渇させサービス停止を引き起こすおそれがあります。19.0.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150016 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150016.json) |
