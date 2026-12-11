@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 21:31(日本時間)
-- 登録: 11221 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 22:32(日本時間)
+- 登録: 11226 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 22:32 | **CVE-2026-148132**<br>WordPress プラグイン WPSSO Core(22.8.3 より前) | 反射型XSSにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。22.8.3 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148132.json) |
+| 12/11 22:32 | **CVE-2026-147797**<br>context-mode(2.0.0 より前) | IPv4射影IPv6アドレスの16進表記を判定できないため、ctx_fetch_and_index ツール経由でループバックやクラウドのメタデータサービスへ到達されるSSRFのおそれがあります。2.0.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-147797 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147797.json) |
+| 12/11 22:32 | **CVE-2026-144046**<br>WordPress プラグイン Geo Mashup(1.13.28 より前) | 反射型XSSにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。1.13.28 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144046 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144046.json) |
+| 12/11 22:32 | **CVE-2026-129325**<br>WordPress プラグイン Essential Real Estate(5.3.6 以前) | 物件タイトル入力の無害化不足による未認証の格納型XSSがあり、ページ閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。修正版が出ていれば更新し、なければ無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-129325 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129325.json) |
+| 12/11 22:32 | **CVE-2026-116547**<br>WordPress プラグイン NEX-Forms(9.3.3 以前) | 未認証の攻撃者が 'page' パラメータ経由でスクリプトを埋め込める格納型XSSがあり、閲覧した管理者等のブラウザで任意のスクリプトが実行されるおそれがあります。修正版への更新を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-116547 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116547.json) |
 | 12/11 21:31 | **CVE-2026-147299**<br>WordPress プラグイン Falang multilanguage(1.4.10 より前) | クロスサイトリクエストフォージェリ(CSRF)により、ログイン中の管理者が細工されたページを開くと意図しない設定変更などが行われるおそれがあります。1.4.10 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-147299 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147299.json) |
 | 12/11 21:31 | **CVE-2026-141082**<br>WordPress プラグイン AutomatorWP(6.1.6 より前) | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、条件次第で任意コード実行などにつながるおそれがあります。6.1.6 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-141082 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141082.json) |
 | 12/11 21:31 | **CVE-2026-135218**<br>fastify(5.0.0〜5.12.8) | 小さなチャンクに分割したリクエストボディを送られるとメモリを大量に消費し、少数の未認証接続でプロセスが停止するおそれがあります。5.12.9 以降へ更新し、requestTimeout などのタイムアウトを設定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-135218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135218.json) |
