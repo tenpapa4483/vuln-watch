@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/11 13:32(日本時間)
-- 登録: 11164 件 / 悪用確認あり: 100 件
+- 最終チェック: 12/11 14:32(日本時間)
+- 登録: 11166 件 / 悪用確認あり: 100 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/11 14:32 | **CVE-2025-11020**<br>MarkAny SafePC Enterprise(V5.0.0〜V6.0.0 未満、V7.0.0〜V7.0.1 未満) | パストラバーサルで得たサーバー情報を足がかりに SQL インジェクションと危険なファイルのアップロードを連鎖させ、隣接ネットワーク上の認証されていない攻撃者がサーバー上で任意のコードを実行するおそれがあります。V6.0.0 以降または V7.0.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2025-11020 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/11xxx/CVE-2025-11020.json) |
+| 12/11 14:32 | **CVE-2024-11071**<br>Cyberdigm DestinyECM(ローカル API サーバー、5.22.0〜5.24.10.2303 未満の各系列) | ローカル API サーバーのクロスドメイン設定が緩いため、利用者が細工された Web ページを開くと CSRF 経由で JSON ハイジャックが起き、文書管理システムの情報が盗まれたり操作されたりするおそれがあります。ベンダーに確認のうえ各系列の修正版へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2024-11071 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/11xxx/CVE-2024-11071.json) |
 | 12/11 13:32 | **CVE-2026-115945**<br>TP-Link Archer AX73 v1(1.3.7 Build 20261028 未満) | スピードテスト機能の入力検証が不十分なため、隣接ネットワーク上の認証済み攻撃者が OS コマンドを注入してルーターを完全に制御するおそれがあります。TP-Link の修正版ファームウェア(1.3.7 Build 20261028 以降)へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-115945 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115945.json) |
 | 12/11 13:32 | **CVE-2025-8065**<br>TP-Link Tapo C200 v3(1.4.5 Build 251104 未満)、C520WS v2.6(1.2.4 Build 260326 未満)、C210 v3(1.4.1 Build 261028 未満) | ネットワークカメラの ONVIF SOAP 解析処理にスタックバッファオーバーフローがあり、同一 LAN 上の認証されていない攻撃者が細工したリクエストで高い権限のコードを実行し、機器を乗っ取るおそれがあります。各機種の修正版ファームウェアへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2025-8065 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/8xxx/CVE-2025-8065.json) |
 | 12/11 12:32 | **CVE-2026-9254**<br>TP-Link Archer BE800 V1(1.4.2 Build 260708 未満)、BE3600 V1(1.2.6 Build 20260617 未満)、AX75 V1(1.1.6 Build 260716 未満)、AX55 V1 | ペアレンタルコントロール機能のパラメーター処理に OS コマンドインジェクションがあり、同じ LAN 内の認証されていない攻撃者が root 権限で任意のコマンドを実行し、ルーターを乗っ取るおそれがあります。TP-Link が提供する修正版ファームウェアへ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-9254 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9254.json) |
