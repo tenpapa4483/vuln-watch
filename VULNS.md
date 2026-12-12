@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 14:32(日本時間)
-- 登録: 11392 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 15:32(日本時間)
+- 登録: 11394 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 15:32 | **CVE-2026-149593**<br>WordPress用 Location Weather プラグイン 3.1.2以前 | 寄稿者以上の権限を持つユーザーがブロック名パラメータを悪用してサーバー上の任意のPHPファイルを読み込ませるローカルファイルインクルージョンで、条件次第でコード実行に至るおそれがあります。3.1.2より新しい版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-149593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149593.json) |
+| 12/12 15:32 | **CVE-2026-144398**<br>WordPress用 심플페이(PGall for WooCommerce)プラグイン 5.7.3以前 | 未認証の攻撃者が返金用口座パラメータ経由でスクリプトを埋め込める格納型XSSで、閲覧した管理者等のブラウザで任意のスクリプトが実行されるおそれがあります。修正版へ更新し、更新できない場合はプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144398 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144398.json) |
 | 12/12 13:32 | **CVE-2026-149866**<br>WordPress プラグイン Custom Checkout Fields for WooCommerce 1.9.7 以前 | チェックアウト項目の入力値を介した格納型XSSにより、未認証の攻撃者が注文を閲覧した管理者のブラウザでスクリプトを実行させるおそれがあります。修正版への更新を行ってください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-149866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149866.json) |
 | 12/12 13:32 | **CVE-2026-148824**<br>WordPress プラグイン AliNext(AliExpress Dropshipping for WooCommerce)3.7.6 以前 | 未認証の攻撃者がサーバ上の任意の .php ファイルを読み込ませるローカルファイルインクルージョンにより、条件次第で任意コード実行に至るおそれがあります。修正版へ速やかに更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148824 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148824.json) |
 | 12/12 13:32 | **CVE-2026-147720**<br>WordPress プラグイン Error Log Viewer by BestWebSoft 1.1.8 以前 | 未認証の攻撃者がPHPエラーログに仕込んだスクリプトが管理画面のログ表示時に実行される格納型XSSのおそれがあります。修正版への更新、またはプラグインの無効化を行ってください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-147720 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147720.json) |
