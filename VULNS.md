@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 19:32(日本時間)
-- 登録: 11407 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 20:32(日本時間)
+- 登録: 11408 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 20:32 | **CVE-2026-148645**<br>WordPress プラグイン Snitch 1.2.2 未満 | 入力値の無害化が不十分なため格納型クロスサイトスクリプティングが起き、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。1.2.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148645 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148645.json) |
 | 12/12 19:32 | **CVE-2026-150288**<br>Imou LC-TA4D ファームウェア 3.010.0000000.1.R.250704 | RTSP の OPTIONS ヘッダー処理で資源の割り当てが制限されておらず、遠隔から認証なしでサービス停止を起こされるおそれがあります(攻撃手法は公開済み、ベンダー未対応)。RTSP ポートを外部に公開せず、信頼できるネットワークに限定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150288 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150288.json) |
 | 12/12 19:32 | **CVE-2026-148661**<br>WordPress プラグイン Fluent Booking 2.7.0 未満 | 予約機能に格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。2.7.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148661 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148661.json) |
 | 12/12 19:32 | **CVE-2026-148658**<br>WordPress プラグイン WowStore(product-blocks)4.6.6 未満 | 格納型クロスサイトスクリプティングの脆弱性があり、サイト訪問者や管理者のブラウザで任意のスクリプトが実行されるおそれがあります。4.6.6 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148658 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148658.json) |
