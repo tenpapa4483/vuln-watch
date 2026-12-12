@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 15:32(日本時間)
-- 登録: 11394 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 16:32(日本時間)
+- 登録: 11398 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 16:32 | **CVE-2026-150608**<br>nvm(Node Version Manager)install.sh 0.2.0 以上 0.42.0 未満 | install.sh を信頼できないディレクトリ内で実行すると、git clone が URL と同名の相対パスを優先し、悪意あるリポジトリを nvm として導入して以後のシェルで実行させられるおそれがあります。0.42.0 の install.sh を使い、安全なディレクトリで実行してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-150608 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150608.json) |
+| 12/12 16:32 | **CVE-2026-150603**<br>nvm(Node Version Manager)0.2.0 以上 0.42.0 未満 | 同一バージョンの install が重なった際に、チェックサム検証後のアーカイブを差し替えられる競合状態があり、ダウンロード元を制御できる攻撃者が改ざんした Node.js を導入させるおそれがあります。0.42.0 へ更新し、信頼できるミラーのみを使ってください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150603.json) |
+| 12/12 16:32 | **CVE-2026-150602**<br>nvm(Node Version Manager)0.14.0 以上 0.42.0 未満 | nvm が npm をカレントディレクトリで実行するため、信頼できないリポジトリ内の .npmrc によってログ出力先の操作や任意パッケージのインストールが行われ、条件次第で任意コマンド実行に至るおそれがあります。0.42.0 へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-150602 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150602.json) |
+| 12/12 16:32 | **CVE-2026-150287**<br>Imou LC-TA4D ファームウェア 3.010.0000000.1.R.250704 | RTSP の OPTIONS ヘッダー処理に不備があり、遠隔から細工した要求を送るだけで資源を消費させサービス停止を引き起こせるおそれがあります(攻撃手法は公開済み、ベンダー未対応)。RTSP ポートを外部に公開しない、信頼できるネットワークに限定するなどで緩和してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150287 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150287.json) |
 | 12/12 15:32 | **CVE-2026-149593**<br>WordPress用 Location Weather プラグイン 3.1.2以前 | 寄稿者以上の権限を持つユーザーがブロック名パラメータを悪用してサーバー上の任意のPHPファイルを読み込ませるローカルファイルインクルージョンで、条件次第でコード実行に至るおそれがあります。3.1.2より新しい版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-149593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149593.json) |
 | 12/12 15:32 | **CVE-2026-144398**<br>WordPress用 심플페이(PGall for WooCommerce)プラグイン 5.7.3以前 | 未認証の攻撃者が返金用口座パラメータ経由でスクリプトを埋め込める格納型XSSで、閲覧した管理者等のブラウザで任意のスクリプトが実行されるおそれがあります。修正版へ更新し、更新できない場合はプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144398 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144398.json) |
 | 12/12 13:32 | **CVE-2026-149866**<br>WordPress プラグイン Custom Checkout Fields for WooCommerce 1.9.7 以前 | チェックアウト項目の入力値を介した格納型XSSにより、未認証の攻撃者が注文を閲覧した管理者のブラウザでスクリプトを実行させるおそれがあります。修正版への更新を行ってください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-149866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149866.json) |
