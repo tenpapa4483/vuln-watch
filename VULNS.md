@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 09:32(日本時間)
-- 登録: 11376 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 10:32(日本時間)
+- 登録: 11385 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 10:32 | **CVE-2026-150516**<br>hacdias WebDAV 5.14.2〜5.15.1 未満 | コレクションへのリクエストに広いパスルールが適用され、保護されたディレクトリの閲覧や削除ができるおそれがあります(ユーザー設定がない場合は認証不要)。5.15.1 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150516 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150516.json) |
+| 12/12 10:32 | **CVE-2026-150515**<br>hacdias WebDAV 5.14.2 未満 | ドットセグメントを含むパスでパスルールを回避し、拒否されたファイルの読み書きや削除ができるおそれがあります。5.14.2 以降(5.15.1 推奨)へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150515 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150515.json) |
+| 12/12 10:32 | **CVE-2026-150514**<br>wollomatic socket-proxy 1.8.0〜1.13.0 未満 | バージョン指定なしの Docker API パスなどで -allowbindmountfrom の制限を回避し、ホストのディレクトリをマウントして読み書きできるおそれがあります。1.13.0 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150514 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150514.json) |
+| 12/12 10:32 | **CVE-2026-150513**<br>Luzifer nginx-sso 0.27.8 未満 | ACL の評価が最初に一致したグループで終わるため、許可と拒否の両グループに属するユーザーが保護対象のバックエンドにアクセスできるおそれがあります。0.27.8 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150513 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150513.json) |
+| 12/12 10:32 | **CVE-2026-150511**<br>Wiki.js 3.0.0〜3.3.1 未満(Git ストレージ) | リポジトリへの書き込み権限を持つ攻撃者がシンボリックリンク経由で .git/config を書き換え、Wiki.js のプロセス権限でコマンドを実行できるおそれがあります。3.3.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150511 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150511.json) |
+| 12/12 10:32 | **CVE-2026-150507**<br>Leafmap 0.17.1〜0.64.8 未満 | 共有一時ディレクトリの予測可能なキャッシュパスに不正な pickle ファイルを置かれると、別ユーザーの権限でコードが実行されるおそれがあります。0.64.8 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-150507 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150507.json) |
+| 12/12 10:32 | **CVE-2026-150505**<br>Cockpit CMS 2.14.2 未満 | アセットのアップロード権限を持つユーザーが php5 や pht などの拡張子で Web シェルを置き、Web サーバー権限で任意コードを実行できるおそれがあります。2.14.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150505 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150505.json) |
+| 12/12 10:32 | **CVE-2026-150504**<br>Wizarr 2025.7.5〜2026.12.0 未満 | 管理者パスワードを知る攻撃者が /complete-2fa に直接リクエストしてパスキーの二要素認証を省略し、管理者セッションを得られるおそれがあります。2026.12.0 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150504 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150504.json) |
+| 12/12 10:32 | **CVE-2026-150139**<br>GStreamer gst-plugins-good 1.28.10 未満(IIR イコライザー、RHEL 各版の gstreamer1-plugins-good) | チャンネル数が極端に多い音声を処理すると整数オーバーフローから範囲外書き込みが起き、アプリの異常終了や任意コード実行につながるおそれがあります。1.28.10 以降、または各ディストリビューションの修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150139.json) |
 | 12/12 09:32 | **CVE-2026-84980**<br>Hestia Control Panel 1.9.7 未満 | バックアップ復元パラメータの引用処理の不備により、認証済みユーザーがシェルのメタ文字を混入させ root 権限で任意コマンドを実行できる。1.9.7 以降へ更新すること。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-84980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84980.json) |
 | 12/12 09:32 | **CVE-2026-150496**<br>Red Hat OpenShift Lightspeed(Lightspeed Operator の AgenticRun API) | AgenticRun API が Secret 参照や MCP エンドポイントを特権コントローラーで処理しうるため、テナントによる認証情報の漏えいや権限昇格につながるおそれがある。Red Hat の修正情報を確認し適用すること。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-150496 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150496.json) |
 | 12/12 09:32 | **CVE-2026-150494**<br>Red Hat OpenShift AI(RHODS/OpenDataHub Operator) | テナント名前空間の Secret を通じて OAuthClient を作成・削除させられ、一般ユーザーがクラスター全体の認証設定に影響を与えるおそれがある。Red Hat の修正情報を確認し適用すること。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-150494 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150494.json) |
