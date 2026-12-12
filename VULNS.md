@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 10:32(日本時間)
-- 登録: 11385 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 11:32(日本時間)
+- 登録: 11388 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 11:32 | **CVE-2026-62944**<br>MantisBT 2.28.4 未満 | HTML エクスポート画面で添付画像のファイル名がエスケープされず、細工したファイル名の画像をアップロードした認証済みユーザーが、閲覧した他のユーザーのブラウザで任意のスクリプトを実行させるおそれがあります(格納型XSS)。2.28.4 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-62944 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/62xxx/CVE-2026-62944.json) |
+| 12/12 11:32 | **CVE-2026-147543**<br>drylikov SupaNext CMS(コミット 74170af 以前、サポート終了) | Supabase データアクセス処理で認可チェックが欠けており、リモートから認証なしでデータの閲覧や改ざんが行われるおそれがあります。開発は終了しており修正版は出ないため、利用を中止して別の製品へ移行してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-147543 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147543.json) |
+| 12/12 11:32 | **CVE-2026-147537**<br>AnQiCMS 3.8.0〜3.8.4 | 検索機能(/search)のパラメータ q を通じて SQL インジェクションが可能で、リモートからデータベースの情報漏えいや改ざんにつながるおそれがあります。攻撃手法が公開されているため、3.8.5 以降へ早めに更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-147537 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147537.json) |
 | 12/12 10:32 | **CVE-2026-150516**<br>hacdias WebDAV 5.14.2〜5.15.1 未満 | コレクションへのリクエストに広いパスルールが適用され、保護されたディレクトリの閲覧や削除ができるおそれがあります(ユーザー設定がない場合は認証不要)。5.15.1 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150516 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150516.json) |
 | 12/12 10:32 | **CVE-2026-150515**<br>hacdias WebDAV 5.14.2 未満 | ドットセグメントを含むパスでパスルールを回避し、拒否されたファイルの読み書きや削除ができるおそれがあります。5.14.2 以降(5.15.1 推奨)へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150515 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150515.json) |
 | 12/12 10:32 | **CVE-2026-150514**<br>wollomatic socket-proxy 1.8.0〜1.13.0 未満 | バージョン指定なしの Docker API パスなどで -allowbindmountfrom の制限を回避し、ホストのディレクトリをマウントして読み書きできるおそれがあります。1.13.0 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150514 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150514.json) |
