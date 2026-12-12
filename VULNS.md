@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 07:32(日本時間)
-- 登録: 11473 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 08:32(日本時間)
+- 登録: 11479 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 08:32 | **CVE-2026-150765**<br>changedetection.io 0.71.3 未満 | CORS がすべてのオリジンを許可しているため、認証なしの既定構成では悪意あるサイト経由で API キーを読み取られ、監視設定を閲覧・改ざんされるおそれがあります。0.71.3 以降へ更新し、パスワード認証を有効にしてください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150765 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150765.json) |
+| 12/13 08:32 | **CVE-2026-150763**<br>ntfy 2.38.2 未満 | 管理者が設定したアンダースコアを含むワイルドカード権限の判定に誤りがあり、認証済みユーザーがトピックを予約して全員に読み書き権限を与え、キャッシュされた通知の漏えいや未認証での投稿を招くおそれがあります。2.38.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150763 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150763.json) |
+| 12/13 08:32 | **CVE-2026-150761**<br>Xiph.Org SpeexDSP 1.2.1 以前 | リサンプラーのフィルタ長計算に整数オーバーフローがあり、細工したサンプルレートを与えられるとヒープ外への書き込みでアプリが異常終了するおそれがあります。修正コミットを取り込んだ版へ更新するか、外部から指定されるサンプルレートを検証してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-150761 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150761.json) |
+| 12/13 08:32 | **CVE-2026-150462**<br>code-projects Inventory Management System 1.0 | ユーザー情報取得処理(fetchSelectedUser.php)の userid 引数に SQL インジェクションがあり、リモートからデータベースを不正に読み書きされるおそれがあり、攻撃手法も公開されています。修正版は未確認のため、インターネットへの公開を避けるか入力検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150462 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150462.json) |
+| 12/13 08:32 | **CVE-2026-150458**<br>BlackVue K970X Plus 1.003 | GPS 用 CGI の引数処理にスタックバッファオーバーフローがあり、リモートから任意コード実行や機器停止を招くおそれがあり、攻撃手法も公開されています。ベンダーの修正は未確認のため、ドライブレコーダーの Wi-Fi/ネットワーク接続を信頼できる範囲に限定してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150458 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150458.json) |
+| 12/13 08:32 | **CVE-2026-150457**<br>BlackVue DR590X-2CH 1.010 | Wi-Fi 設定(sta_ssid)の処理に OS コマンドインジェクションがあり、機器へ近接・ローカルにアクセスできる攻撃者に任意コマンドを実行されるおそれがあり、攻撃手法も公開されています。ベンダーの修正は未確認のため、機器への接続経路を制限してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-150457 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150457.json) |
 | 12/13 07:32 | **CVE-2026-150456**<br>Microweber 2.0.20 以前 | 認証の欠如により、リモートの未認証の攻撃者が本来保護された機能を操作できるおそれがあり、攻撃手法も公開されています。修正版の 2.0.21 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150456 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150456.json) |
 | 12/13 07:32 | **CVE-2026-150454**<br>NASA Core Flight System 7.0.2-rc2-oss 以前 | TO_LAB アプリのコマンド処理関数で入力検証が不十分なため、リモートから不正なコマンドを送られてシステム全体に影響が及ぶおそれがあり、攻撃手法も公開されています。ベンダーの修正は未確認のため、TO_LAB の無効化や地上局コマンド経路へのアクセス制限を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150454 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150454.json) |
 | 12/13 06:32 | **CVE-2026-150440**<br>PromtEngineer localGPT-Vision(コミット f9fa76c 以前) | app.py の chat 機能に認証がなく、session_id を指定するだけで他人のセッションを操作・閲覧されるおそれがあります。攻撃手法が公開済みで修正版がないため、外部ネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150440 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150440.json) |
