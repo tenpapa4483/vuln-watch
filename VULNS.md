@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 02:32(日本時間)
-- 登録: 11458 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 03:32(日本時間)
+- 登録: 11464 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 03:32 | **CVE-2026-150428**<br>ADSLR HV MB4P ファームウェア 20261112 以前 | ファームウェアアップロード処理に OS コマンドインジェクションがあり、遠隔から任意コマンドを実行される恐れがあります。ベンダーは未対応のため、管理画面を外部に公開せずアクセスを制限してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150428 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150428.json) |
+| 12/13 03:32 | **CVE-2026-144982**<br>Elixir mint 0.1.0 以上 1.12.0 未満 | 信頼ストアにエンドエンティティ証明書を含むクライアントで、ホスト名検証が行われず任意のホストになりすまされて通信を盗聴・改ざんされる恐れがあります。mint 1.12.0 以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144982.json) |
+| 12/13 03:32 | **CVE-2026-140329**<br>Elixir mint 0.1.0 以上 1.12.0 未満 | 悪意ある HTTP/2 サーバーが細切れの CONTINUATION フレームを送ることで、クライアント側のメモリを枯渇させサービス不能にできます。mint 1.12.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-140329 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140329.json) |
+| 12/13 03:32 | **CVE-2026-132151**<br>Red Hat Cluster Observability Operator coo-1.5 | 低権限の認証済みユーザーが観測リソースの設定を通じてオペレーターに他名前空間の Secret を読ませ、外部へ送出させて管理者権限を奪える可能性があります。RHSB-2026-022 に従って修正版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-132151 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132151.json) |
+| 12/13 03:32 | **CVE-2026-124957**<br>Red Hat Migration Toolkit for Virtualization(forklift-controller)mtv-2.11、2.12 | Conversion リソースを作成できるユーザーが、コントローラーの権限で任意の名前空間に Pod を作らせ、保護された Secret の取得やクラスタ管理者への昇格を行える可能性があります。RHSB-2026-022 に従い修正版を適用し、Conversion 作成権限を制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-124957 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124957.json) |
+| 12/13 03:32 | **CVE-2026-123146**<br>Red Hat OpenShift Virtualization(SSP operator)cnv-4.13 以降の各系列 | SSP リソース作成権限を持つユーザーが特権 ClusterRoleBinding を悪用し、他の名前空間の認証情報取得やクラスタ管理者への権限昇格を行える可能性があります。Red Hat の RHSB-2026-022 に従って修正版を適用し、SSP の作成権限を見直してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-123146 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123146.json) |
 | 12/12 23:33 | **CVE-2026-88874**<br>WWBN AVideo 29.1.0 未満 | ライブ配信の統計エンドポイントでパスワード確認が行われず、保護された配信のストリームキーや再生 URL を認証なしで取得されます。29.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-88874 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/88xxx/CVE-2026-88874.json) |
 | 12/12 23:33 | **CVE-2026-86430**<br>league/commonmark 0.6.0 以上 2.9.1 未満 | リンク参照ラベルの正規化処理の不備により、大量の括弧を含む Markdown で CPU を長時間占有させるサービス妨害が可能です。2.9.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-86430 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86430.json) |
 | 12/12 23:33 | **CVE-2026-77936**<br>Letta 0.16.8 以前(既定の compose.yaml) | 既定構成で API 認証が有効にならず、認証なしで全 API を呼び出してサーバー上で Python コードを実行されるおそれがあります。LETTA_SERVER_SECURE を設定し、ポートを外部に公開しないでください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-77936 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77936.json) |
