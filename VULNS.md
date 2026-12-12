@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 05:32(日本時間)
-- 登録: 11468 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 06:32(日本時間)
+- 登録: 11471 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 06:32 | **CVE-2026-150440**<br>PromtEngineer localGPT-Vision(コミット f9fa76c 以前) | app.py の chat 機能に認証がなく、session_id を指定するだけで他人のセッションを操作・閲覧されるおそれがあります。攻撃手法が公開済みで修正版がないため、外部ネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150440 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150440.json) |
+| 12/13 06:32 | **CVE-2026-150439**<br>OutSystems Ultimate PDF 15.0.1 以前(UltimatePDF_Management) | 管理用ページに認可チェックがなく、リモートから認証なしで管理機能を操作されるおそれがあります。攻撃手法が公開済みでベンダー未回答のため、管理画面へのアクセス制限や利用停止を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150439 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150439.json) |
+| 12/13 06:32 | **CVE-2024-5037**<br>Red Hat OpenShift Container Platform の Telemeter(4.12〜4.16 系の修正前ビルド) | JWT 認証時の発行者(iss)確認を偽造トークンで回避でき、条件が揃うと未認証で情報にアクセスされるおそれがあります。Red Hat の RHSA に従い修正済みビルドへ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2024-5037 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/5xxx/CVE-2024-5037.json) |
 | 12/13 04:32 | **CVE-2026-150712**<br>GNU a2ps 4.15.8 以前 | 委譲処理でファイル名が未エスケープのままコマンドに展開されるため、細工したファイル名を処理させると a2ps を実行したユーザー権限で任意コマンドが実行される恐れがあります。修正版への更新、または信頼できないファイル名を a2ps に渡さないようにしてください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-150712 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150712.json) |
 | 12/13 04:32 | **CVE-2026-150711**<br>D-Link DIR-865L rev A1 ファームウェア 1.08B01〜1.20B01 beta01 | 設定反映時のサービス名にシェル記号を含めると root 権限で任意コマンドが実行される OS コマンドインジェクションがあります(管理者認証が必要)。サポート終了製品のため、後継機種への置き換えと管理画面へのアクセス制限を検討してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150711 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150711.json) |
 | 12/13 04:32 | **CVE-2026-150705**<br>goshs 2.1.1〜2.1.9 | ACLファイル(.goshs)が読めない場合に一括ダウンロード処理が認可を素通りし、認証なしで保護されたファイルをZIPで取得される恐れがあります。修正版へ更新し、ACLファイルの権限と書式を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150705 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150705.json) |
