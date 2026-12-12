@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 17:32(日本時間)
-- 登録: 11398 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 18:32(日本時間)
+- 登録: 11401 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 18:32 | **CVE-2026-92614**<br>WordPress プラグイン Events Manager 7.4.3 以前 | 同梱の OAuth 認可サーバーで任意のクライアント登録と偽装した同意画面が可能なため、ログイン中の管理者をだまして承認させるとアプリケーションパスワードが攻撃者に渡り、アカウントを乗っ取られるおそれがあります。7.4.4 以降へ更新し、不審なアプリケーションパスワードを削除してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-92614 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92614.json) |
+| 12/12 18:32 | **CVE-2026-150561**<br>WordPress プラグイン Smart Marketing SMS and Newsletters Forms 5.2.1 未満 | CSRF 対策の不備により、管理者が細工されたページを開くと意図しない操作を実行させられ、設定の改ざんやサービス停止につながるおそれがあります。5.2.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150561 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150561.json) |
+| 12/12 18:32 | **CVE-2025-8387**<br>WordPress プラグイン Zombify 1.7.5 以前 | アップロード処理でファイル形式を検証していないため、認証なしの攻撃者が任意のファイルをサーバーに置き、遠隔コード実行に至るおそれがあります。修正版が出ていれば更新し、なければプラグインの無効化・削除を検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2025-8387 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/8xxx/CVE-2025-8387.json) |
 | 12/12 16:32 | **CVE-2026-150608**<br>nvm(Node Version Manager)install.sh 0.2.0 以上 0.42.0 未満 | install.sh を信頼できないディレクトリ内で実行すると、git clone が URL と同名の相対パスを優先し、悪意あるリポジトリを nvm として導入して以後のシェルで実行させられるおそれがあります。0.42.0 の install.sh を使い、安全なディレクトリで実行してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-150608 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150608.json) |
 | 12/12 16:32 | **CVE-2026-150603**<br>nvm(Node Version Manager)0.2.0 以上 0.42.0 未満 | 同一バージョンの install が重なった際に、チェックサム検証後のアーカイブを差し替えられる競合状態があり、ダウンロード元を制御できる攻撃者が改ざんした Node.js を導入させるおそれがあります。0.42.0 へ更新し、信頼できるミラーのみを使ってください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150603.json) |
 | 12/12 16:32 | **CVE-2026-150602**<br>nvm(Node Version Manager)0.14.0 以上 0.42.0 未満 | nvm が npm をカレントディレクトリで実行するため、信頼できないリポジトリ内の .npmrc によってログ出力先の操作や任意パッケージのインストールが行われ、条件次第で任意コマンド実行に至るおそれがあります。0.42.0 へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-150602 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150602.json) |
