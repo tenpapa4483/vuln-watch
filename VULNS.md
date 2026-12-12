@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/12 20:32(日本時間)
-- 登録: 11408 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/12 21:32(日本時間)
+- 登録: 11411 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/12 21:32 | **CVE-2026-9020**<br>WordPress プラグイン MemberHero – Simple User Registration & Login 6.8 以前 | 登録処理で権限(role)の検証が欠けており、攻撃者が管理者権限のアカウントを作成してサイト全体を乗っ取るおそれがあります。修正版へ更新し、更新できない場合はプラグインを無効化して不審な管理者アカウントがないか確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-9020 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9020.json) |
+| 12/12 21:32 | **CVE-2026-132253**<br>WordPress プラグイン wpDataTables 6.6.1.2 以前 | Excel 取り込み機能でファイル種別を検証しないため、表の編集権限を委任された購読者以上のユーザーが実行可能ファイルを置き、遠隔コード実行に至るおそれがあります。修正版へ更新し、低権限ロールへの edit_tables / create_tables 付与を見直してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132253 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132253.json) |
+| 12/12 21:32 | **CVE-2026-121654**<br>WordPress プラグイン Complianz GDPR/CCPA Cookie Consent 7.5.8 以前 | コメント投稿経由で外部の細工画像をサーバー側で取得・変換させる不備があり、ImageMagick 6 で SVG が有効な環境では認証なしでサーバー上の任意のファイルを読み取られるおそれがあります。修正版へ更新し、ImageMagick の SVG 処理を無効化することも検討してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-121654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121654.json) |
 | 12/12 20:32 | **CVE-2026-148645**<br>WordPress プラグイン Snitch 1.2.2 未満 | 入力値の無害化が不十分なため格納型クロスサイトスクリプティングが起き、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。1.2.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148645 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148645.json) |
 | 12/12 19:32 | **CVE-2026-150288**<br>Imou LC-TA4D ファームウェア 3.010.0000000.1.R.250704 | RTSP の OPTIONS ヘッダー処理で資源の割り当てが制限されておらず、遠隔から認証なしでサービス停止を起こされるおそれがあります(攻撃手法は公開済み、ベンダー未対応)。RTSP ポートを外部に公開せず、信頼できるネットワークに限定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150288 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150288.json) |
 | 12/12 19:32 | **CVE-2026-148661**<br>WordPress プラグイン Fluent Booking 2.7.0 未満 | 予約機能に格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。2.7.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148661 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148661.json) |
