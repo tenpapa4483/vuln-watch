@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 03:32(日本時間)
-- 登録: 11464 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 04:32(日本時間)
+- 登録: 11468 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 04:32 | **CVE-2026-150712**<br>GNU a2ps 4.15.8 以前 | 委譲処理でファイル名が未エスケープのままコマンドに展開されるため、細工したファイル名を処理させると a2ps を実行したユーザー権限で任意コマンドが実行される恐れがあります。修正版への更新、または信頼できないファイル名を a2ps に渡さないようにしてください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-150712 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150712.json) |
+| 12/13 04:32 | **CVE-2026-150711**<br>D-Link DIR-865L rev A1 ファームウェア 1.08B01〜1.20B01 beta01 | 設定反映時のサービス名にシェル記号を含めると root 権限で任意コマンドが実行される OS コマンドインジェクションがあります(管理者認証が必要)。サポート終了製品のため、後継機種への置き換えと管理画面へのアクセス制限を検討してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-150711 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150711.json) |
+| 12/13 04:32 | **CVE-2026-150705**<br>goshs 2.1.1〜2.1.9 | ACLファイル(.goshs)が読めない場合に一括ダウンロード処理が認可を素通りし、認証なしで保護されたファイルをZIPで取得される恐れがあります。修正版へ更新し、ACLファイルの権限と書式を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150705 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150705.json) |
+| 12/13 04:32 | **CVE-2026-130877**<br>Red Hat OpenShift 向け External Secrets Operator | シークレット管理権限を持つ認証済みユーザーがプロバイダ設定を細工すると、コントローラのサービスアカウントトークンを外部に送らせて奪取でき、クラスタ全体の管理権限を得られる恐れがあります。Red Hat のアドバイザリに従い修正版へ更新し、シークレット管理権限の付与範囲を見直してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-130877 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130877.json) |
 | 12/13 03:32 | **CVE-2026-150428**<br>ADSLR HV MB4P ファームウェア 20261112 以前 | ファームウェアアップロード処理に OS コマンドインジェクションがあり、遠隔から任意コマンドを実行される恐れがあります。ベンダーは未対応のため、管理画面を外部に公開せずアクセスを制限してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150428 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150428.json) |
 | 12/13 03:32 | **CVE-2026-144982**<br>Elixir mint 0.1.0 以上 1.12.0 未満 | 信頼ストアにエンドエンティティ証明書を含むクライアントで、ホスト名検証が行われず任意のホストになりすまされて通信を盗聴・改ざんされる恐れがあります。mint 1.12.0 以降へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144982.json) |
 | 12/13 03:32 | **CVE-2026-140329**<br>Elixir mint 0.1.0 以上 1.12.0 未満 | 悪意ある HTTP/2 サーバーが細切れの CONTINUATION フレームを送ることで、クライアント側のメモリを枯渇させサービス不能にできます。mint 1.12.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-140329 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140329.json) |
