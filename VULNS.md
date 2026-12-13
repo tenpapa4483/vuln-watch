@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 15:32(日本時間)
-- 登録: 11490 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 16:32(日本時間)
+- 登録: 11492 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 16:32 | **CVE-2026-148818**<br>WordPress プラグイン iConvert Promoter(1.3.0 以前) | iConvert Promoter にクロスサイトリクエストフォージェリ(CSRF)があり、ログイン中の管理者が細工したリンクを開くと、意図しない操作を実行させられるおそれがあります。修正版の提供状況を確認し、提供がなければプラグインの無効化・削除を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148818 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148818.json) |
+| 12/13 16:32 | **CVE-2026-148749**<br>WordPress プラグイン NotificationX(3.4.1 より前) | NotificationX にクロスサイトリクエストフォージェリ(CSRF)があり、ログイン中の管理者が細工したページを開くと、意図しない設定変更などの操作を実行させられるおそれがあります。3.4.1 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148749 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148749.json) |
 | 12/13 14:32 | **CVE-2026-111176**<br>Zephyr RTOS の PTP スタック(3.7.0〜4.3.1、4.4.x) | 境界クロック構成で PTP 管理メッセージを転送する際の処理に欠陥があり、認証なしのリモート攻撃者が任意アドレスのデータを書き換えて機器をクラッシュさせたり、カーネルデータを破壊したりするおそれがあります。修正版の 4.3.2 または 4.5.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [GHSA-v86r-5vw6-jvrg (Zephyr Project security advisory)](https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-v86r-5vw6-jvrg)<br>[CVE-2026-111176 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111176.json) |
 | 12/13 11:32 | **CVE-2026-151042**<br>FFmpeg 9.1 以前(dctdnoiz フィルター) | dctdnoiz フィルターが平面 RGB(GBRP)映像の境界をコピーする際にプレーン外へ書き込み、クラッシュや任意コード実行に至るおそれがあります。修正版へ更新し、信頼できない映像の処理に注意してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-151042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151042.json) |
 | 12/13 11:32 | **CVE-2026-151041**<br>FFmpeg 9.1 以前(dctdnoiz フィルター) | dctdnoiz フィルターでブロックより幅の狭い映像と特定の overlap 設定を与えると処理幅が計算を誤り、範囲外書き込みでクラッシュや任意コード実行に至るおそれがあります。修正版へ更新してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-151041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151041.json) |
