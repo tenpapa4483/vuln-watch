@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 00:32(日本時間)
-- 登録: 11524 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 01:32(日本時間)
+- 登録: 11529 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 01:32 | **CVE-2026-150725**<br>D-Link E15 1.20.01 | httpd のログイン処理に NULL ポインタ参照があり、遠隔から機器のWebサービスを停止させられるおそれがあります。実証情報が公開済みのため、管理画面へのアクセスを信頼できるネットワークに限定し、ベンダーの修正版を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150725.json) |
+| 12/14 01:32 | **CVE-2026-150724**<br>D-Link E15 1.20 | httpd の NTPServer 設定処理に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。実証情報が公開済みのため、管理画面を外部に公開しないなどの対策を取り、ベンダーの修正版を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150724 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150724.json) |
+| 12/14 01:32 | **CVE-2026-150723**<br>Kinode Sovereign OS 0.2.6 以前(0.2.28 で修正) | Discovery Handler の lan_http 関数に整数オーバーフローがあり、遠隔からの細工された通信でメモリ破壊などを引き起こされるおそれがあります。0.2.28 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150723 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150723.json) |
+| 12/14 01:32 | **CVE-2026-148781**<br>WordPress プラグイン Ads by WPQuads 3.0.7 未満 | 格納型クロスサイトスクリプティングがあり、管理画面やサイト閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。3.0.7 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148781 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148781.json) |
+| 12/14 01:32 | **CVE-2026-144105**<br>WordPress プラグイン JS Help Desk 5.1.1 未満 | 入力値の無害化が不十分で格納型クロスサイトスクリプティングが起き、閲覧者のブラウザで不正なスクリプトが実行されるおそれがあります。5.1.1 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144105 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144105.json) |
 | 12/14 00:32 | **CVE-2026-151073**<br>D-Link DIR-820LW rev A1 ファームウェア 1.01ALB12 以前 | mydlink 関連の処理で api_page パラメータにOSコマンドインジェクションがあり、認証なしで root 権限の任意コマンドを実行されるおそれがあります。サポート状況を確認し、修正がなければ機器の置き換えを検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151073 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151073.json) |
 | 12/14 00:32 | **CVE-2026-151068**<br>Celery 5.7.0 以前(CouchDB バックエンド) | CouchDB バックエンドが https 指定を無視して http で接続するため、通信経路上の攻撃者に認証情報やタスク結果を盗聴されるおそれがあります。修正版を待つ間は CouchDB 接続を信頼できるネットワーク内に限定してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-151068 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151068.json) |
 | 12/14 00:32 | **CVE-2026-151067**<br>pypiserver 2.4.3 以前 | /RPC2 への巨大な XML-RPC リクエストを無制限に解析するため、認証なしでメモリやCPUを枯渇させられサービス停止につながるおそれがあります。修正版への更新や、リバースプロキシでのリクエストサイズ制限を行ってください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-151067 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151067.json) |
