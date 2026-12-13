@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 17:32(日本時間)
-- 登録: 11497 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 18:32(日本時間)
+- 登録: 11499 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 18:32 | **CVE-2026-150636**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 まで) | 教員登録処理(registerTeacherProcess.php の tIC パラメータ)に SQL インジェクションがあり、遠隔から認証なしでデータベースの閲覧・改ざんをされるおそれがあります(攻撃コードは公開済み)。修正の有無を確認し、利用中ならインターネットからのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150636 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150636.json) |
+| 12/13 18:32 | **CVE-2026-150635**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 まで) | 園児登録処理(registerStudentProcess.php の stdMKN パラメータ)に SQL インジェクションがあり、遠隔から認証なしでデータベースの閲覧・改ざんをされるおそれがあります(攻撃コードは公開済み)。修正の有無を確認し、利用中ならインターネットからのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150635 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150635.json) |
 | 12/13 17:32 | **CVE-2026-150634**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 まで) | registerParentProcess.php の引数 ic の処理に SQL インジェクションがあり、リモートからデータベースの情報を読み取られたり改ざんされたりするおそれがあります。公開された攻撃手法があるとされるため、修正が出るまで公開を止めるなどの対策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150634 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150634.json) |
 | 12/13 17:32 | **CVE-2026-148819**<br>WordPress プラグイン Web3 Cryptocurrency Payments by DePay for WooCommerce(3.0.7 以前) | DePay for WooCommerce にクロスサイトリクエストフォージェリ(CSRF)があり、ログイン中の管理者が細工したリンクを開くと設定変更などの操作を実行させられるおそれがあります。修正版の提供状況を確認し、なければプラグインの無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148819 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148819.json) |
 | 12/13 17:32 | **CVE-2026-148761**<br>WordPress プラグイン WP Posts Carousel(2.3.1 より前) | WP Posts Carousel にクロスサイトリクエストフォージェリ(CSRF)があり、ログイン中の管理者が細工したページを開くと意図しない操作を実行させられるおそれがあります。2.3.1 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148761 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148761.json) |
