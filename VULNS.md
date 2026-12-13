@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 01:32(日本時間)
-- 登録: 11529 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 02:32(日本時間)
+- 登録: 11533 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 02:32 | **CVE-2026-148787**<br>WordPress プラグイン Realtyna Organic IDX 5.6.2 未満 | 反射型クロスサイトスクリプティングがあり、細工されたリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。5.6.2 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148787 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148787.json) |
+| 12/14 02:32 | **CVE-2026-126603**<br>Crafty Controller 4.7.0〜4.11.0 | Webhook APIの権限確認が不十分で、ログイン済みの攻撃者が他サーバーのWebhook設定を改変できるおそれがあります。4.11.0 より新しい修正版に更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-126603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126603.json) |
+| 12/14 02:32 | **CVE-2026-114465**<br>Crafty Controller 4.7.0〜4.11.0 | サーバータスクAPIの権限確認が不十分で、ログイン済みの攻撃者が権限のないサーバーのスケジュールタスクを改変できるおそれがあります。4.11.0 より新しい修正版に更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-114465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/114xxx/CVE-2026-114465.json) |
+| 12/14 02:32 | **CVE-2026-112367**<br>Crafty Controller 4.2.0〜4.11.0 | APIキー作成APIの権限確認が不十分で、ログイン済みの攻撃者が権限昇格を行えるおそれがあります。4.11.0 より新しい修正版に更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-112367 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112367.json) |
 | 12/14 01:32 | **CVE-2026-150725**<br>D-Link E15 1.20.01 | httpd のログイン処理に NULL ポインタ参照があり、遠隔から機器のWebサービスを停止させられるおそれがあります。実証情報が公開済みのため、管理画面へのアクセスを信頼できるネットワークに限定し、ベンダーの修正版を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150725.json) |
 | 12/14 01:32 | **CVE-2026-150724**<br>D-Link E15 1.20 | httpd の NTPServer 設定処理に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。実証情報が公開済みのため、管理画面を外部に公開しないなどの対策を取り、ベンダーの修正版を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-150724 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150724.json) |
 | 12/14 01:32 | **CVE-2026-150723**<br>Kinode Sovereign OS 0.2.6 以前(0.2.28 で修正) | Discovery Handler の lan_http 関数に整数オーバーフローがあり、遠隔からの細工された通信でメモリ破壊などを引き起こされるおそれがあります。0.2.28 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-150723 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150723.json) |
