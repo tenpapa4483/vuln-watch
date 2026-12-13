@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/13 22:31(日本時間)
-- 登録: 11510 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/13 23:32(日本時間)
+- 登録: 11511 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/13 23:32 | **CVE-2026-150717**<br>PureVPN for macOS 7.2.1 以前(HelperTool) | macOS版PureVPNの特権ヘルパー(com.purevpn.macapp.HelperTool)が呼び出し元を認証しないため、ローカルの一般ユーザーが権限昇格できるおそれがあります。実証コードが公開されておりベンダーの対応も未確認のため、不要なら削除し、修正版の提供を確認してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-150717 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150717.json) |
 | 12/13 19:32 | **CVE-2026-150637**<br>PHPGurukul User Management System 1.0 | 管理画面ログイン(/ums-sp/admin/index.php の Username パラメータ)に SQL インジェクションがあり、遠隔から認証なしでデータベースを閲覧・改ざんされるおそれがあります(攻撃コードは公開済み)。修正版がなければ公開を停止するかアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150637 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150637.json) |
 | 12/13 19:32 | **CVE-2026-148803**<br>WordPress プラグイン Hippoo Mobile App for WooCommerce 1.13.3 より前 | クロスサイトリクエストフォージェリがあり、ログイン中の管理者が細工されたページを開くと意図しない操作をさせられるおそれがあります。1.13.3 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148803.json) |
 | 12/13 19:32 | **CVE-2026-148799**<br>WordPress プラグイン King Addons for Elementor 51.1.91 より前 | 信頼できないデータのデシリアライズ(PHP オブジェクトインジェクション)があり、低権限のログインユーザーによって任意コード実行などにつながるおそれがあります。51.1.91 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148799 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148799.json) |
