@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 17:32(日本時間)
-- 登録: 11581 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 18:32(日本時間)
+- 登録: 11586 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 18:32 | **CVE-2026-150558**<br>News Kit Elementor Addons(WordPress プラグイン)1.5.1 未満 | 反射型XSSにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。1.5.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150558 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150558.json) |
+| 12/14 18:32 | **CVE-2026-148642**<br>ECPay Ecommerce for WooCommerce(WordPress プラグイン)1.1.2612081 未満 | 格納型XSSにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.1.2612081 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148642 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148642.json) |
+| 12/14 18:32 | **CVE-2026-141187**<br>Anthology Blackboard Learn (Ultra)(レガシーメッセージ機能) | XSLT/XMLファイルの検証不備による格納型XSSで、低権限の利用者が細工したファイルを開いた被害者のアカウントを乗っ取るおそれがあります。ベンダーが提供する修正を適用してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-141187 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141187.json) |
+| 12/14 18:32 | **CVE-2026-138438**<br>RackTables 0.22.0 まで(インストーラ) | install.php の mysql_username 引数の処理不備により、遠隔からコードを注入されるおそれがあり、攻撃コードも公開されています。修正版は未提供のため、インストール完了後は install.php へのアクセスを遮断または削除してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-138438 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138438.json) |
+| 12/14 18:32 | **CVE-2026-121015**<br>Shiptimize for WooCommerce(WordPress プラグイン)3.1.86 まで | 未認証の攻撃者がブラインドSQLインジェクションによりデータベースの情報を読み取るおそれがあります。修正版が提供され次第更新し、それまではプラグインの無効化を検討してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-121015 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121015.json) |
 | 12/14 17:32 | **CVE-2026-150813**<br>GrowChief 0.3.0 まで | docker-compose.yml の既定のJWT署名鍵がハードコードされており、遠隔から認証トークンを偽造されるおそれがあります。修正版は未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150813.json) |
 | 12/14 17:32 | **CVE-2026-150812**<br>fastapi-langgraph-agent-production-ready-template(コミット 8acf495 まで) | docker-compose.yml にJWT署名鍵がハードコードされており、遠隔からトークンを偽造されるおそれがあります。修正パッチ(3aa4112)を適用し、鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150812 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150812.json) |
 | 12/14 17:32 | **CVE-2026-150811**<br>piupuer gin-web 1.2.0〜1.2.3 | JWT認証の設定ファイルに署名鍵がハードコードされており、遠隔からトークンを偽造して認証を回避されるおそれがあります。修正版は未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150811 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150811.json) |
