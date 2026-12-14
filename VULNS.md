@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 14:32(日本時間)
-- 登録: 11570 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 15:32(日本時間)
+- 登録: 11571 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 15:32 | **CVE-2026-150802**<br>DoltHub dolt 2.4.2 以前(remotesrv) | remotesrv コンポーネントの ServeHTTP にパストラバーサルがあり、リモートから想定外のファイルにアクセスされるおそれがあります。攻撃手法が公開済みのため、修正済みの 2.5.0 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150802.json) |
 | 12/14 14:32 | **CVE-2026-19198**<br>Akaunting 3.1.21 | BulkActions の処理で権限確認が不十分なため、ユーザー管理権限のない管理画面ユーザーが他ユーザーの権限変更や削除を行えるおそれがあります。Akaunting 3.2.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-19198 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19198.json) |
 | 12/14 14:32 | **CVE-2026-150796**<br>nfdump 1.7.10 以前(IPFIX パーサー) | IPFIX テンプレート処理にメモリリークがあり、細工したフローデータを送られるとメモリを使い果たしてサービス停止に陥るおそれがあります。修正コミット(b945a32)を含む版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150796.json) |
 | 12/14 14:32 | **CVE-2026-150795**<br>TOTOLINK A950RG 4.1.2cu.5204_B20210112 / 4.1.2cu.5268_B20221104 | /bin/cste_sub にスタックバッファオーバーフローがあり、リモートから任意のコードを実行されるおそれがあります。攻撃手法が公開済みのため、管理画面を外部に公開しないなどの対策や機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150795 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150795.json) |
