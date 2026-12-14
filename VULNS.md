@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 11:32(日本時間)
-- 登録: 11562 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 12:32(日本時間)
+- 登録: 11564 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 12:32 | **CVE-2026-150787**<br>SourceCodester Computer Repair Shop Management System 1.0 | 管理画面のユーザー管理ページ(manage_user.php)の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃手法が公開済みのため、公開環境での利用停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150787 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150787.json) |
+| 12/14 12:32 | **CVE-2026-150786**<br>LyricTian gin-admin 10.0.0〜10.0.2(JWT 認証) | 開発用設定に JWT 署名鍵がハードコードされており、リモートから認証なしでトークンを偽造されるおそれがあります。攻撃手法が公開済みで修正版が未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150786 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150786.json) |
 | 12/14 11:32 | **CVE-2026-151186**<br>mcp-memory-service 12.4.0 以上 12.11.0 未満 | auto_extract 機能の認可不備により、特定ストアのみ書き込み権限を持つクライアントが他のストアのメモリを追加・置き換えできるおそれがあります。12.11.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151186 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151186.json) |
 | 12/14 11:32 | **CVE-2026-151185**<br>Vim 9.2.0839 以上 9.2.1346 未満 | PowerShell 用 ftplugin のヘルプ参照(K キー)でエスケープが不十分なため、細工したスクリプト上で操作すると任意の PowerShell コードを実行されるおそれがあります。9.2.1346 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-151185 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151185.json) |
 | 12/14 11:32 | **CVE-2026-151184**<br>YurunHttp 5.1.1 未満(Swoole ハンドラ) | Swoole ハンドラの HTTP/2 接続で証明書検証が適用されず、中間者攻撃により通信を盗聴・改ざんされるおそれがあります。5.1.1 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-151184 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151184.json) |
