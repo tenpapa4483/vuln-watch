@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 08:33(日本時間)
-- 登録: 11539 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 09:32(日本時間)
+- 登録: 11541 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 09:32 | **CVE-2026-150774**<br>the-momentum open-wearables 0.10.0 以前(0.11.0 で修正) | 管理者アカウントを初期作成する処理(seed_admin)にハードコードされた認証情報があり、リモートから管理者として不正にログインされるおそれがあります。攻撃手法が公開されているため、0.11.0 以降へ更新し、管理者パスワードを変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE.org: CVE-2026-150774](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150774.json) |
+| 12/14 09:32 | **CVE-2026-150773**<br>oomol-lab open-connector 1.9.9 以前(1.10.0 で修正) | ローカル認証ミドルウェアのトークン検証処理(hasValidToken)に不備があり、リモートから認証を回避されるおそれがあります。攻撃手法が公開されているため、1.10.0 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE.org: CVE-2026-150773](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150773.json) |
 | 12/14 08:33 | **CVE-2026-150772**<br>whiteguo233 OpenBiliClaw 0.3.228 以前(0.3.229 で修正) | API の update_config 関数に認証がなく、リモートから設定を書き換えられるおそれがあります。攻撃手法が公開されているため、0.3.229 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150772 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150772.json) |
 | 12/14 08:33 | **CVE-2026-150771**<br>whiteguo233 OpenBiliClaw 0.3.228 以前(0.3.229 で修正) | API の bilibili_auth_export 関数に認証がなく、リモートから Bilibili の認証情報を取り出されるおそれがあります。攻撃手法が公開されているため、0.3.229 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150771 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150771.json) |
 | 12/14 08:33 | **CVE-2026-150770**<br>EKKOLearnAI ekko-studio 0.8.41 以前 | 初期の特権管理者を作成する処理(bootstrapDefaultSuperAdmin)にハードコードされた認証情報があり、リモートから管理者としてログインされるおそれがあります。攻撃手法が公開済みで修正版も未提供のため、初期管理者のパスワード変更や外部公開の停止を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150770 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150770.json) |
