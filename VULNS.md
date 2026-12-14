@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 15:32(日本時間)
-- 登録: 11571 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 16:32(日本時間)
+- 登録: 11577 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 16:32 | **CVE-2026-151197**<br>2100 Technology 電子公文書管理システム 5.0.1〜5.0.1.64 未満 | 認証処理に不備があり、未認証のリモート攻撃者が認証を回避して公文書の添付ファイルにアクセスするおそれがあります。5.0.1.64 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-151197 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151197.json) |
+| 12/14 16:32 | **CVE-2026-150808**<br>hooparam ownphotos 0.1 / 0.2.0-rc | docker-compose.yml に暗号鍵が固定値で含まれており、リモートから認証情報を偽造されるおそれがあります。修正版は未提供のため、鍵を独自の値へ変更するか利用を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150808 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150808.json) |
+| 12/14 16:32 | **CVE-2026-150807**<br>lxf746 any-auto-register(コミット a6e481e まで) | customer_portal_api の設定で PORTAL_JWT_SECRET が固定値になっており、リモートからトークンを偽造されポータルへ不正アクセスされるおそれがあります。修正版は未提供のため、秘密鍵を独自の値に置き換えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150807 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150807.json) |
+| 12/14 16:32 | **CVE-2026-150806**<br>eddycjy go-gin-example(コミット 4f5174c まで) | conf/app.ini に JWT 署名鍵が固定値で記述されており、トークン偽造による認証回避のおそれがあります。修正版は未提供のため、利用する場合は署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150806 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150806.json) |
+| 12/14 16:32 | **CVE-2026-150805**<br>linnovate mean(コミット 5c12e13 まで) | docker-compose.yml に JWT_SECRET が固定値で埋め込まれており、第三者が正規のJWTを偽造して認証を回避するおそれがあります。攻撃手法が公開済みで修正版は未提供のため、デプロイ時に独自の秘密鍵へ必ず置き換えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150805.json) |
+| 12/14 16:32 | **CVE-2026-150804**<br>open-gsd gsd-core 1.24.0 以前(gsd-mcp-server) | gsd-mcp-server の createStateIO で path 引数の検証が不十分なパストラバーサルがあり、リモートから任意のファイルを読み書きされるおそれがあります。攻撃手法が公開済みのため、修正コミット(96844df)を含む版へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150804 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150804.json) |
 | 12/14 15:32 | **CVE-2026-150802**<br>DoltHub dolt 2.4.2 以前(remotesrv) | remotesrv コンポーネントの ServeHTTP にパストラバーサルがあり、リモートから想定外のファイルにアクセスされるおそれがあります。攻撃手法が公開済みのため、修正済みの 2.5.0 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150802.json) |
 | 12/14 14:32 | **CVE-2026-19198**<br>Akaunting 3.1.21 | BulkActions の処理で権限確認が不十分なため、ユーザー管理権限のない管理画面ユーザーが他ユーザーの権限変更や削除を行えるおそれがあります。Akaunting 3.2.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-19198 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19198.json) |
 | 12/14 14:32 | **CVE-2026-150796**<br>nfdump 1.7.10 以前(IPFIX パーサー) | IPFIX テンプレート処理にメモリリークがあり、細工したフローデータを送られるとメモリを使い果たしてサービス停止に陥るおそれがあります。修正コミット(b945a32)を含む版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150796.json) |
