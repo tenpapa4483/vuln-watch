@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 02:32(日本時間)
-- 登録: 11695 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 03:32(日本時間)
+- 登録: 11701 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 03:32 | **CVE-2026-151172**<br>oretnom23 php-travel-agency-system(コミット 4e28b8f 以前) | 管理者追加処理(admin/new_admin_insert.php)に SQL インジェクションがあり、遠隔からデータベースを操作される恐れがあり、攻撃手法も公開されています。開発者の修正は未提供のため、公開環境での利用を避けるか、入力検証やアクセス制限で保護してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151172 (CVE Record, VulDB)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151172.json) |
+| 12/15 03:32 | **CVE-2026-150272**<br>AWS Systems Manager の AWS-ApplyChefRecipes ドキュメント(Chef Client 11、および 2026-11-03 以前の Chef Client 12) | ドキュメント実行中に動く Chef ローカルモードサーバに認証がなく、ローカルユーザーが root 権限で任意のコードを実行できる恐れがあります。ドキュメントのバージョンを $DEFAULT または $LATEST にし、Chef Client 11 を使っている場合は 13 以降へ移行してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-150272 (CVE Record, AWS)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150272.json) |
+| 12/15 03:32 | **CVE-2026-149184**<br>GitHub CodeQL CLI 2.5.6 以上 2.27.7 未満 | ビルドトレース付きでデータベースを作成すると、レジストリ認証やリポジトリ用のトークンがトレースファイルやログに書き込まれ、漏えいする恐れがあります。2.27.7 以降へ更新し、該当トークンを使った環境では作成済みデータベースの確認とトークンの再発行を行ってください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-149184 (CVE Record, GitHub)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149184.json) |
+| 12/15 03:32 | **CVE-2026-148129**<br>Order Delivery Date for WooCommerce(WordPress プラグイン)5.0.0 未満 | クロスサイトリクエストフォージェリにより、管理者が細工したページを開くと意図しない設定変更などの操作を実行させられる恐れがあります。5.0.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-148129 (CVE Record, Patchstack)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148129.json) |
+| 12/15 03:32 | **CVE-2026-147453**<br>Eclipse Mojarra 2.3.3.102〜4.0.31 / 4.1.0〜4.1.22 / 5.0.0-M1〜5.0.0-M14 | Facelets の c:set タグが本文を二重に式言語として評価するため、利用者が影響できる値を含むと、サーバ上で任意の EL 式を実行される恐れがあります。修正版(4.0.32、4.1.23、5.0.0-M15 など)へ更新し、c:set の本文に外部入力を使っていないか確認してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-147453 (CVE Record, Eclipse)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147453.json) |
+| 12/15 03:32 | **CVE-2025-7365**<br>Keycloak 26.0.13 未満 / 26.2.0〜26.2.5(Red Hat build of Keycloak 26 を含む) | IdP ログイン時のアカウント統合の流れで、攻撃者がメールアドレスを被害者のものに書き換えて確認メールを送らせ、被害者がリンクを押すとアカウントを乗っ取られる恐れがあります。修正版へ更新し、心当たりのない確認メールのリンクを押さないよう周知してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2025-7365 (CVE Record, Red Hat)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/7xxx/CVE-2025-7365.json) |
 | 12/15 02:32 | **CVE-2026-151688**<br>Systerel S2OPC 0.6.0 以上 1.7.4 未満 | インデックス範囲付き書き込みサービスでの型の取り違えにより、認可されたクライアントが OPC UA サーバーのメモリを破壊できるおそれがあります。1.7.4 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-151688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151688.json) |
 | 12/15 02:32 | **CVE-2026-151682**<br>Red Hat Ansible Automation Orchestrator 2026(Automation Orchestrator Operator) | テナントが指定したイングレスのホスト名がオペレーターの広い権限で Route に反映されるため、カスタムホストの認可を回避されるおそれがあり、Secret 由来の情報が一部漏れる可能性もあります。Red Hat のセキュリティ情報(RHSB-2026-022)に従い対処してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151682 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151682.json) |
 | 12/15 02:32 | **CVE-2026-151681**<br>Red Hat Self-service automation portal 2(Automation Portal Operator) | テナントが作成したポータルリソースを通じて、テナント自身の権限を超えるオペレーター権限で RHDH オペレーターがクラスタにインストールされるおそれがあります。Red Hat のセキュリティ情報(RHSB-2026-022)を確認し、修正版を適用してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151681.json) |
