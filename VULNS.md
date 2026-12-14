@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 20:32(日本時間)
-- 登録: 11610 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 21:32(日本時間)
+- 登録: 11618 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 21:32 | **CVE-2026-5763**<br>QEMU(virtio-scsi、IOThread 使用時。Red Hat Enterprise Linux 6〜10 の qemu-kvm ほか) | virtio-scsi の cdb_size の競合状態により、ゲストがホスト側のヒープバッファをあふれさせ、ホスト上で任意コードを実行できるおそれがあります。ディストリビューションの更新版を適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-5763 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/5xxx/CVE-2026-5763.json) |
+| 12/14 21:32 | **CVE-2026-151109**<br>CXWorld CapFrameX 1.9.0〜1.9.2(PMC Reader Plugin / WinRing0x64.sys) | 同梱の WinRing0 ドライバの権限設定不備により、ローカルの攻撃者が権限昇格できるおそれがあり、攻撃手法も公開されています。ベンダーの応答がないため、不要ならアンインストールを検討してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-151109 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151109.json) |
+| 12/14 21:32 | **CVE-2026-151108**<br>MSI Gaming App 6.2.0.98(WinRing0x64.sys) | 同梱の WinRing0 ドライバの権限設定不備により、ローカルの攻撃者がカーネル権限相当の操作で権限昇格できるおそれがあります。ベンダーの応答がないため、不要ならアンインストールを検討してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-151108 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151108.json) |
+| 12/14 21:32 | **CVE-2026-144899**<br>NACEX module for PrestaShop(最新版より前) | モジュールのログに NACEX のログイン資格情報や顧客の配送情報が平文で記録され、未認証の第三者がそのログを取得できるおそれがあります。最新版へ更新し、ログの削除と資格情報の変更を行ってください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-144899 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144899.json) |
+| 12/14 21:32 | **CVE-2026-141963**<br>Joomla Content Editor (JCE) 2.9.90〜2.9.99.16 / 3.0.0〜3.0.7 | ファイルブラウザ等がプロファイルで許可したディレクトリ外へのパスを拒否しないため、ファイル操作権限を持つ認証済みユーザーがサイト配下の任意の場所でファイルの改名・削除・上書き・アップロードを行えるおそれがあります。修正版へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-141963 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141963.json) |
+| 12/14 21:32 | **CVE-2026-123729**<br>Posit Shiny for R 0.1.5〜1.16.0 未満 | fileInput の datapath 値の検証不備により、未認証の攻撃者が WebSocket メッセージ経由で R プロセスが読めるサーバ上の任意ファイルを読み取れるおそれがあります。shiny 1.16.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-123729 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123729.json) |
+| 12/14 21:32 | **CVE-2026-107173**<br>Checkmk 2.5.0〜2.5.0p20 / 2.4.0〜2.4.0p41 / 2.3.0(EOL) | モバイルGUIに同梱の jQuery Mobile がURLハッシュで指定されたページを読み込むため、細工したリンクを開いたログイン中ユーザーのブラウザで任意のJavaScriptが実行されるおそれがあります。2.5.0p21 / 2.4.0p42 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-107173 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107173.json) |
+| 12/14 21:32 | **CVE-2026-103318**<br>Checkmk 2.5.0〜2.5.0p20 / 2.4.0〜2.4.0p41 / 2.3.0(EOL)(NagVis) | NagVis マップのホバーメニューやラベルでチェック出力がエスケープされず、サービス出力を操作できる者がマップ閲覧者のブラウザで任意のスクリプトを実行できる蓄積型XSSです。2.5.0p21 / 2.4.0p42 以降へ更新してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-103318 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103318.json) |
 | 12/14 20:32 | **CVE-2026-98376**<br>Linux カーネル 6.10 以降(BPF percpu array) | 内側マップの差し替え時に要素数を検証せず、範囲外アクセスによる権限昇格などにつながるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-98376 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98376.json) |
 | 12/14 20:32 | **CVE-2026-90059**<br>Linux カーネル 6.14 以降(stmmac ドライバ) | 受信 DMA のオフセット設定の誤りによりパケットヘッダの整列が崩れ、一部アーキテクチャで異常終了などのサービス不能が起きるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-90059 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90059.json) |
 | 12/14 20:32 | **CVE-2026-89805**<br>Linux カーネル 6.18 以降(drm/pagemap) | メモリ移行処理でフォリオの解放後使用が起き、カーネルのメモリ破壊につながるおそれがあります。修正を含む安定版カーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-89805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89805.json) |
