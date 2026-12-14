@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 16:32(日本時間)
-- 登録: 11577 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 17:32(日本時間)
+- 登録: 11581 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 17:32 | **CVE-2026-150813**<br>GrowChief 0.3.0 まで | docker-compose.yml の既定のJWT署名鍵がハードコードされており、遠隔から認証トークンを偽造されるおそれがあります。修正版は未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150813.json) |
+| 12/14 17:32 | **CVE-2026-150812**<br>fastapi-langgraph-agent-production-ready-template(コミット 8acf495 まで) | docker-compose.yml にJWT署名鍵がハードコードされており、遠隔からトークンを偽造されるおそれがあります。修正パッチ(3aa4112)を適用し、鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150812 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150812.json) |
+| 12/14 17:32 | **CVE-2026-150811**<br>piupuer gin-web 1.2.0〜1.2.3 | JWT認証の設定ファイルに署名鍵がハードコードされており、遠隔からトークンを偽造して認証を回避されるおそれがあります。修正版は未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150811 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150811.json) |
+| 12/14 17:32 | **CVE-2026-150810**<br>Naccl NBlog(コミット b8e537c まで) | 開発用設定ファイルに暗号鍵がハードコードされており、遠隔の攻撃者が認証トークンを偽造できるおそれがあります。修正は未提供のため、鍵を独自の値に差し替えて運用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150810 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150810.json) |
 | 12/14 16:32 | **CVE-2026-151197**<br>2100 Technology 電子公文書管理システム 5.0.1〜5.0.1.64 未満 | 認証処理に不備があり、未認証のリモート攻撃者が認証を回避して公文書の添付ファイルにアクセスするおそれがあります。5.0.1.64 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-151197 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151197.json) |
 | 12/14 16:32 | **CVE-2026-150808**<br>hooparam ownphotos 0.1 / 0.2.0-rc | docker-compose.yml に暗号鍵が固定値で含まれており、リモートから認証情報を偽造されるおそれがあります。修正版は未提供のため、鍵を独自の値へ変更するか利用を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150808 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150808.json) |
 | 12/14 16:32 | **CVE-2026-150807**<br>lxf746 any-auto-register(コミット a6e481e まで) | customer_portal_api の設定で PORTAL_JWT_SECRET が固定値になっており、リモートからトークンを偽造されポータルへ不正アクセスされるおそれがあります。修正版は未提供のため、秘密鍵を独自の値に置き換えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150807 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150807.json) |
