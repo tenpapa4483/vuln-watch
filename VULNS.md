@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 12:32(日本時間)
-- 登録: 11564 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 14:32(日本時間)
+- 登録: 11570 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 14:32 | **CVE-2026-19198**<br>Akaunting 3.1.21 | BulkActions の処理で権限確認が不十分なため、ユーザー管理権限のない管理画面ユーザーが他ユーザーの権限変更や削除を行えるおそれがあります。Akaunting 3.2.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-19198 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19198.json) |
+| 12/14 14:32 | **CVE-2026-150796**<br>nfdump 1.7.10 以前(IPFIX パーサー) | IPFIX テンプレート処理にメモリリークがあり、細工したフローデータを送られるとメモリを使い果たしてサービス停止に陥るおそれがあります。修正コミット(b945a32)を含む版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150796.json) |
+| 12/14 14:32 | **CVE-2026-150795**<br>TOTOLINK A950RG 4.1.2cu.5204_B20210112 / 4.1.2cu.5268_B20221104 | /bin/cste_sub にスタックバッファオーバーフローがあり、リモートから任意のコードを実行されるおそれがあります。攻撃手法が公開済みのため、管理画面を外部に公開しないなどの対策や機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150795 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150795.json) |
+| 12/14 14:32 | **CVE-2026-150792**<br>zhangbw409 library_manager_system(特定コミット版) | 初期データの SQL にデフォルト認証情報が含まれており、リモートから既定のアカウントでログインされるおそれがあります。導入済みの環境では既定のパスワードを直ちに変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150792 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150792.json) |
+| 12/14 14:32 | **CVE-2026-150789**<br>Vicnovais odata-sequelize 2.0.0 | buildFunctionComparison 関数に SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃手法が公開済みで開発元の対応が未確認のため、入力の検証や利用の見直しを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150789 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150789.json) |
+| 12/14 14:32 | **CVE-2026-145195**<br>GStreamer(RHEL 6〜10 の gstreamer/gstreamer1 パッケージ) | RTSP の Digest 認証チャレンジや Authorization ヘッダーにパラメータが無いと NULL 参照が起き、細工した通信で RTSP クライアントやサーバーをクラッシュさせられるおそれがあります。Red Hat や GStreamer の更新が出たら適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-145195 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145195.json) |
 | 12/14 12:32 | **CVE-2026-150787**<br>SourceCodester Computer Repair Shop Management System 1.0 | 管理画面のユーザー管理ページ(manage_user.php)の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃手法が公開済みのため、公開環境での利用停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150787 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150787.json) |
 | 12/14 12:32 | **CVE-2026-150786**<br>LyricTian gin-admin 10.0.0〜10.0.2(JWT 認証) | 開発用設定に JWT 署名鍵がハードコードされており、リモートから認証なしでトークンを偽造されるおそれがあります。攻撃手法が公開済みで修正版が未提供のため、署名鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-150786 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150786.json) |
 | 12/14 11:32 | **CVE-2026-151186**<br>mcp-memory-service 12.4.0 以上 12.11.0 未満 | auto_extract 機能の認可不備により、特定ストアのみ書き込み権限を持つクライアントが他のストアのメモリを追加・置き換えできるおそれがあります。12.11.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151186 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151186.json) |
