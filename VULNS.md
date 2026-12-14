@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 01:32(日本時間)
-- 登録: 11689 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 02:32(日本時間)
+- 登録: 11695 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 02:32 | **CVE-2026-151688**<br>Systerel S2OPC 0.6.0 以上 1.7.4 未満 | インデックス範囲付き書き込みサービスでの型の取り違えにより、認可されたクライアントが OPC UA サーバーのメモリを破壊できるおそれがあります。1.7.4 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-151688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151688.json) |
+| 12/15 02:32 | **CVE-2026-151682**<br>Red Hat Ansible Automation Orchestrator 2026(Automation Orchestrator Operator) | テナントが指定したイングレスのホスト名がオペレーターの広い権限で Route に反映されるため、カスタムホストの認可を回避されるおそれがあり、Secret 由来の情報が一部漏れる可能性もあります。Red Hat のセキュリティ情報(RHSB-2026-022)に従い対処してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151682 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151682.json) |
+| 12/15 02:32 | **CVE-2026-151681**<br>Red Hat Self-service automation portal 2(Automation Portal Operator) | テナントが作成したポータルリソースを通じて、テナント自身の権限を超えるオペレーター権限で RHDH オペレーターがクラスタにインストールされるおそれがあります。Red Hat のセキュリティ情報(RHSB-2026-022)を確認し、修正版を適用してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151681.json) |
+| 12/15 02:32 | **CVE-2026-151168**<br>cak-filemanagement-system(ローリングリリース、コミット 5e64332 まで) | admin/file_delete.php の file_id パラメータに SQL インジェクションがあり、リモートから悪用されるおそれがあり、攻撃手法も公開されています。修正が確認できるまで利用を控えるか、管理画面へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151168 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151168.json) |
+| 12/15 02:32 | **CVE-2026-150223**<br>Invoice Ninja 5.12.52〜5.14.1 | パスワードリセット要求の Host ヘッダーを細工されると、リセットリンクが攻撃者のドメインを指し、未認証の攻撃者にユーザーやクライアントポータルのアカウントを乗っ取られるおそれがあります。修正コミットを含むバージョンへ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150223 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150223.json) |
+| 12/15 02:32 | **CVE-2026-111186**<br>orjson 3.12.0、3.13.0 | orjson.dumps() で文字列の後に数値が続くリストを直列化するとヒープバッファオーバーフローが起き、プロセスのクラッシュや他リクエストのデータ漏えい、条件次第で任意コード実行につながるおそれがあります。3.13.0 時点で修正版がないため、信頼できない入力の直列化を避けるなどの緩和策を検討してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-111186 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111186.json) |
 | 12/15 01:32 | **CVE-2026-151166**<br>37954679 cak-filemanagement-system(コミット 5e64332 まで) | admin/add_logs.php の複数パラメータに SQL インジェクションがあり、リモートから悪用されるおそれがあります。実証コードが公開されているため、利用を控えるかアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151166.json) |
 | 12/15 01:32 | **CVE-2026-151165**<br>37954679 cak-filemanagement-system(コミット 5e64332 まで) | admin/update_user.php の user_id などのパラメータに SQL インジェクションがあり、リモートから悪用されるおそれがあります。実証コードが公開されているため、利用を控えるかアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151165.json) |
 | 12/15 01:32 | **CVE-2026-151164**<br>37954679 cak-filemanagement-system(コミット 5e64332 まで) | admin/save_user.php の複数パラメータに SQL インジェクションがあり、リモートから悪用されるおそれがあります。実証コードが公開されているため、利用を控えるかアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151164.json) |
