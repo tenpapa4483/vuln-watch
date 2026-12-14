@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 04:32(日本時間)
-- 登録: 11731 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 05:33(日本時間)
+- 登録: 11738 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 05:33 | **CVE-2026-151693**<br>Red Hat OpenShift Service Mesh 3(Kiali Operator) | 名前空間の管理者・編集者が Kiali カスタムリソースを通じてクラスタ全体のワークロードを変更できる権限を得て、自分の名前空間の外で操作できるおそれがあります。Red Hat の修正版や権限委任の見直しを確認してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-151693 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151693.json) |
+| 12/15 05:33 | **CVE-2026-150291**<br>AWS Defect Detection Application(コミット d02a182b 未満、Edge CV Portal) | ロールレジストリの強制が無効な環境で、ユーザーが変更できる属性に基づいて権限判定しているため、認証済みユーザーが全ユースケースのポータル管理者権限を得るおそれがあります。d02a182b 以降へ更新し、ロールレジストリを設定・強制してから再デプロイしてください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150291 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150291.json) |
+| 12/15 05:33 | **CVE-2026-150126**<br>AWS Defect Detection Application(コミット d02a182b 未満、Edge CV Portal) | ユーザーが指定するバケット名の検証不備により、認証済みユーザーが担当外の Amazon S3 バケットのオブジェクトを読み書きできるおそれがあります。コミット d02a182b 以降へ更新し、ポータルを再デプロイしてください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150126 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150126.json) |
+| 12/15 05:33 | **CVE-2026-147688**<br>ARTEX 0.7.1(0.7.2 未満) | カスタムHTTPツールがサンドボックスの送信制御を通らずリダイレクトを追従するため、クラウドのメタデータや内部アドレスへのSSRFに悪用されるおそれがあります。0.7.2 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-147688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147688.json) |
+| 12/15 05:33 | **CVE-2026-128884**<br>Red Hat cert-manager Operator for Red Hat OpenShift 1.x(IstioCSR) | IstioCSR の処理で RBAC の生成に不備があり、テナントが自分の名前空間外のロール作成や Secret 読み取りなど権限を越えた操作を行えるおそれがあります。Red Hat の修正版適用とアドバイザリの緩和策を確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-128884 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128884.json) |
+| 12/15 05:33 | **CVE-2026-123428**<br>OpenEMR 8.2.0〜8.6.0 未満 | 患者ポータルのメッセージ機能に格納型XSSがあり、認証済みの患者が送ったメッセージをスタッフが開くとスタッフ権限でスクリプトが実行されるおそれがあります。8.6.0 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-123428 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123428.json) |
+| 12/15 05:33 | **CVE-2026-107101**<br>Trellix HX Console 10.0.5 以前 | Host ヘッダーの細工による認証回避により、認証なしで保護された情報を取得されるおそれがあります。Trellix のアドバイザリに従い修正版へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-107101 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107101.json) |
 | 12/15 04:32 | **CVE-2026-84984**<br>Hestia Control Panel 1.9.7 未満 | 一般ユーザーが設定に埋め込んだパスが検索機能で評価され、root 権限で任意のコマンドを実行される恐れがあります。1.9.7 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-84984 (CVE Record)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84984.json) |
 | 12/15 04:32 | **CVE-2026-151790**<br>JetBrains Hub 2026.3.2121 未満 | 信頼済みサービス用の永続トークンを悪用し、サービス管理権限を持つ利用者が完全な管理者権限へ昇格できる恐れがあります。2026.3.2121 以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151790 (CVE Record)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151790.json) |
 | 12/15 04:32 | **CVE-2026-151789**<br>JetBrains Hub 2026.3.2121 未満 | 承認待ちの OAuth リダイレクト URI に攻撃者が別の URI を紛れ込ませ、管理者の承認時に登録させて認証情報を奪う恐れがあります。2026.3.2121 以降へ更新し、登録済みリダイレクト URI を確認してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151789 (CVE Record)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151789.json) |
