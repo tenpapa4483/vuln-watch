@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/14 22:32(日本時間)
-- 登録: 11632 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/14 23:32(日本時間)
+- 登録: 11639 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/14 23:32 | **CVE-2026-151563**<br>XWiki Pro Macros(confluence-bridges-ui)1.23.2〜1.31.3 未満 | Confluence Float マクロの width パラメータがエスケープされず、ゲストを含む誰でもサーバ上で任意のコードを実行できる恐れがあります。早急に 1.31.3 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-151563 (CVE Record, XWiki)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151563.json) |
+| 12/14 23:32 | **CVE-2026-151414**<br>XWiki Pro Macros 1.0〜1.31.3 未満(手動導入時のみ) | Confluence Wireframe マクロの Alignment パラメータがエスケープされず、一般ユーザーがサーバ上で任意のコードを実行できる恐れがあります。1.31.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-151414 (CVE Record, XWiki)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151414.json) |
+| 12/14 23:32 | **CVE-2026-151156**<br>Ruijie ReyeeOS 2.248 | EasyDiscovery 探索デーモンの networkId パラメータに OS コマンドインジェクションがあり、リモートから任意のコマンドを実行される恐れがあります。エクスプロイトが公開済みのため、ベンダーの修正情報を確認し、該当サービスへの到達を制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151156 (CVE Record, VulDB)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151156.json) |
+| 12/14 23:32 | **CVE-2026-151118**<br>TRENDnet TEW-635BRM(20261115 まで) | UPnP デーモン(upnpd)のポート転送処理に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行される恐れがあります。ベンダーは未対応でエクスプロイトも公開済みのため、UPnP の無効化や機器の更新・置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151118 (CVE Record, VulDB)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151118.json) |
+| 12/14 23:32 | **CVE-2026-142094**<br>OpenVPN 2.4.0〜2.7.9 | 送信元アドレスを偽った細工済みUDPパケットにより、隣接ネットワーク上の攻撃者がサービス妨害を起こせる恐れがあります。修正版への更新と、VPNサーバ前段でのアクセス制限を行ってください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-142094 (CVE Record, OpenVPN)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142094.json) |
+| 12/14 23:32 | **CVE-2026-135412**<br>OpenVPN 2.6.0〜2.6.23 / 2.7_alpha1〜2.7.9(Mbed TLS 3.x でビルドしたもの) | 証明書検証エラー時の処理が非効率なため、細工した証明書を送るだけで認証なしにサービス妨害を起こされる恐れがあります。OpenVPN のセキュリティ告知に従い修正版へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-135412 (CVE Record, OpenVPN)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135412.json) |
+| 12/14 23:32 | **CVE-2024-31820**<br>Ecommerce-CodeIgniter-Bootstrap(コミット d22b54e 時点) | 言語ファイル編集機能(Languages.php の getLangFolderForEdit)の不備により、リモートから任意のコードを実行される恐れがあります。公開PoCがあるため、利用中の場合は最新コードへの更新か管理画面の公開停止を検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2024-31820 (CVE Record, CISA-ADP)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/31xxx/CVE-2024-31820.json) |
 | 12/14 22:32 | **CVE-2026-151424**<br>ProcessWire 3.0.260 未満 | 「新規追加」ブックマークのラベルにページタイトルがエスケープされずに使われ、ページを編集できる利用者が管理者のセッションでスクリプトを実行させられる蓄積型XSSです。3.0.260 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-151424 (CVE Record)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151424.json) |
 | 12/14 22:32 | **CVE-2026-151423**<br>Wiredoor 1.8.3 未満 | skipAuthRoutes の値を介して nginx 設定を注入でき、管理者でないノードトークン保持者が認証を回避する設定を追加し、他ノードの通信を乗っ取る恐れがあります。1.8.3 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151423 (CVE Record)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151423.json) |
 | 12/14 22:32 | **CVE-2026-151117**<br>TRENDnet TEW-635BRM(20261115 時点まで) | setup.cgi の ping テストや VPN 処理に OS コマンドインジェクションがあり、ログイン可能な攻撃者に任意のコマンドを実行される恐れがあり、攻撃コードも公開されています。ベンダーの対応がないため、管理画面のアクセス制限や機器の置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151117 (CVE Record, VulDB)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151117.json) |
