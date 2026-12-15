@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 12:32(日本時間)
-- 登録: 11842 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 13:32(日本時間)
+- 登録: 11849 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 13:32 | **CVE-2026-151536**<br>vraj404 Criminal-Management-System(コミット 2808d05 まで) | 認証の欠如により、リモートから認証なしで機能を操作されるおそれがあり、攻撃コードも公開されています。修正版は未提供のため、公開を避けるかアクセス制限を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151536 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151536.json) |
+| 12/15 13:32 | **CVE-2026-144714**<br>MIT krb5 (Kerberos 5) 1.22.4 未満 | クロスレルム TGS プリンシパル探索の処理で二次的にメモリを消費するため、認証済みの攻撃者が1回の要求で KDC のメモリを枯渇させられるおそれがあります。krb5 1.22.4 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-144714 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144714.json) |
+| 12/15 13:32 | **CVE-2026-137717**<br>MIT krb5 (Kerberos 5) 1.10 〜 1.22.4 未満 | 多数の padata 要素を含む AS-REQ によって KDC のスタックが枯渇し、認証不要でサービス停止を起こされるおそれがあります。krb5 1.22.4 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-137717 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137717.json) |
+| 12/15 13:32 | **CVE-2026-125938**<br>Sungrow Logger1000A(LOGGER-SV300.001.00.P065B002 未満) | パスワード回復機能がハードコードされた暗号素材と予測可能な入力に依存しているため、機器固有情報を知る攻撃者が特権アカウントを乗っ取るおそれがあります。修正版ファームウェアへ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125938 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125938.json) |
+| 12/15 13:32 | **CVE-2026-125937**<br>Sungrow Logger1000A(LOGGER-SV300.001.00.P065B002 未満) | 認証済みの攻撃者が不正なファームウェアをアップロード・導入でき、高権限で任意のコードを実行されるおそれがあります。修正版ファームウェアへ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-125937 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125937.json) |
+| 12/15 13:32 | **CVE-2026-125936**<br>Sungrow Logger1000A(LOGGER-SV300.001.00.P065B002 未満) | 特権サービスアカウントのパスワード生成が予測可能なため、攻撃者が認証情報を導出して高権限で機器にアクセスするおそれがあります。修正版ファームウェアへ更新し、管理インターフェースへのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-125936 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125936.json) |
+| 12/15 13:32 | **CVE-2026-111423**<br>MIT krb5 (Kerberos 5) 1.21 〜 1.22.3 未満 | PAC の暗号チェックサム検証の論理エラーにより、改ざんされた PAC が検証済みとして扱われ、認可情報の偽装につながるおそれがあります。krb5 1.22.3 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-111423 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111423.json) |
 | 12/15 12:32 | **CVE-2026-151470**<br>oretnom23 php-travel-agency-system(コミット 4e28b8f 以前) | 管理画面のパスワード変更処理(admin/passwordchange.php)の new_password に SQL インジェクションがあり、遠隔からデータベースを操作されるおそれがあり、攻撃手法も公開されています。修正は未提供のため、公開環境での利用を避けるかアクセス制限で保護してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151470 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151470.json) |
 | 12/15 12:32 | **CVE-2026-151463**<br>rhysmorgan134 react-carplay 4.0.5 以前 | Socket.IO サービスの設定保存処理(saveSettings)に認証がなく、リモートから設定を書き換えられるおそれがあり、攻撃手法も公開されています。修正版は未提供のため、サービスを外部ネットワークに公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151463.json) |
 | 12/15 12:32 | **CVE-2026-144713**<br>MIT krb5 1.8 以上 1.22.4 未満 | 接続先の別レルムを支配する攻撃者が、auth_to_local の規則に不正に一致するチケットを発行し、ローカルアカウントへのなりすましにつながるおそれがあります。krb5 1.22.4 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144713 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144713.json) |
