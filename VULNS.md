@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 21:32(日本時間)
-- 登録: 11965 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 22:32(日本時間)
+- 登録: 11967 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 22:32 | **CVE-2026-97861**<br>Checkmk 2.5.0p23 未満、2.4.0p43 未満、2.3.0(EOL) | REST API のルール編集で権限確認が不足しており、実行ファイル変更権限を持たない一般ユーザーでもコマンドを含むルールを作成でき、変更反映後にサイトユーザー権限でコードが実行されます。2.5.0p23 / 2.4.0p43 以降へ更新し、EOL の 2.3.0 は移行してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-97861 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97861.json) |
+| 12/15 22:32 | **CVE-2026-115228**<br>TÜBİTAK BİLGEM pardus-package-installer 0.7.1 未満 | パッケージインストーラにTOCTOU競合状態の欠陥があり、ローカルの低権限ユーザーが処理の隙を突いて権限昇格などを行える可能性があります。0.7.1 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-115228 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115228.json) |
 | 12/15 21:32 | **CVE-2026-93572**<br>Netty RedisArrayAggregator(Red Hat build of Apache Camel ほか) | 細工したネストRESP配列ヘッダーで大量のヒープを事前確保させられ、メモリ枯渇によるサービス停止のおそれがあります。修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-93572 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93572.json) |
 | 12/15 21:32 | **CVE-2026-93563**<br>Netty SmtpResponseDecoder(Red Hat build of Apache Camel ほか) | 悪意あるSMTPサーバーが終端のない複数行応答を返すと、クライアント側のメモリが枯渇してサービス停止に至るおそれがあります。修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-93563 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93563.json) |
 | 12/15 21:32 | **CVE-2026-93560**<br>Netty STOMPコーデック(Red Hat build of Apache Camel ほか) | 整数上限を超える content-length を持つSTOMPフレームでデコード処理が無限ループし、CPUやメモリを使い果たしてサービス停止になるおそれがあります。修正版を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-93560 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93560.json) |
