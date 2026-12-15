@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 08:32(日本時間)
-- 登録: 11830 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 09:32(日本時間)
+- 登録: 11832 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 09:32 | **CVE-2026-152067**<br>Axoflow AxoSyslog 4.7.1〜4.30.x(4.31.0 未満) | opentelemetry() 送信先の境界外読み取りにより、認証不要の syslog-ng-otlp() ソースへの細工したリクエストでプロセスメモリの漏えいやデーモン停止が起こりえます。4.31.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-152067 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152067.json) |
+| 12/15 09:32 | **CVE-2026-138572**<br>サイボウズ リモートサービス 4.1.0〜4.1.5 | 重要な機能に認証がなく、細工したパケットを送信できる攻撃者によりサービス運用妨害(DoS)を引き起こされるおそれがあります。サイボウズの案内に従い修正版へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138572 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138572.json) |
 | 12/15 08:32 | **CVE-2026-145427**<br>Apple iOS/iPadOS・macOS・tvOS・watchOS・visionOS 27.3 未満 ほか | 細工された音声ファイルの処理でメモリ範囲外書き込みが起き、任意コード実行につながるおそれがあります。Apple のセキュリティアップデートを適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-145427 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145427.json) |
 | 12/15 08:32 | **CVE-2026-145397**<br>Apple Safari・iOS/iPadOS・macOS Golden Gate・visionOS 27.3 未満 | 細工された Web コンテンツの処理でメモリ範囲外書き込みによるメモリ破損が起き、任意コード実行につながるおそれがあります。Apple のセキュリティアップデートを適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-145397 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145397.json) |
 | 12/15 08:32 | **CVE-2026-132519**<br>Apple Safari 27.3 未満、iOS/iPadOS 26.7.4・27.3 未満 ほか | 細工された Web コンテンツの処理でメモリ範囲外書き込みによるメモリ破損が起き、任意コード実行につながるおそれがあります。Apple のセキュリティアップデートを適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-132519 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132519.json) |
