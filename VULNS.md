@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/15 16:32(日本時間)
-- 登録: 11884 件 / 悪用確認あり: 101 件
+- 最終チェック: 12/15 17:32(日本時間)
+- 登録: 11888 件 / 悪用確認あり: 101 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/15 17:32 | **CVE-2026-152132**<br>WordPress プラグイン Directorist 8.7.3 以前 | /wp-json/directorist/v1/orders の権限チェックがログイン有無だけのため、購読者レベルのユーザーが全注文データ(個人情報を含む可能性)を取得できます。修正版へ更新し、不要なユーザー登録を制限してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-152132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152132.json) |
+| 12/15 17:32 | **CVE-2026-152130**<br>WordPress プラグイン Directorist 8.7.3 以前 | リスティングのCSVインポート処理で信頼できないデータを二重にデシリアライズしており、管理者権限を持つ攻撃者による PHP オブジェクトインジェクションで任意コード実行などにつながる可能性があります。修正版が出次第更新し、それまでは管理者アカウントの管理を厳格にしてください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-152130 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152130.json) |
+| 12/15 17:32 | **CVE-2026-151571**<br>D-Link DIR-651 1.10NA B02 | /mp_mode.ccp の resetLed パラメータ処理に認可チェックの欠如があり、リモートの第三者が認証なしで機器設定を操作できる可能性があります。攻撃コードが公開済みで、本製品はサポート終了の可能性が高いため、機器の更新・置き換えやインターネットからの管理画面アクセス遮断を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151571 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151571.json) |
+| 12/15 17:32 | **CVE-2026-151570**<br>Linksys WRT320N 1.0.05.002 | httpd の /tmUnblock.cgi に認可チェックの欠如があり、リモートから認証なしで機能を不正に呼び出される可能性があります。攻撃コードが公開済みのため、後継機への置き換えや WAN 側からの管理アクセス遮断を検討してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-151570 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151570.json) |
 | 12/15 16:32 | **CVE-2026-152117**<br>Zephyr RTOS 3.2.0〜4.3.1、4.4.0〜4.4.x | TCP スタックの順序外データ処理に NULL ポインタ参照があり、認証なしのリモート攻撃者が数個のパケットで機器を停止させられます。修正版(4.3.2 / 4.5.0 以降)へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-152117 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152117.json) |
 | 12/15 16:32 | **CVE-2026-152115**<br>XWiki Pro Macros 1.7 以上 1.30.2 未満 | Recently Updated マクロのサービスに、ゲストを含む誰でも大きな JSON や大量の検索上限を送ってサーバの CPU やメモリを枯渇させられる問題があります。1.30.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-152115 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152115.json) |
 | 12/15 16:32 | **CVE-2026-151568**<br>D-Link DIR-505L 1.03.B07 | HNAP インターフェースの認可不備により、リモートから認証なしで機器を操作される可能性があり、攻撃手法も公開済みです。サポート終了製品の可能性が高いため、機器の置き換えや外部からの管理アクセス遮断を行ってください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-151568 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151568.json) |
