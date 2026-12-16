@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 20:32(日本時間)
-- 登録: 12431 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 21:32(日本時間)
+- 登録: 12441 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 21:32 | **CVE-2026-153402**<br>TOTOLINK EX200 5.2.3c.7200_B20190524 | 管理画面(lighttpd)の Form_Login 処理にスタックバッファオーバーフローがあり、遠隔から細工したリクエストでクラッシュや任意コード実行につながるおそれがあります(攻撃コードが公開済み)。修正版の提供状況を確認し、提供がなければ管理画面を外部から遮断するか機器の置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-153402 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153402.json) |
+| 12/16 21:32 | **CVE-2026-153261**<br>Google Chrome 159.0.8154.107 より前 | V8 の競合状態(別件)により、細工した Web ページ経由でサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153261 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153261.json) |
+| 12/16 21:32 | **CVE-2026-153252**<br>Google Chrome 159.0.8154.107 より前 | 編集(Editing)機能の解放済みメモリ使用により、細工した Web ページを開くとサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-153252 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153252.json) |
+| 12/16 21:32 | **CVE-2026-153224**<br>Google Chrome 159.0.8154.107 より前 | JIT コンパイラ Turbolev の競合状態により、細工した Web ページ経由でサンドボックス内の任意コード実行が起こりえます。Chrome を 159.0.8154.107 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153224 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153224.json) |
+| 12/16 21:32 | **CVE-2026-153166**<br>Google Chrome 159.0.8154.107 より前 | CacheStorage の範囲外読み取りにより、細工した Web ページ経由でサンドボックス内の任意コード実行につながる可能性があります。Chrome を 159.0.8154.107 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-153166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153166.json) |
+| 12/16 21:32 | **CVE-2026-153163**<br>Google Chrome 159.0.8154.107 より前 | V8 の別の競合状態により、細工した Web ページを開くとサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153163 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153163.json) |
+| 12/16 21:32 | **CVE-2026-153139**<br>Google Chrome 159.0.8154.107 より前 | SVG 処理の解放済みメモリ使用により、細工した Web ページ経由でサンドボックス内の任意コード実行が起こりえます。Chrome を 159.0.8154.107 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-153139 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153139.json) |
+| 12/16 21:32 | **CVE-2026-153132**<br>Google Chrome 159.0.8154.107 より前 | MediaStream の解放済みメモリ使用(use-after-free)により、細工した Web ページを開くだけでサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-153132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153132.json) |
+| 12/16 21:32 | **CVE-2026-153108**<br>Google Chrome 159.0.8154.107 より前 | V8 の競合状態により、細工した Web ページ経由でサンドボックス内の任意コード実行が起こりえます。Chrome を 159.0.8154.107 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153108 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153108.json) |
+| 12/16 21:32 | **CVE-2026-124849**<br>Trusted Firmware-M 2.2.0〜2.3.1 未満(Arm Corstone-320 プラットフォーム) | Mali-C55 ISP のメモリアクセスが Secure 扱いのまま非セキュア側に制御を許しているため、非セキュアのアプリが ISP 経由でセキュアメモリを書き換え、分離を破れるおそれがあります。TF-M のアドバイザリに従い修正版(2.3.1 以降または該当パッチ)を適用してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-124849 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124849.json) |
 | 12/16 20:32 | **CVE-2026-95506**<br>ABB WelcomeIP(中国向け)1.0、1.08、2.14、2.2+、2.3+ | 機密情報が平文で保存されており、認証情報などを読み取られるおそれがあります。ABB のアドバイザリを確認し、機器へのアクセスを制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-95506 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95506.json) |
 | 12/16 20:32 | **CVE-2026-95505**<br>ABB WelcomeIP(中国向け)1.0、1.08、2.14、2.2+、2.3+ | ハードコードされた認証情報により、第三者に機器へ不正アクセスされるおそれがあります。ABB のアドバイザリを確認し、ネットワークからのアクセスを制限してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-95505 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95505.json) |
 | 12/16 20:32 | **CVE-2026-77712**<br>Eclipse Grizzly 4.1.0 より前、5.0.0〜5.0.2 | HTTP/2 のフレーム再利用時にフラグが初期化されず、未認証の攻撃者が以後のリクエストをすべて 431 エラーにしてサービス停止させるおそれがあります。4.1.0 / 5.0.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-77712 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77712.json) |
