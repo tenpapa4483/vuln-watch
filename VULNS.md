@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 16:32(日本時間)
-- 登録: 12307 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 17:39(日本時間)
+- 登録: 12313 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 17:39 | **CVE-2026-61999**<br>WordPress プラグイン WCFM – Frontend Manager for WooCommerce 6.8.2 以前 | 反射型クロスサイトスクリプティングがあり、細工したリンクを開いた利用者のセッションで任意のスクリプトが実行されるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-61999 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/61xxx/CVE-2026-61999.json) |
+| 12/16 17:39 | **CVE-2026-153338**<br>TommyLemon APIAuto(コミット a61946f 以前) | js/server.js のヘッドレス回帰テスト用 HTTP API に認証がなく、リモートから不正に操作されるおそれがあります。攻撃手法が公開されているため、当該 API を外部ネットワークから到達できないよう制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153338 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153338.json) |
+| 12/16 17:39 | **CVE-2026-153337**<br>itsourcecode Laundry Management System 1.0 | manage_user.php の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開されており修正版がないため、外部公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153337 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153337.json) |
+| 12/16 17:39 | **CVE-2026-151013**<br>WordPress プラグイン Asgaros Forum 3.5.0 以前 | 反射型クロスサイトスクリプティングがあり、細工したリンク経由で利用者のブラウザ上で任意のスクリプトが実行されるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151013 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151013.json) |
+| 12/16 17:39 | **CVE-2026-151006**<br>WordPress プラグイン Showcase IDX Real Estate Search & Lead Capture 3.3.3 以前 | 反射型クロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。修正版が出たら速やかに更新し、それまでは利用の停止を検討してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151006 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151006.json) |
+| 12/16 17:39 | **CVE-2026-141915**<br>KEYENCE VT STUDIO Ver.8.56 以前 | 細工された VS4 ファイルを開くと解放済みメモリ使用(UAF)が起き、情報漏えいや任意のコード実行につながるおそれがあります。ベンダーの案内に従い修正版へ更新し、信頼できないファイルは開かないでください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-141915 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141915.json) |
 | 12/16 16:32 | **CVE-2026-153335**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/team_member_update.php の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開されており修正版がないため、外部公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153335 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153335.json) |
 | 12/16 16:32 | **CVE-2026-153334**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/reservation_view.php の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開されており修正版がないため、外部公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153334 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153334.json) |
 | 12/16 16:32 | **CVE-2026-153093**<br>baiwumm vue3-admin 1.2.6 以前 | JWT 認証モジュールが server/.env に固定された署名鍵(JWT_SECRET)を使っており、攻撃者がトークンを偽造して認証を回避できるおそれがあります。攻撃方法が公開済みで修正版が未提供のため、自環境では JWT_SECRET を独自の強力な値に差し替えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153093 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153093.json) |
