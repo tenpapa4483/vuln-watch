@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 13:32(日本時間)
-- 登録: 12298 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 14:32(日本時間)
+- 登録: 12303 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 14:32 | **CVE-2026-76648**<br>Red Hat Ansible Automation Platform 2.6 / 2.7 (automation-controller) | コピー API の POST 処理で元オブジェクトの閲覧権限が確認されず、権限のない認証済みユーザーがジョブテンプレートを複製して内容を取得・悪用できるおそれがあります。Red Hat の修正済みコンテナへ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-76648 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76648.json) |
+| 12/16 14:32 | **CVE-2026-151959**<br>WordPress プラグイン VikAppointments Services Booking Calendar 1.2.24 以前 | import_args[id_employee] パラメータに未認証の SQL インジェクションがあり、データベースの機密情報を抜き取られるおそれがあります。修正版へ更新するか、更新まではプラグインを無効化してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-151959 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151959.json) |
+| 12/16 14:32 | **CVE-2026-151749**<br>WordPress プラグイン rtMedia for WordPress, BuddyPress and bbPress 4.7.19 以前 | context_id パラメータに未認証の格納型 XSS があり、閲覧者のブラウザで任意のスクリプトを実行されるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151749 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151749.json) |
+| 12/16 14:32 | **CVE-2026-147604**<br>boruta (Elixir) 1.0.0〜2.3.9 未満、3.0.0-beta.1 以降 | キャッシュ上で認可コードとアクセストークンの種別が区別されず、未交換の認可コードを入手した攻撃者がクライアントシークレットや PKCE なしで保護リソースにアクセスできるおそれがあります。修正版(2.3.9 など)へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-147604 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147604.json) |
+| 12/16 14:32 | **CVE-2026-141914**<br>KEYENCE VT STUDIO Ver.8.56 以前 | 細工された VS4 ファイルを開くと境界外読み取りが起き、情報漏えいや任意コード実行につながるおそれがあります。KEYENCE の案内に従って修正版へ更新し、信頼できないファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-141914 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141914.json) |
 | 12/16 13:32 | **CVE-2026-151679**<br>CryptX 4.2.2 以下(WordPress) | コメント内のショートコード属性が無害化されず、未認証の攻撃者がスクリプトを保存し閲覧者のブラウザで実行させる蓄積型 XSS のおそれがあります(ブロックテーマで影響)。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151679 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151679.json) |
 | 12/16 13:32 | **CVE-2026-145201**<br>VikAppointments Services Booking Calendar 1.2.24 以下(WordPress) | 一部の AJAX 処理に権限確認がなく公開されたノンスで呼び出せるため、未認証で任意ファイルをアップロードされ遠隔コード実行に至るおそれがあります。修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145201 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145201.json) |
 | 12/16 13:32 | **CVE-2026-144219**<br>Ultimate Gift Cards for WooCommerce 3.2.14 以下(WordPress) | ギフトカードのメッセージ欄の入力が無害化されず、未認証の攻撃者がスクリプトを埋め込み閲覧時に実行させる蓄積型 XSS のおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144219.json) |
