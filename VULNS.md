@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 21:32(日本時間)
-- 登録: 12441 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 22:32(日本時間)
+- 登録: 12449 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 22:32 | **CVE-2026-153403**<br>TOTOLINK EX200 V5.2.3c.7200_B20190524 | cstecgi.cgi の postapIpAddr 引数の処理にバッファオーバーフローがあり、リモートから機器を停止させたりコードを実行されたりするおそれがあり、攻撃手法も公開されています。修正版の有無をベンダーに確認し、管理画面を外部に公開しないなどの対策を取ってください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153403 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153403.json) |
+| 12/16 22:32 | **CVE-2026-152677**<br>Mendix Forgot Password モジュール V6.4.0 以上 V6.6.0 未満 | パスワード再設定後の自動サインイン用トークンが未ログイン利用者から読み取れるため、攻撃者が再設定中のユーザーのアカウントを乗っ取れるおそれがあります。V6.6.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152677 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152677.json) |
+| 12/16 22:32 | **CVE-2026-150817**<br>WordPress プラグイン Product Addons for Woocommerce 3.1.15 未満 | CSRF 対策の不備により、管理者がリンクを踏まされると意図しない操作が実行されるおそれがあります。3.1.15 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-150817 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150817.json) |
+| 12/16 22:32 | **CVE-2026-149590**<br>GNU Emacs(VHDL モード)/Red Hat Enterprise Linux 6〜10 の emacs パッケージ | VHDL モードが作業ディレクトリのプロジェクト設定ファイル内のコードを確認なしに実行するため、細工したディレクトリで VHDL ファイルを開くと任意のコードを実行されるおそれがあります。ディストリビューションの更新を適用し、信頼できないディレクトリのファイルを開かないでください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-149590 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149590.json) |
+| 12/16 22:32 | **CVE-2026-148648**<br>WordPress プラグイン Urvanov Syntax Highlighter 2.9.5 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。2.9.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148648 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148648.json) |
+| 12/16 22:32 | **CVE-2026-144165**<br>WordPress プラグイン EPOW – Custom Product Options for WooCommerce 1.0.14 未満 | 入力値の無害化不備による格納型クロスサイトスクリプティングがあり、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.0.14 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144165.json) |
+| 12/16 22:32 | **CVE-2026-121878**<br>SICAM FSI Manager V1.5.0 未満 | ハードコードされた認証情報により、認証されていないリモート攻撃者が認証を回避して任意のコードを実行できるおそれがあります。Siemens のアドバイザリ(SSA-376555)に従い V1.5.0 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-121878 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121878.json) |
+| 12/16 22:32 | **CVE-2026-120576**<br>Siemens Software Center V4.0.9.9 未満 | DLL の検索パスが制御されていないため、ローカルの認証済み攻撃者が細工した DLL を置くとアプリの権限で任意のコードを実行されるおそれがあります。V4.0.9.9 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-120576 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120576.json) |
 | 12/16 21:32 | **CVE-2026-153402**<br>TOTOLINK EX200 5.2.3c.7200_B20190524 | 管理画面(lighttpd)の Form_Login 処理にスタックバッファオーバーフローがあり、遠隔から細工したリクエストでクラッシュや任意コード実行につながるおそれがあります(攻撃コードが公開済み)。修正版の提供状況を確認し、提供がなければ管理画面を外部から遮断するか機器の置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-153402 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153402.json) |
 | 12/16 21:32 | **CVE-2026-153261**<br>Google Chrome 159.0.8154.107 より前 | V8 の競合状態(別件)により、細工した Web ページ経由でサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153261 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153261.json) |
 | 12/16 21:32 | **CVE-2026-153252**<br>Google Chrome 159.0.8154.107 より前 | 編集(Editing)機能の解放済みメモリ使用により、細工した Web ページを開くとサンドボックス内で任意コードが実行されるおそれがあります。Chrome を 159.0.8154.107 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-153252 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153252.json) |
