@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 12:32(日本時間)
-- 登録: 12292 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 13:32(日本時間)
+- 登録: 12298 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 13:32 | **CVE-2026-151679**<br>CryptX 4.2.2 以下(WordPress) | コメント内のショートコード属性が無害化されず、未認証の攻撃者がスクリプトを保存し閲覧者のブラウザで実行させる蓄積型 XSS のおそれがあります(ブロックテーマで影響)。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151679 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151679.json) |
+| 12/16 13:32 | **CVE-2026-145201**<br>VikAppointments Services Booking Calendar 1.2.24 以下(WordPress) | 一部の AJAX 処理に権限確認がなく公開されたノンスで呼び出せるため、未認証で任意ファイルをアップロードされ遠隔コード実行に至るおそれがあります。修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-145201 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145201.json) |
+| 12/16 13:32 | **CVE-2026-144219**<br>Ultimate Gift Cards for WooCommerce 3.2.14 以下(WordPress) | ギフトカードのメッセージ欄の入力が無害化されず、未認証の攻撃者がスクリプトを埋め込み閲覧時に実行させる蓄積型 XSS のおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-144219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144219.json) |
+| 12/16 13:32 | **CVE-2026-137055**<br>FundEngine – Donation and Crowdfunding Platform 1.8.2 以下(WordPress) | 寄付フォームの追加項目の入力が無害化されず、未認証の攻撃者がスクリプトを保存して閲覧者のブラウザで実行させる蓄積型 XSS のおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-137055 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137055.json) |
+| 12/16 13:32 | **CVE-2026-135648**<br>User Frontend(WP User Frontend)4.3.15 以下(WordPress) | 投稿内容の保護ショートコード判定を入れ子のショートコードで回避でき、未認証の攻撃者がアカウントを乗っ取って権限昇格できるおそれがあります。修正版へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-135648 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135648.json) |
+| 12/16 13:32 | **CVE-2026-134907**<br>Phoenix LiveView(phoenix_live_view)1.0.22 / 1.1.36 / 1.2.17 未満 | ファイルアップロードを持つ LiveView ページに大量のエントリを送られると、登録処理が二乗オーダーで重くなり CPU・メモリを使い果たしてサービス停止に至るおそれがあります。1.0.22 / 1.1.36 / 1.2.17 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-134907 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134907.json) |
 | 12/16 12:32 | **CVE-2026-84981**<br>Hestia Control Panel 1.9.5 未満 | 認証済みユーザーが cron 設定や DNS TXT などに細工した値を保存すると、root 権限で任意コマンドを実行されるおそれがあります。1.9.5 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-84981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84981.json) |
 | 12/16 12:32 | **CVE-2026-16809**<br>LimeSurvey Community Edition 7.0.5 | アンケート作成権限を持つユーザーがクォータメッセージにスクリプトを保存でき、閲覧した管理者の権限で操作されるおそれがあります。修正版へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-16809 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/16xxx/CVE-2026-16809.json) |
 | 12/16 12:32 | **CVE-2026-151961**<br>CodeColorer 0.12.1 以下(WordPress) | コメント自動承認などの条件下で、未認証の攻撃者がコメント本文に蓄積型 XSS を仕込めるおそれがあります。修正版へ更新するか、コメントの自動承認を見直してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151961 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151961.json) |
