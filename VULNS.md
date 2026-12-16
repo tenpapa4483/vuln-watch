@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 08:33(日本時間)
-- 登録: 12273 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 09:32(日本時間)
+- 登録: 12276 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 09:32 | **CVE-2026-152982**<br>libEtPan 2.0.1 以下(GnuTLS バックエンド) | GnuTLS 利用時にサーバー証明書を検証せずに接続するため、通信経路上の攻撃者が任意の証明書でメール通信を傍受し認証情報やメール内容を盗むおそれがあります。修正(PR #474)を取り込んだ版へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-152982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152982.json) |
+| 12/16 09:32 | **CVE-2026-152981**<br>libEtPan 2.0.1 以下(OpenSSL バックエンド) | OpenSSL 利用時にサーバーのホスト名や証明書が既定で検証されず、通信経路上の攻撃者が IMAP/POP3/SMTP 等の通信を盗聴・改ざんし認証情報を奪うおそれがあります。修正(PR #474)を取り込んだ版へ更新するか、アプリ側で証明書検証を有効にしてください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-152981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152981.json) |
+| 12/16 09:32 | **CVE-2026-152980**<br>Internxt drive-server-wip(コミット cdc7271 より前) | ユーザー作成処理でメール確認が行われず、未認証の攻撃者が招待済みで未登録の利用者のメールアドレスで登録して、その利用者宛ての共有や招待を横取りするおそれがあります。修正コミット cdc7271 以降を適用してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-152980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152980.json) |
 | 12/16 08:33 | **CVE-2026-73681**<br>FFmpeg 8.1.3 未満 | LCL/ZLIB デコーダーで細工した動画を処理すると未初期化のヒープメモリが漏えいするおそれがあります。8.1.3 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-73681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/73xxx/CVE-2026-73681.json) |
 | 12/16 08:33 | **CVE-2026-58644**<br>Microsoft SharePoint Server 2016 / 2019 / Subscription Edition | デシリアライズの不備により、未認証の攻撃者がネットワーク経由でコードを実行できます。悪用が確認されているため、直ちにセキュリティ更新を適用してください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2026-07-16、CVEレコードの CISA ADP 情報) | [CVE-2026-58644 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/58xxx/CVE-2026-58644.json) |
 | 12/16 08:33 | **CVE-2026-56164**<br>Microsoft SharePoint Server 2016 / 2019 / Subscription Edition | 重要機能の認証欠如により、未認証の攻撃者がネットワーク経由で権限昇格できます。悪用が確認されているため、セキュリティ更新を速やかに適用してください。 | 5.3 (中)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2026-07-14、CVEレコードの CISA ADP 情報) | [CVE-2026-56164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56164.json) |
