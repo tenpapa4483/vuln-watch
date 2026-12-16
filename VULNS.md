@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 07:33(日本時間)
-- 登録: 12859 件 / 悪用確認あり: 133 件
+- 最終チェック: 12/17 08:32(日本時間)
+- 登録: 12866 件 / 悪用確認あり: 133 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 08:32 | **CVE-2026-149339**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | 名前や説明、SNSリンク、カスタムフィールドの値がエスケープされずに表示され、格納型XSSで閲覧者のセッションが悪用されるおそれがあります。6.5.0以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149339](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149339.json) |
+| 12/17 08:32 | **CVE-2026-149334**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | リード通知機能がフォームの入力値をそのままSQL文に使うため、SQLインジェクションでデータベースが読み取られたり改ざんされたりするおそれがあります。6.5.0以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149334](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149334.json) |
+| 12/17 08:32 | **CVE-2026-149332**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | 文書機能にパストラバーサルと拡張子チェックの不備があり、任意の場所への危険なファイルのアップロードにつながるおそれがあります。6.5.0以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149332](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149332.json) |
+| 12/17 08:32 | **CVE-2026-149331**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | インポートやメール送信の機能に権限確認がなく、認証なしで操作でき、zipインポートでCSV以外のファイルも展開されます。不正ファイルの設置などにつながるため6.5.0以降へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149331](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149331.json) |
+| 12/17 08:32 | **CVE-2026-149330**<br>Visforms(Joomla拡張)1.0.0〜5.6.6、6.0.0〜6.2.3、6.3.0 | 以前の修正(CVE-2026-129402)が不完全で、reloadタスクの入力プレースホルダ経由で認証なしのSQLインジェクションが可能です。最新の修正版へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149330](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149330.json) |
+| 12/17 08:32 | **CVE-2026-149327**<br>HikaShop(Joomla拡張)6.8.5 未満 | CardSave決済プラグインでデバッグを有効にしていると、拒否された決済の応答に注文情報や加盟店パスワード、期待されるハッシュが含まれ、決済通知の偽装に悪用されるおそれがあります。6.8.5以降へ更新し、デバッグを無効にしてください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149327](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149327.json) |
+| 12/17 08:32 | **CVE-2026-146805**<br>TZ Portfolio+(Joomla拡張)2.2.5〜2.7.3 | ポートフォリオ表示で受け取る値が整数化されずにSQLに使われ、認証なしでSQLインジェクションが可能です。データベースの情報漏えいや改ざんにつながるため、修正版へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-146805](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146805.json) |
 | 12/17 07:33 | **CVE-2026-94232**<br>Apache Tomcat 11.0.25〜11.0.29、10.1.58〜10.1.62、9.0.121〜9.0.124 | CVE-2026-65637 の修正が不完全で、入力検証の不備が残っています。Tomcat 11.0.30 / 10.1.63 / 9.0.125 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-94232 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94232.json) |
 | 12/17 07:33 | **CVE-2026-93692**<br>Red Hat OpenShift Container Platform 4(agent-based installer) | エージェントと assisted-service 間の通信が平文 HTTP のため、中間者攻撃でホスト上のコマンドを実行されるおそれがあります。修正版の適用と、インストール時のネットワークの保護を行ってください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-93692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93692.json) |
 | 12/17 07:33 | **CVE-2026-93663**<br>Apache Grails(GORM for MongoDB)7.0.0〜7.0.16、7.1.0-RC1〜7.1.6、7.2.0〜7.2.3、8.0.0-M1〜8.0.0-M6 | MongoDB クエリ処理に NoSQL 演算子インジェクションがあり、認証なしでデータの取得や改ざんをされるおそれがあります。Grails を修正版へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-93663 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93663.json) |
