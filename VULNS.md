@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 18:33(日本時間)
-- 登録: 12347 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 19:32(日本時間)
+- 登録: 12353 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 19:32 | **CVE-2026-9758**<br>Systerel S2OPC 1.5.0 以上 1.7.3 未満 | 信頼済み証明書リストとの比較に不備があり、信頼されていない証明書が信頼済みとして扱われ、OPC UA 通信のなりすましにつながるおそれがあります。1.7.3 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-9758 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9758.json) |
+| 12/16 19:32 | **CVE-2026-154025**<br>XWiki Platform(Tour Application。16.10.18 / 17.10.9 / 18.4.0 未満など) | Tour Application の保存処理に権限確認がなく、細工したツアーを管理者に閲覧させるとプログラミング権限を奪われサーバー上でスクリプトを実行されるおそれがあります。16.10.18、17.10.9、18.4.0 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-154025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154025.json) |
+| 12/16 19:32 | **CVE-2026-153347**<br>TOTOLINK EX200 5.2.3c.7200_B20190524 | cstecgi.cgi の topicurl パラメーターの処理に不備があり、遠隔からサーバーサイドリクエストフォージェリ(SSRF)を行われるおそれがあり、攻撃手法も公開されています。ベンダーの更新情報を確認し、管理画面を外部に公開しないなどの緩和策を取ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153347 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153347.json) |
+| 12/16 19:32 | **CVE-2026-153344**<br>code-projects Hospital Management System 1.0 | login.php のログイン処理に認証の不備があり、遠隔から認証を回避されるおそれがあり、攻撃手法も公開されています。インターネットへの公開を避け、利用を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153344 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153344.json) |
+| 12/16 19:32 | **CVE-2026-126056**<br>Google Cloud Build(2026-10-20 より前) | GitHub 連携 API の認可不備により、認証済みの攻撃者が他プロジェクトの連携設定を改変・削除したり、サービスエージェントが参照できる Secret Manager のシークレットを取得できたりするおそれがありました。2026-10-20 に Google 側で修正済みで、利用者の対応は不要です。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-126056 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126056.json) |
+| 12/16 19:32 | **CVE-2026-121566**<br>Gravity Forms(WordPress プラグイン)3.2.2 以前 | 旧 REST API v1 の鍵導出や画像コピー処理の検証不備が重なり、条件次第で未認証の攻撃者がサーバー上で任意のコードを実行できるおそれがあります。修正版へ更新し、不要なら REST API v1 を無効化して既定キーを変更してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-121566 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121566.json) |
 | 12/16 18:33 | **CVE-2026-89226**<br>vivo Quick App Platform 1.20.6.750 未満 | 認証不備により、悪意あるアプリがクイックアプリ基盤を通じて不正な操作を行うおそれがあります。1.20.6.750 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-89226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89226.json) |
 | 12/16 18:33 | **CVE-2026-151744**<br>Symfony validator(修正版 5.4.59/6.4.53/7.4.26 未満) | Image 制約の破損検査が寸法制限で拒否済みの画像も全デコードするため、小さな細工PNGで大量のメモリ・CPUを消費させられます(DoS)。修正版へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-151744 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151744.json) |
 | 12/16 18:33 | **CVE-2026-151740**<br>Symfony http-client 8.1/8.2(修正版 8.1.15/8.2.2 未満) | GuzzleHttpHandler のリダイレクト処理の不備により、別オリジンへ認証情報が送られるおそれがあります。修正版へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-151740 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151740.json) |
