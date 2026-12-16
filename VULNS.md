@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 15:32(日本時間)
-- 登録: 12304 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 16:32(日本時間)
+- 登録: 12307 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 16:32 | **CVE-2026-153335**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/team_member_update.php の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開されており修正版がないため、外部公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153335 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153335.json) |
+| 12/16 16:32 | **CVE-2026-153334**<br>itsourcecode Restaurant Management System 1.0 | 管理画面の admin/reservation_view.php の ID パラメータに SQL インジェクションがあり、リモートからデータベースを不正に操作されるおそれがあります。攻撃コードが公開されており修正版がないため、外部公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153334 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153334.json) |
+| 12/16 16:32 | **CVE-2026-153093**<br>baiwumm vue3-admin 1.2.6 以前 | JWT 認証モジュールが server/.env に固定された署名鍵(JWT_SECRET)を使っており、攻撃者がトークンを偽造して認証を回避できるおそれがあります。攻撃方法が公開済みで修正版が未提供のため、自環境では JWT_SECRET を独自の強力な値に差し替えてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-153093 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153093.json) |
 | 12/16 15:32 | **CVE-2026-145206**<br>WordPress プラグイン VikBooking Hotel Booking Engine & PMS 1.8.23 以前 | 電話番号フィールド(vbf5 など)の入力が適切に無害化されず、未認証の攻撃者が格納型 XSS で閲覧者のブラウザ上に任意のスクリプトを仕込めるおそれがあります。修正版へ更新し、更新までは予約フォームの公開停止やプラグイン無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-145206 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145206.json) |
 | 12/16 14:32 | **CVE-2026-76648**<br>Red Hat Ansible Automation Platform 2.6 / 2.7 (automation-controller) | コピー API の POST 処理で元オブジェクトの閲覧権限が確認されず、権限のない認証済みユーザーがジョブテンプレートを複製して内容を取得・悪用できるおそれがあります。Red Hat の修正済みコンテナへ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-76648 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76648.json) |
 | 12/16 14:32 | **CVE-2026-151959**<br>WordPress プラグイン VikAppointments Services Booking Calendar 1.2.24 以前 | import_args[id_employee] パラメータに未認証の SQL インジェクションがあり、データベースの機密情報を抜き取られるおそれがあります。修正版へ更新するか、更新まではプラグインを無効化してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-151959 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151959.json) |
