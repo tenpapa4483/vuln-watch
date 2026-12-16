@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/16 09:32(日本時間)
-- 登録: 12276 件 / 悪用確認あり: 112 件
+- 最終チェック: 12/16 10:31(日本時間)
+- 登録: 12278 件 / 悪用確認あり: 112 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/16 10:31 | **CVE-2026-84996**<br>@across-protocol/sdk 4.2.0 以上 4.4.13 未満 | Solana の CPI イベントの識別子を検査していないため、攻撃者が資金を預けずに偽の入金・充足イベントを作り、存在しない取引を処理させるおそれがあります。4.4.13 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-84996 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84996.json) |
+| 12/16 10:31 | **CVE-2026-84459**<br>Sync-in Desktop 2.2.0 未満(Windows版) | Windows版の自動更新で配布元の署名を独立して検証していないため、配布元や通信経路を握った攻撃者が偽のインストーラーを配信し、任意のコードを実行させるおそれがあります。2.2.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-84459 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84459.json) |
 | 12/16 09:32 | **CVE-2026-152982**<br>libEtPan 2.0.1 以下(GnuTLS バックエンド) | GnuTLS 利用時にサーバー証明書を検証せずに接続するため、通信経路上の攻撃者が任意の証明書でメール通信を傍受し認証情報やメール内容を盗むおそれがあります。修正(PR #474)を取り込んだ版へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-152982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152982.json) |
 | 12/16 09:32 | **CVE-2026-152981**<br>libEtPan 2.0.1 以下(OpenSSL バックエンド) | OpenSSL 利用時にサーバーのホスト名や証明書が既定で検証されず、通信経路上の攻撃者が IMAP/POP3/SMTP 等の通信を盗聴・改ざんし認証情報を奪うおそれがあります。修正(PR #474)を取り込んだ版へ更新するか、アプリ側で証明書検証を有効にしてください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-152981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152981.json) |
 | 12/16 09:32 | **CVE-2026-152980**<br>Internxt drive-server-wip(コミット cdc7271 より前) | ユーザー作成処理でメール確認が行われず、未認証の攻撃者が招待済みで未登録の利用者のメールアドレスで登録して、その利用者宛ての共有や招待を横取りするおそれがあります。修正コミット cdc7271 以降を適用してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-152980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152980.json) |
