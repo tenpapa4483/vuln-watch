@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 12:32(日本時間)
-- 登録: 12917 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 13:32(日本時間)
+- 登録: 12926 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 13:32 | **CVE-2026-89433**<br>Dokan Pro(WordPress)5.3.5 以下/Dokan Lite 5.3.4 以下 | 購読者権限のユーザーが安全でないデシリアライズ(PHPオブジェクトインジェクション)を起こせ、同梱の Guzzle を使ったファイル書き込みから任意コード実行に至るおそれがあります(Legacy Product Editor 有効時)。修正版へ更新し、当面は同設定を無効にしてください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-89433](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89433.json) |
+| 12/17 13:32 | **CVE-2026-63360**<br>LimeSurvey Community Edition 7.0.5 | ユーザー有効化確認エンドポイントに反射型XSSがあり、細工したURLを users:update 権限を持つユーザーに開かせると任意のスクリプトが実行されます。修正コミットを含む版への更新と、不審なリンクへの注意を徹底してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-63360](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63360.json) |
+| 12/17 13:32 | **CVE-2026-15973**<br>LimeSurvey Community Edition 7.0.5 | Survey Menu Entries 管理画面に格納型XSSがあり、settings:read 権限を持つユーザーが仕込んだスクリプトが他の管理者の画面で実行されます。修正コミットを含む版への更新を検討してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-15973](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/15xxx/CVE-2026-15973.json) |
+| 12/17 13:32 | **CVE-2026-154618**<br>arthajonar voucher-management-system(コミット 91e6685 まで、ローリングリリース) | routes/web.php のリソースコントローラで認可チェックが欠けており、リモートから権限のない操作が可能です。攻撃手法が公開済みで開発元は未対応のため、外部公開の停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-154618](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154618.json) |
+| 12/17 13:32 | **CVE-2026-152856**<br>InstaWP Connect(WordPress)0.1.4.7 以下 | 自動ログイン処理でワンタイムコードと対象ユーザーが結び付けられておらず、認証なしの攻撃者が有効なコードを使って管理者を含む任意のアカウントになりすませます。サイト乗っ取りにつながるため、速やかに修正版へ更新するか、プラグインを無効化してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-152856](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152856.json) |
+| 12/17 13:32 | **CVE-2026-151956**<br>Responsive Thumbnail Slider(WordPress)1.1.55 以下 | url パラメータの処理不備により、認証なしの攻撃者がコメント経由で格納型XSSを仕込める場合があります(コメントが承認なしで公開される設定などが条件)。修正版への更新か、コメントの承認制を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-151956](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151956.json) |
+| 12/17 13:32 | **CVE-2026-141422**<br>Product Delivery Date for WooCommerce – Lite(WordPress)4.0.0 以下 | delivery_calender_lite パラメータ経由で、認証なしの攻撃者が格納型XSSを仕込めます。閲覧者のブラウザで任意のスクリプトが動くため、修正版への更新またはプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-141422](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141422.json) |
+| 12/17 13:32 | **CVE-2026-131860**<br>PeproDev Ultimate Invoice(WordPress)3.2.50 以下 | billing_email パラメータの無害化が不十分で、認証なしの攻撃者が格納型XSSを仕込めます。管理者などが該当ページを開くとスクリプトが実行されるため、修正版への更新またはプラグインの無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-131860](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131860.json) |
+| 12/17 13:32 | **CVE-2026-125299**<br>Houzez(WordPressテーマ)4.4.4 以下 | 購読者権限のユーザーが保存検索機能経由で細工したデータを登録でき、wp-cron 実行時に安全でないデシリアライズ(PHPオブジェクトインジェクション)が起きます。他のプラグイン等にPOPチェーンがあればファイル削除や任意コード実行につながるため、修正版への更新を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-125299](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125299.json) |
 | 12/17 12:32 | **CVE-2026-63361**<br>LimeSurvey Community Edition 7.0.5 | HTMLエディタのポップアップでパラメータが適切にエンコードされず、ログイン済みユーザーが細工したリンクを開くとスクリプトが実行される反射型XSSです。修正版へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-63361](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63361.json) |
 | 12/17 12:32 | **CVE-2026-154832**<br>libmpeg3 1.8 以前 | 細工したMPEGプログラムストリームでヒープバッファがあふれ、クラッシュや任意コード実行につながるおそれがあります。信頼できないMPEGファイルを本ライブラリで処理しないようにしてください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-154832](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154832.json) |
 | 12/17 12:32 | **CVE-2026-154831**<br>wide-dhcpv6 20080615 以前 | 境界チェックの誤りにより、認証なしで大きなDHCPv6メッセージを送るとdhcp6relayのスタックバッファがあふれて停止します。メンテナンスされていないため、代替実装への移行やUDP 547番ポートへのアクセス制限を検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-154831](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154831.json) |
