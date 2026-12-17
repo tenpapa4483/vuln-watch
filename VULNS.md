@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 18:32(日本時間)
-- 登録: 12963 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 19:32(日本時間)
+- 登録: 12965 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 19:32 | **CVE-2026-149342**<br>Droptables extension for Joomla 1.0.0〜4.3.8 | データベーステーブルのセル編集時の入力値が無害化されずSQL文に使われるため、SQLインジェクションでデータの窃取や改ざんが起きるおそれがあります。修正版(4.3.9 以降)に更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-149342 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149342.json) |
+| 12/17 19:32 | **CVE-2026-135013**<br>GEO my WordPress(WordPress プラグイン)4.5.5.8 未満 | ファイル読み込み処理の不備によりローカルファイルインクルージョンが可能で、任意のPHPファイル実行や情報漏えいにつながるおそれがあります。4.5.5.8 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-135013 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135013.json) |
 | 12/17 18:32 | **CVE-2026-19528**<br>trustbroker.swiss 1.12.0〜1.16.0 未満 | OIDC 認可パラメータの永続化処理で信頼できないデータを逆シリアル化するため、OIDC 認可フローを完了できる攻撃者がサービス権限でOSコマンドを実行するおそれがあります。1.16.0 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-19528 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19528.json) |
 | 12/17 18:32 | **CVE-2026-154106**<br>GNU SASL 2.2.5 より前 | SECURID サーバー側処理に範囲外読み取りがあり、認証前のクライアントからの細工した入力で情報漏えいや異常終了を招くおそれがあります。2.2.5 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154106.json) |
 | 12/17 18:32 | **CVE-2026-153385**<br>Octopus Server 3.0.0〜2027.0.13581 未満(ログイン編集有効時) | ユーザーがAPI経由で自分のアカウントに他人を示す外部IdPやAD/LDAPのログイン情報を追加でき、他人のサインインや権限を奪うおそれがあります。2027.0.13581 以降へ更新するか、ユーザーによるログイン編集を無効にしてください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-153385 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153385.json) |
