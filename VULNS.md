@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 00:33(日本時間)
-- 登録: 13145 件 / 悪用確認あり: 135 件
+- 最終チェック: 12/18 01:32(日本時間)
+- 登録: 13155 件 / 悪用確認あり: 135 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 01:32 | **CVE-2026-92866**<br>Apache SpamAssassin 4.0.0〜4.0.3 未満 | sa-update がダウンロードしたルールセット内の危険な指示を無害化しきれず、root 権限で任意のコードが実行されるおそれがあります。4.0.3 へ更新してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-92866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92866.json) |
+| 12/18 01:32 | **CVE-2026-154875**<br>Malwarebytes for Windows 5.7.3.376 | MBAMService の保護機構の不備により、ローカルの攻撃者に保護を無効化されるおそれがあります。攻撃手法が公開されているため、最新版への更新を推奨します。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-154875 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154875.json) |
+| 12/18 01:32 | **CVE-2026-154158**<br>DirectAdmin 1.714 以前 | TLS関連機能にOSコマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。1.715 へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-154158 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154158.json) |
+| 12/18 01:32 | **CVE-2026-153824**<br>Eclipse Vert.x PostgreSQL クライアント 5.2.0〜5.2.4 | ChannelBinding.REQUIRE が SCRAM 以外の認証経路で強制されず、中間者攻撃で接続を乗っ取られるおそれがあります。修正版へ更新してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-153824 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153824.json) |
+| 12/18 01:32 | **CVE-2026-150091**<br>Eclipse Vert.x Web 4.0.0〜4.5.37、5.0.0〜5.2.4 | ルート照合とファイル参照でURLデコードの扱いが異なるため、エンコードされたパス区切りでアクセス制御を回避されるおそれがあります。修正版へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-150091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150091.json) |
+| 12/18 01:32 | **CVE-2026-147813**<br>Cudy TR3000 1.0 ファームウェア 2.5.42 未満 | 全機器共通のTLS証明書を使ってメッシュ用MQTTブローカーになりすまされ、隣接ネットワークから root 権限でコマンドを実行されるおそれがあります。2.5.42 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-147813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147813.json) |
+| 12/18 01:32 | **CVE-2026-133146**<br>PingAM 7.5.0〜7.5.3、8.0.0〜8.0.2、8.1.0〜8.1.1(ForgeOps 含む) | 既定の自己登録ジャーニーがトップレベルレルムで公開されていると、攻撃者が登録時に権限を昇格できるおそれがあります。ベンダーのアドバイザリに従い更新・設定を強化してください。 | 9.5 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-133146 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133146.json) |
+| 12/18 01:32 | **CVE-2026-127226**<br>Govee Home クラウドAPI(2026-11-16 より前) | パスワードリセットの確認コードに試行回数制限がなく、メールアドレスを知られたアカウントを乗っ取られるおそれがあります。サーバー側は修正済みのため、パスワード変更と不審なログインの確認を推奨します。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-127226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127226.json) |
+| 12/18 01:32 | **CVE-2026-127225**<br>Govee Home Android アプリ 7.6.21 以前/クラウドAPI(2026-11-05 より前) | アプリに埋め込まれたトークン署名用の秘密鍵により、認証なしで任意のアカウントのセッションを偽造されるおそれがあります。アプリを最新版に更新し、ベンダーの対応状況を確認してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-127225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127225.json) |
+| 12/18 01:32 | **CVE-2026-116373**<br>Apache SpamAssassin 3.0.0〜4.0.3 未満 | SSLを有効にした spamd に対し、認証なしで接続を繰り返すことでサービス停止を引き起こされるおそれがあります。4.0.3 へ更新してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-116373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116373.json) |
 | 12/18 00:33 | **CVE-2026-78527**<br>WordPress プラグイン Send PDF for Contact Form 7 1.0.3.9 以前 | 信頼できないデータのデシリアライズによる PHP オブジェクトインジェクションがあり、認証なしで任意コード実行などを招くおそれがあります。修正版へ更新するか、プラグインを無効化してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-78527 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78527.json) |
 | 12/18 00:33 | **CVE-2026-155113**<br>lab-dash 1.0.9〜2.0.0 より前 | JWT 署名鍵がハードコードされており、SECRET 環境変数が未設定だと認証なしで管理者トークンを偽造され、認証情報の窃取やコンテナ内でのコード実行を招くおそれがあります。2.0.0 以降へ更新し、SECRET を設定してください。 | 9.4 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-155113 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155113.json) |
 | 12/18 00:33 | **CVE-2026-155102**<br>XWiki File Manager Application 2.0-milestone-1〜2.1 より前 | 一般ユーザーが細工したファイル名やフォルダ名により、サーバー上でリモートコード実行を行えるおそれがあります。2.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-155102 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155102.json) |
