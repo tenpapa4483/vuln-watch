@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 08:32(日本時間)
-- 登録: 12866 件 / 悪用確認あり: 133 件
+- 最終チェック: 12/17 09:32(日本時間)
+- 登録: 12869 件 / 悪用確認あり: 133 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 09:32 | **CVE-2026-86919**<br>Apple iOS/iPadOS 26.7・27 未満、macOS Sequoia 15.8・Tahoe 26.7 未満、visionOS 27 未満 ほか | Bluetooth 処理のスタックオーバーフローにより、ペアリング済みデバイスを持つ攻撃者が任意のコードを実行できるおそれがあります。各OSを修正版(iOS/iPadOS 26.7 または 27 以降など)へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-86919 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86919.json) |
+| 12/17 09:32 | **CVE-2026-132439**<br>Apple iOS/iPadOS・macOS・tvOS・visionOS・watchOS 27.3 未満、HomeView Software 27.3 未満 ほか | 競合状態の不備により、アプリがシステムを予期せず停止させたりカーネルメモリを破壊したりするおそれがあります。各OSを 27.3(または macOS Sequoia 15.8.4/Tahoe 26.7.4)以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-132439 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132439.json) |
+| 12/17 09:32 | **CVE-2026-112461**<br>Apple iOS/iPadOS 26.7.2・27.2 未満、macOS Sequoia 15.8.2/15.8.4・Tahoe 26.7.2/26.7.4 未満、visionOS 27.2 未満 ほか | 細工された3Dモデルを処理すると範囲外書き込みが起き、メモリ破損から任意コード実行につながるおそれがあります。各OSを修正版(iOS/iPadOS 27.2 など)へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-112461 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112461.json) |
 | 12/17 08:32 | **CVE-2026-149339**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | 名前や説明、SNSリンク、カスタムフィールドの値がエスケープされずに表示され、格納型XSSで閲覧者のセッションが悪用されるおそれがあります。6.5.0以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149339](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149339.json) |
 | 12/17 08:32 | **CVE-2026-149334**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | リード通知機能がフォームの入力値をそのままSQL文に使うため、SQLインジェクションでデータベースが読み取られたり改ざんされたりするおそれがあります。6.5.0以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149334](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149334.json) |
 | 12/17 08:32 | **CVE-2026-149332**<br>JoomCRM(Joomla拡張)1.0.0〜6.4.9 | 文書機能にパストラバーサルと拡張子チェックの不備があり、任意の場所への危険なファイルのアップロードにつながるおそれがあります。6.5.0以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-149332](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149332.json) |
