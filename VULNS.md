@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 13:32(日本時間)
-- 登録: 12926 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 14:33(日本時間)
+- 登録: 12929 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 14:33 | **CVE-2026-154844**<br>OpenStack Manila 21.0.4/22.0.3/23.0.2 未満(LVM・generic ドライバー等) | 細工したIPv6スコープIDを含むアクセスルールにより、プロジェクトメンバーがNFSエクスポート設定に項目を注入し、共有ホストのルートファイルシステム全体を読み書き可能で公開させて乗っ取れるおそれがあります。修正版(23.0.2 など)へ更新してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-154844 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154844.json) |
+| 12/17 14:33 | **CVE-2026-154620**<br>arthajonar voucher-management-system(コミット 91e6685 まで) | UserFactory.php にハードコードされた認証情報があり、リモートから不正にログインされるおそれがあります。修正が出るまで該当の認証情報を変更・無効化し、公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154620 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154620.json) |
+| 12/17 14:33 | **CVE-2026-154619**<br>arthajonar voucher-management-system(コミット 91e6685 まで) | バウチャーコードの生成が予測可能なため、第三者に有効なコードを推測・不正利用されるおそれがあります。修正が出るまで外部公開を控えるなどの対策をしてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154619 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154619.json) |
 | 12/17 13:32 | **CVE-2026-89433**<br>Dokan Pro(WordPress)5.3.5 以下/Dokan Lite 5.3.4 以下 | 購読者権限のユーザーが安全でないデシリアライズ(PHPオブジェクトインジェクション)を起こせ、同梱の Guzzle を使ったファイル書き込みから任意コード実行に至るおそれがあります(Legacy Product Editor 有効時)。修正版へ更新し、当面は同設定を無効にしてください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Program: CVE-2026-89433](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89433.json) |
 | 12/17 13:32 | **CVE-2026-63360**<br>LimeSurvey Community Edition 7.0.5 | ユーザー有効化確認エンドポイントに反射型XSSがあり、細工したURLを users:update 権限を持つユーザーに開かせると任意のスクリプトが実行されます。修正コミットを含む版への更新と、不審なリンクへの注意を徹底してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-63360](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63360.json) |
 | 12/17 13:32 | **CVE-2026-15973**<br>LimeSurvey Community Edition 7.0.5 | Survey Menu Entries 管理画面に格納型XSSがあり、settings:read 権限を持つユーザーが仕込んだスクリプトが他の管理者の画面で実行されます。修正コミットを含む版への更新を検討してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE Program: CVE-2026-15973](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/15xxx/CVE-2026-15973.json) |
