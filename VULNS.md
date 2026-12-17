@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 17:32(日本時間)
-- 登録: 12954 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 18:32(日本時間)
+- 登録: 12963 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 18:32 | **CVE-2026-19528**<br>trustbroker.swiss 1.12.0〜1.16.0 未満 | OIDC 認可パラメータの永続化処理で信頼できないデータを逆シリアル化するため、OIDC 認可フローを完了できる攻撃者がサービス権限でOSコマンドを実行するおそれがあります。1.16.0 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-19528 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19528.json) |
+| 12/17 18:32 | **CVE-2026-154106**<br>GNU SASL 2.2.5 より前 | SECURID サーバー側処理に範囲外読み取りがあり、認証前のクライアントからの細工した入力で情報漏えいや異常終了を招くおそれがあります。2.2.5 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154106.json) |
+| 12/17 18:32 | **CVE-2026-153385**<br>Octopus Server 3.0.0〜2027.0.13581 未満(ログイン編集有効時) | ユーザーがAPI経由で自分のアカウントに他人を示す外部IdPやAD/LDAPのログイン情報を追加でき、他人のサインインや権限を奪うおそれがあります。2027.0.13581 以降へ更新するか、ユーザーによるログイン編集を無効にしてください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-153385 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153385.json) |
+| 12/17 18:32 | **CVE-2026-153384**<br>Octopus Server 3.0.0〜2026.2.13836 未満、2026.3.0〜2026.3.16281 未満(Entra ID SCIM 有効時) | SCIM API が任意ユーザーのAPIキーを受け付けるため、権限のないユーザーが他人の Entra ID サインインと所属グループを自分のアカウントに取り込むおそれがあります。修正版(2026.2.13836 / 2026.3.16281 以降)へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-153384 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153384.json) |
+| 12/17 18:32 | **CVE-2026-153383**<br>Octopus Server 3.0.0〜2026.2.13826 未満、2026.3.0〜2026.3.16249 未満 | UserEdit 権限のないユーザーが自分のユーザー名やメールを変更でき、他人の外部IdPでの初回サインインやグループ・チーム権限を横取りするおそれがあります。修正版(2026.2.13826 / 2026.3.16249 以降)へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-153383 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153383.json) |
+| 12/17 18:32 | **CVE-2026-153382**<br>Octopus Server 3.0.0〜2026.2.13744 未満、2026.3.0〜2026.3.16213 未満 | OpenID Connect サインインでクレームの種類やIdPを問わず値が一致すればユーザーと照合されるため、IdP上で値を操作できる者が他ユーザーとしてログインするおそれがあります。修正版(2026.2.13744 / 2026.3.16213 以降)へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-153382 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153382.json) |
+| 12/17 18:32 | **CVE-2026-153381**<br>Octopus Server 3.0.0〜2026.2.13744 未満、2026.3.0〜2026.3.16213 未満 | OpenID Connect サインイン時に未検証のメールアドレスで既存ユーザーと照合されるため、他ユーザーになりすましてその権限でログインされるおそれがあります。修正版(2026.2.13744 / 2026.3.16213 以降)へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-153381 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153381.json) |
+| 12/17 18:32 | **CVE-2026-115433**<br>Intercede MyID CMS 12.0.0〜12.18.0 | WebPIV のバーコード生成機能で資源消費の制限がなく、認証なしの攻撃者がサービス全体を停止させるおそれがあります。2026.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-115433 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115433.json) |
+| 12/17 18:32 | **CVE-2026-115432**<br>Intercede MyID CMS 12.0.0〜12.18.0 | WebPIV のデータベース選択機能にSQLインジェクションがあり、認証なしの攻撃者がデータベースの内容を読み取り・改ざんできるおそれがあります。2026.1.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-115432 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115432.json) |
 | 12/17 17:32 | **CVE-2026-152671**<br>Wren:AM 15.3.1 以前 | OAuth 2.0 クライアントのJWT検証で別クライアントの鍵セットが使われる場合があり、jwks_uri の鍵を制御できる攻撃者が他のクライアントになりすましてトークンを取得するおそれがあります。修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152671 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152671.json) |
 | 12/17 17:32 | **CVE-2026-152656**<br>Wren:IDM 7.3.4 より前 | セルフサービスのユーザー登録が有効な場合、認証なしの攻撃者が登録データを細工して管理者ロールを持つユーザーを作成できるおそれがあります。7.3.4 以降へ更新し、更新までは自己登録の無効化を検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-152656 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152656.json) |
 | 12/17 17:32 | **CVE-2026-152178**<br>Wren:IDM 7.3.3 以前 | 認証補強スクリプトがユーザー名をエスケープせずに検索条件へ連結するため、細工したユーザー名で別ユーザー(管理者を含む)としてログインできるおそれがあります。修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152178 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152178.json) |
