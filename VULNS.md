@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 16:32(日本時間)
-- 登録: 12945 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 17:32(日本時間)
+- 登録: 12954 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 17:32 | **CVE-2026-152671**<br>Wren:AM 15.3.1 以前 | OAuth 2.0 クライアントのJWT検証で別クライアントの鍵セットが使われる場合があり、jwks_uri の鍵を制御できる攻撃者が他のクライアントになりすましてトークンを取得するおそれがあります。修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152671 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152671.json) |
+| 12/17 17:32 | **CVE-2026-152656**<br>Wren:IDM 7.3.4 より前 | セルフサービスのユーザー登録が有効な場合、認証なしの攻撃者が登録データを細工して管理者ロールを持つユーザーを作成できるおそれがあります。7.3.4 以降へ更新し、更新までは自己登録の無効化を検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-152656 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152656.json) |
+| 12/17 17:32 | **CVE-2026-152178**<br>Wren:IDM 7.3.3 以前 | 認証補強スクリプトがユーザー名をエスケープせずに検索条件へ連結するため、細工したユーザー名で別ユーザー(管理者を含む)としてログインできるおそれがあります。修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152178 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152178.json) |
+| 12/17 17:32 | **CVE-2026-147386**<br>Wasmtime(Cranelift コード生成器)/ Red Hat Enterprise Linux 9・10、Red Hat Connectivity Link 1 | コード生成時のジャンプ先オフセット計算が範囲の端で桁あふれし、メモリ破壊から任意コード実行やサービス停止につながるおそれがあります。修正版の Wasmtime やベンダーの更新を適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-147386 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147386.json) |
+| 12/17 17:32 | **CVE-2026-147383**<br>Wasmtime(Cranelift コード生成器)/ Red Hat Enterprise Linux 9・10、Red Hat Connectivity Link 1 | 非常に大きな関数フレームを持つWasmモジュールを処理するとスタック退避領域のオフセット計算が桁あふれし、メモリ破壊から任意コード実行やサービス停止につながるおそれがあります。修正版の Wasmtime やベンダーの更新を適用し、信頼できないWasmの実行を控えてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-147383 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147383.json) |
+| 12/17 17:32 | **CVE-2026-146980**<br>Wren:AM 15.3.1 以前 | クロスドメインSSO用の /cdcservlet が goto URL を十分に検証せず、細工したリンクを開いたユーザー(管理者を含む)のSSOトークンが攻撃者に渡り、セッションを乗っ取られるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-146980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146980.json) |
+| 12/17 17:32 | **CVE-2026-146485**<br>Wren:AM 15.3.2 より前 | 有効なセッションを持つ一般ユーザーが /jaxrpc 経由で内部アカウントのパスワードハッシュやサーバー設定を読み取れ、管理者権限の奪取につながるおそれがあります。15.3.2 以降へ更新し、管理者パスワードを強固なものに変更してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-146485 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146485.json) |
+| 12/17 17:32 | **CVE-2026-145777**<br>Wren:AM 15.3.2 より前 | 旧来の JAX-RPC インターフェース(/jaxrpc)がSSOトークンを確認せずに任意のクラスを初期化・生成するため、認証なしの攻撃者が1回のSOAPリクエストで悪用できるおそれがあります。15.3.2 以降へ更新し、/jaxrpc への外部アクセスを制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-145777 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145777.json) |
+| 12/17 17:32 | **CVE-2026-145776**<br>Wren:AM 15.3.2 より前 | 旧来のリモート認証エンドポイント /authservice が、認証なしの攻撃者から指定された任意のクラスを初期化・生成してしまい、クラスパス上のコード次第で深刻な影響が出るおそれがあります。15.3.2 以降へ更新し、不要なら旧エンドポイントへのアクセスを遮断してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-145776 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145776.json) |
 | 12/17 16:32 | **CVE-2026-18949**<br>Red Hat OpenShift AI(odh-dashboard)2.25 / 3.3 など | odh-dashboard のサービスアカウントに過剰なクラスタ権限が付与されており、そのトークンを奪われるとクラスタ管理者相当への権限昇格や機密情報の窃取につながるおそれがあります。Red Hat の修正エラータを適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-18949 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18949.json) |
 | 12/17 16:32 | **CVE-2026-154890**<br>Red Hat OpenShift Data Foundation 4(OLMv0 のロール集約を利用する ODF オペレーター) | OLMv0 のロール自動集約により、名前空間単位の権限しか持たないユーザーがストレージオペレーターに特権操作をさせ、他名前空間のシークレット取得やクラスタ管理者への権限昇格につながるおそれがあります。Red Hat の情報(RHSB-2026-022)に従い更新・回避策を適用してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-154890 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154890.json) |
 | 12/17 16:32 | **CVE-2026-149296**<br>Moxa MGate MB3180 シリーズ ファームウェア 1.0〜2.7 | Telnet サービス有効時に TCP RST で切断される接続を繰り返されると領域外書き込みが起き、機器が電源再投入まで応答しなくなるおそれがあります。2.7.5 以降へ更新し、不要なら Telnet を無効化してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-149296 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149296.json) |
