@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/17 14:33(日本時間)
-- 登録: 12929 件 / 悪用確認あり: 134 件
+- 最終チェック: 12/17 15:32(日本時間)
+- 登録: 12934 件 / 悪用確認あり: 134 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/17 15:32 | **CVE-2026-154859**<br>Axoflow AxoSyslog 4.7.1〜4.30.x(4.31.0 未満) | パーティションキーのハッシュ処理でアサーション失敗が起き、特定の設定下では細工したメッセージ1件でデーモンが異常終了するおそれがあります(DoS)。4.31.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-154859 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154859.json) |
+| 12/17 15:32 | **CVE-2026-154858**<br>Axoflow AxoSyslog 4.7.1〜4.30.x(4.31.0 未満) | opentelemetry() 宛先での NULL ポインタ参照により、認証不要の syslog-ng-otlp() ソースへ細工したリクエストを1件送るだけでデーモンを停止させられるおそれがあります。4.31.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-154858 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154858.json) |
+| 12/17 15:32 | **CVE-2026-154857**<br>Axoflow AxoSyslog 4.7.1〜4.30.x(4.31.0 未満) | rename() 書き換えルールの解放後メモリ参照により、ログ値の破損やデーモンのクラッシュが起きるおそれがあります。4.31.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-154857 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154857.json) |
+| 12/17 15:32 | **CVE-2026-154847**<br>Datalust Seq 2026.2.17959 未満 | 認可処理の不備(深刻度 高)により、権限のない操作が可能になるおそれがあります。2026.2.17959 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-154847 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154847.json) |
+| 12/17 15:32 | **CVE-2026-154641**<br>halo-dev Halo 2.27.1 以前 | テーマプレビュー機能の preview-theme パラメータの処理にパストラバーサルがあり、リモートから想定外のファイルを参照されるおそれがあります。2.27.2 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154641 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154641.json) |
 | 12/17 14:33 | **CVE-2026-154844**<br>OpenStack Manila 21.0.4/22.0.3/23.0.2 未満(LVM・generic ドライバー等) | 細工したIPv6スコープIDを含むアクセスルールにより、プロジェクトメンバーがNFSエクスポート設定に項目を注入し、共有ホストのルートファイルシステム全体を読み書き可能で公開させて乗っ取れるおそれがあります。修正版(23.0.2 など)へ更新してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-154844 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154844.json) |
 | 12/17 14:33 | **CVE-2026-154620**<br>arthajonar voucher-management-system(コミット 91e6685 まで) | UserFactory.php にハードコードされた認証情報があり、リモートから不正にログインされるおそれがあります。修正が出るまで該当の認証情報を変更・無効化し、公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154620 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154620.json) |
 | 12/17 14:33 | **CVE-2026-154619**<br>arthajonar voucher-management-system(コミット 91e6685 まで) | バウチャーコードの生成が予測可能なため、第三者に有効なコードを推測・不正利用されるおそれがあります。修正が出るまで外部公開を控えるなどの対策をしてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-154619 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154619.json) |
