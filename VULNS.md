@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 13:32(日本時間)
-- 登録: 13454 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/18 14:32(日本時間)
+- 登録: 13459 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 14:32 | **CVE-2026-42965**<br>Red Hat OpenShift Container Platform 4.14〜4.22(openshift/router) | EndpointSlice の書き込み権限を持つユーザーが FQDN 型の EndpointSlice でクラウドのメタデータエンドポイントを指定すると、ルーター経由でインスタンスの認証情報などが漏えいするおそれがあります。Red Hat の修正済みエラータを適用し、EndpointSlice の書き込み権限の付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-42965 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42965.json) |
+| 12/18 14:32 | **CVE-2026-155448**<br>Rust serde_yaml クレート 0.9.34 以前 | YAML のエイリアス参照の扱いに不備があり、細工した YAML をデシリアライズさせるとメモリを大量に消費してサービス不能になるおそれがあります。serde_yaml は保守終了のため、修正済みの後継フォーク(serde_yaml_ng など)への移行や、信頼できない入力のサイズ制限を検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-155448 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155448.json) |
+| 12/18 14:32 | **CVE-2026-155440**<br>HAProxy 3.4.10 / 3.5.1 未満(Enterprise 3.4r1・ALOHA 18.5・Kubernetes Ingress Controller 3.4 ほか) | HTTP/2 多重化処理がエラー状態のストリームへの HEADERS フレームを拒否しないため、認証不要のクライアントや HTTP/2 のバックエンドサーバーからサービス不能を引き起こされるおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155440 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155440.json) |
+| 12/18 14:32 | **CVE-2026-155439**<br>HAProxy 3.2.29 / 3.3.20 / 3.4.10 / 3.5.1 未満(Enterprise・ALOHA・Kubernetes Ingress Controller ほか) | QUIC 多重化処理の不備により、認証不要のリモート攻撃者が特定のフレーム送信順を誘発すると HAProxy プロセスが異常終了し、QUIC リスナーを持つ環境でサービス不能になるおそれがあります。修正版へ更新するか、更新まで QUIC の無効化を検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155439 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155439.json) |
+| 12/18 14:32 | **CVE-2026-121824**<br>LY Corporation Armeria 1.43.0 未満 | 不正な形式の Thrift メッセージを処理すると過大なメモリ確保が起き、認証なしでサービス不能に陥るおそれがあります。1.43.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-121824 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121824.json) |
 | 12/18 13:32 | **CVE-2026-17527**<br>Red Hat Container Native Virtualization 4.13 / 4.14 ほか(containerized-data-importer) | CDI の閲覧用ロールに DataVolume のクローン権限が含まれており、いずれかの名前空間に書き込み権限を持つユーザーが、クラスタ内の任意の PVC の内容を自分の名前空間へ複製して持ち出せるおそれがあります。Red Hat の修正版へ更新し、view ロールの付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-17527 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/17xxx/CVE-2026-17527.json) |
 | 12/18 13:32 | **CVE-2026-155438**<br>Cure53 DOMPurify 3.5.1 以前 | SAFE_FOR_TEMPLATES 設定で使用し、ブラウザが宣言的部分更新に対応している場合、並べ替えられたテーブル要素の処理不備によりサニタイズを回避されクロスサイトスクリプティングが起きるおそれがあります。修正版への更新と、当該設定の利用有無を確認してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-155438 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155438.json) |
 | 12/18 12:32 | **CVE-2026-155190**<br>Hippyll StaffManagementSystem(コミット e86f426 まで、ローリングリリース) | Wire Protocol Receiver の recvPDU 関数にヒープバッファオーバーフローがあり、遠隔から悪用されるおそれがあり、攻撃コードも公開されています。修正情報がないため、該当サービスへの外部アクセスを遮断するなどの緩和策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-155190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155190.json) |
