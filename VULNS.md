@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 14:32(日本時間)
-- 登録: 13459 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/18 15:32(日本時間)
+- 登録: 13461 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 15:32 | **CVE-2026-95802**<br>HPE NonStop SQL/MP Comp Agent T0246(T0246L01^AAY〜^ABC、T0246L02) | バッファオーバーフローにより、ネットワーク上の攻撃者が中間者攻撃を行えるおそれがあります。HPE のアドバイザリ(HPESBNS05148)に従って修正版を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-95802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95802.json) |
+| 12/18 15:32 | **CVE-2026-151236**<br>Samba talloc 2.6.0 未満(RHEL 6〜10 の libtalloc を含む) | _talloc_realloc_array の整数切り詰めにより確保バッファが小さくなり、ネットワーク経由で範囲外書き込みとプロセス停止が起こるおそれがあります。talloc 2.6.0 以降またはディストリビューションの修正パッケージに更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151236 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151236.json) |
 | 12/18 14:32 | **CVE-2026-42965**<br>Red Hat OpenShift Container Platform 4.14〜4.22(openshift/router) | EndpointSlice の書き込み権限を持つユーザーが FQDN 型の EndpointSlice でクラウドのメタデータエンドポイントを指定すると、ルーター経由でインスタンスの認証情報などが漏えいするおそれがあります。Red Hat の修正済みエラータを適用し、EndpointSlice の書き込み権限の付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-42965 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42965.json) |
 | 12/18 14:32 | **CVE-2026-155448**<br>Rust serde_yaml クレート 0.9.34 以前 | YAML のエイリアス参照の扱いに不備があり、細工した YAML をデシリアライズさせるとメモリを大量に消費してサービス不能になるおそれがあります。serde_yaml は保守終了のため、修正済みの後継フォーク(serde_yaml_ng など)への移行や、信頼できない入力のサイズ制限を検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-155448 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155448.json) |
 | 12/18 14:32 | **CVE-2026-155440**<br>HAProxy 3.4.10 / 3.5.1 未満(Enterprise 3.4r1・ALOHA 18.5・Kubernetes Ingress Controller 3.4 ほか) | HTTP/2 多重化処理がエラー状態のストリームへの HEADERS フレームを拒否しないため、認証不要のクライアントや HTTP/2 のバックエンドサーバーからサービス不能を引き起こされるおそれがあります。修正版へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155440 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155440.json) |
