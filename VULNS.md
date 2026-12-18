@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/19 06:33(日本時間)
-- 登録: 13836 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/19 07:32(日本時間)
+- 登録: 13837 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/19 07:32 | **CVE-2026-155718**<br>HPE Integrated Lights-Out 7 (iLO 7) ファームウェア 1.19.00〜1.25.02 | iLO 7 のファームウェア更新機能(FUM)で、権限を持つ認証済みユーザーが細工したファームウェアパッケージを使うとメモリ破壊が起き、任意コード実行やサービス停止につながるおそれがあります。HPE のアドバイザリに従い修正版ファームウェアへ更新し、iLO の管理者権限を最小限にしてください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-155718 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155718.json) |
 | 12/19 06:33 | **CVE-2026-81775**<br>WordPress プラグイン Estatik 4.3.9 まで | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。修正版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-81775 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81775.json) |
 | 12/19 06:33 | **CVE-2026-81184**<br>OpenStack K8s Operators osp-director-dev-tools(修正コミット 34d58cf 以前) | デモ環境が全認証済みユーザーに緩い SecurityContextConstraints を付与するため、OpenShift 上で権限の高いコンテナを作成されるおそれがあります。修正コミット以降を使用し、本番環境で用いないでください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-81184 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81184.json) |
 | 12/19 06:33 | **CVE-2026-40762**<br>WordPress プラグイン WPGraphQL 2.11.1 未満 | SQL インジェクションにより、データベースの情報を不正に取得・改ざんされるおそれがあります。2.11.1 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-40762 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/40xxx/CVE-2026-40762.json) |
