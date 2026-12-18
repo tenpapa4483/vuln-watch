@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 15:32(日本時間)
-- 登録: 13461 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/18 16:32(日本時間)
+- 登録: 13466 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 16:32 | **CVE-2026-95803**<br>HPE NonStop SQL Compiler Agent on Windows T1212(T1212L01) | ヒープバッファオーバーフローにより、ネットワーク上の攻撃者が中間者攻撃を行えるおそれがあります。HPE のアドバイザリ(HPESBNS05148)に従って修正版を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-95803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95803.json) |
+| 12/18 16:32 | **CVE-2026-49764**<br>Metagauss RegistrationMagic(WordPress プラグイン)6.0.8.6 以前 | 認証処理を迂回できる欠陥があり、未認証の攻撃者が他ユーザーとしてログインするなどサイトを乗っ取るおそれがあります。6.0.8.7 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-49764 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/49xxx/CVE-2026-49764.json) |
+| 12/18 16:32 | **CVE-2026-155218**<br>Tenda HG9 / HG10 56.1.1.11 | Web サーバー(Boa)の OMCI シェル取り込み機能に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開されているため、修正版の提供を確認し、管理画面へのアクセスを制限してください。 | 9.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-155218 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155218.json) |
+| 12/18 16:32 | **CVE-2026-155217**<br>Tenda HG9 / HG10 3.3.0-250113 | 工場出荷検査用の ATE サービスに OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開されているため、修正版の提供を確認し、それまでは管理インターフェースを外部に公開しないでください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-155217 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155217.json) |
+| 12/18 16:32 | **CVE-2026-105075**<br>Webnus Modern Events Calendar(WordPress プラグイン)7.37.0 未満 | ブラインド SQL インジェクションにより、データベース内の情報を不正に取得されるおそれがあります。7.37.0 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-105075 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105075.json) |
 | 12/18 15:32 | **CVE-2026-95802**<br>HPE NonStop SQL/MP Comp Agent T0246(T0246L01^AAY〜^ABC、T0246L02) | バッファオーバーフローにより、ネットワーク上の攻撃者が中間者攻撃を行えるおそれがあります。HPE のアドバイザリ(HPESBNS05148)に従って修正版を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-95802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95802.json) |
 | 12/18 15:32 | **CVE-2026-151236**<br>Samba talloc 2.6.0 未満(RHEL 6〜10 の libtalloc を含む) | _talloc_realloc_array の整数切り詰めにより確保バッファが小さくなり、ネットワーク経由で範囲外書き込みとプロセス停止が起こるおそれがあります。talloc 2.6.0 以降またはディストリビューションの修正パッケージに更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-151236 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151236.json) |
 | 12/18 14:32 | **CVE-2026-42965**<br>Red Hat OpenShift Container Platform 4.14〜4.22(openshift/router) | EndpointSlice の書き込み権限を持つユーザーが FQDN 型の EndpointSlice でクラウドのメタデータエンドポイントを指定すると、ルーター経由でインスタンスの認証情報などが漏えいするおそれがあります。Red Hat の修正済みエラータを適用し、EndpointSlice の書き込み権限の付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-42965 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42965.json) |
