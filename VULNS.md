@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 12:32(日本時間)
-- 登録: 13452 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/18 13:32(日本時間)
+- 登録: 13454 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 13:32 | **CVE-2026-17527**<br>Red Hat Container Native Virtualization 4.13 / 4.14 ほか(containerized-data-importer) | CDI の閲覧用ロールに DataVolume のクローン権限が含まれており、いずれかの名前空間に書き込み権限を持つユーザーが、クラスタ内の任意の PVC の内容を自分の名前空間へ複製して持ち出せるおそれがあります。Red Hat の修正版へ更新し、view ロールの付与範囲を見直してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-17527 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/17xxx/CVE-2026-17527.json) |
+| 12/18 13:32 | **CVE-2026-155438**<br>Cure53 DOMPurify 3.5.1 以前 | SAFE_FOR_TEMPLATES 設定で使用し、ブラウザが宣言的部分更新に対応している場合、並べ替えられたテーブル要素の処理不備によりサニタイズを回避されクロスサイトスクリプティングが起きるおそれがあります。修正版への更新と、当該設定の利用有無を確認してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-155438 (cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155438.json) |
 | 12/18 12:32 | **CVE-2026-155190**<br>Hippyll StaffManagementSystem(コミット e86f426 まで、ローリングリリース) | Wire Protocol Receiver の recvPDU 関数にヒープバッファオーバーフローがあり、遠隔から悪用されるおそれがあり、攻撃コードも公開されています。修正情報がないため、該当サービスへの外部アクセスを遮断するなどの緩和策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-155190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155190.json) |
 | 12/18 12:32 | **CVE-2026-137348**<br>Flexera Snow Inventory Agent for Linux 26.2.0 未満(Package Builder で作成したパッケージを含む) | snowcron スクリプトの一時ファイル処理に不備があり、ローカルの低権限ユーザーがパッケージのインストール・更新・削除時に root 権限でコマンドを実行させるおそれがあります。26.2.0 以降に更新し、パッケージも作り直してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-137348 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137348.json) |
 | 12/18 12:32 | **CVE-2026-12819**<br>Delta Electronics DVP-12SE PLC(全バージョン) | Modbus TCP サービスに認証やアクセス制御がなく、認証なしで PLC の重要な機能を操作・書き換えられるおそれがあります。ベンダーの対策を適用し、PLC を外部ネットワークから隔離してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-12819 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12819.json) |
