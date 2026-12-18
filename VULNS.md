@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/18 11:32(日本時間)
-- 登録: 13447 件 / 悪用確認あり: 139 件
+- 最終チェック: 12/18 12:32(日本時間)
+- 登録: 13452 件 / 悪用確認あり: 139 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/18 12:32 | **CVE-2026-155190**<br>Hippyll StaffManagementSystem(コミット e86f426 まで、ローリングリリース) | Wire Protocol Receiver の recvPDU 関数にヒープバッファオーバーフローがあり、遠隔から悪用されるおそれがあり、攻撃コードも公開されています。修正情報がないため、該当サービスへの外部アクセスを遮断するなどの緩和策を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-155190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155190.json) |
+| 12/18 12:32 | **CVE-2026-137348**<br>Flexera Snow Inventory Agent for Linux 26.2.0 未満(Package Builder で作成したパッケージを含む) | snowcron スクリプトの一時ファイル処理に不備があり、ローカルの低権限ユーザーがパッケージのインストール・更新・削除時に root 権限でコマンドを実行させるおそれがあります。26.2.0 以降に更新し、パッケージも作り直してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-137348 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137348.json) |
+| 12/18 12:32 | **CVE-2026-12819**<br>Delta Electronics DVP-12SE PLC(全バージョン) | Modbus TCP サービスに認証やアクセス制御がなく、認証なしで PLC の重要な機能を操作・書き換えられるおそれがあります。ベンダーの対策を適用し、PLC を外部ネットワークから隔離してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-12819 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12819.json) |
+| 12/18 12:32 | **CVE-2026-12818**<br>Delta Electronics DVP-12SE PLC(全バージョン) | Modbus TCP サービスにリソース割り当ての制限がなく、遠隔から過負荷をかけられて PLC が停止するなどのおそれがあります。ベンダーの対策を適用し、Modbus TCP ポートへのアクセスを信頼できるネットワークに限定してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-12818 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12818.json) |
+| 12/18 12:32 | **CVE-2026-12578**<br>Delta Electronics DTMSoft(全バージョン) | プロジェクトファイルの解析時に信頼できないデータを逆シリアル化するため、細工したファイルを開くと任意のコードを実行されるおそれがあります。ベンダーのアドバイザリに従って更新し、出所不明のプロジェクトファイルを開かないでください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-12578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/12xxx/CVE-2026-12578.json) |
 | 12/18 11:32 | **CVE-2026-152150**<br>DigiWin EasyFlow GP 8.1(8.1.1.4 未満)/ 5.8(5.8.11.1 未満) | SQLインジェクションがあり、認証なしのリモート攻撃者がデータベースの内容を読み取り・改ざん・削除できるおそれがあります。ベンダーの修正版を適用してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-152150 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152150.json) |
 | 12/18 11:32 | **CVE-2026-152148**<br>DigiWin EasyFlow .NET 6.1.x / 6.6.x / 8.1.x | 任意ファイルアップロードの不備により、認証済みの攻撃者が Web シェルを設置し任意のコードを実行できるおそれがあります。ベンダーの修正版を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152148 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152148.json) |
 | 12/18 11:32 | **CVE-2026-152147**<br>DigiWin EasyFlow .NET 6.1.x / 6.6.x / 8.1.x | 相対パストラバーサルにより、認証済みの攻撃者が任意のシステムファイルを読み取れるおそれがあります。ベンダーの修正版を適用してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-152147 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152147.json) |
