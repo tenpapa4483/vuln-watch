@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/19 22:33(日本時間)
-- 登録: 13928 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/19 23:32(日本時間)
+- 登録: 13931 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/19 23:32 | **CVE-2026-154286**<br>nerves_ssh 0.3.0以降1.3.2未満 | user_passwords を設定した SSH デーモンでパスワード比較の時間差が生じるため、認証なしの攻撃者が応答時間を測ってパスワードを1文字ずつ推測できるおそれがあります。1.3.2 以降へ更新し、鍵認証への切り替えも検討してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-154286 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154286.json) |
+| 12/19 23:32 | **CVE-2026-154137**<br>nerves_discovery 0.1.0以降0.1.6未満 | 送信元を確認せずに mDNS 応答を受け入れるため、外部から偽の応答を送られると、機器の探索結果が攻撃者の指定するホストに差し替えられ、ファームウェア配布や SSH 接続が攻撃者側へ向かうおそれがあります。0.1.6 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-154137 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154137.json) |
+| 12/19 23:32 | **CVE-2026-151203**<br>Livebook 0.6.0以降0.18.9未満、0.19.0以降0.19.13未満 | Kino.JS ウィジェットを描画するノートブックのセルを実行させられると、ウィジェットが同梱した HTML がLivebook と同一オリジンで動き、利用者の権限でコードを実行されるおそれがあります。0.18.9 または 0.19.13 以降へ更新し、出所の不明なノートブックは実行しないでください。 | 8.9 (高)<br>v4.0 | 確認されていない | [CVE-2026-151203 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151203.json) |
 | 12/19 22:33 | **CVE-2026-98401**<br>Linux kernel(IPトンネル、6.6.166/6.12.111/6.18.53/7.2.7/7.3 未満) | トンネルの復号処理後にトランスポートヘッダ位置が古いまま残り、不正メモリ参照でカーネルが停止するおそれがあります。修正済みカーネルへ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-98401 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98401.json) |
 | 12/19 22:33 | **CVE-2026-98330**<br>Linux kernel(cfg80211、6.12.123/6.18.54/7.2.8/7.3 未満) | ネットワーク名前空間の破棄時に無線デバイスが不正なポインタを保持し、カーネル障害が起きるおそれがあります。修正済みカーネルへ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-98330 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98330.json) |
 | 12/19 22:33 | **CVE-2026-98318**<br>Linux kernel(SMBクライアント、6.18.69/7.2.8/7.3 未満) | SMB共有上の絶対パスのシンボリックリンク処理でバッファオーバーフローが起き、共有に書き込める利用者がカーネルメモリを破壊するおそれがあります。修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-98318 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/98xxx/CVE-2026-98318.json) |
