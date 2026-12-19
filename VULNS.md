@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 03:32(日本時間)
-- 登録: 13997 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 04:32(日本時間)
+- 登録: 14000 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 04:32 | **CVE-2027-20593**<br>MediaTek Wi-Fiチップセット(MT7613/MT7615/MT7915/MT7981/MT7986など) | 無線LAN処理の権限チェック欠如により、近接ネットワーク上の攻撃者が操作なしで権限昇格できるおそれがあります。2026年12月のMediaTekセキュリティ情報に基づく機器メーカーの更新を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2027-20593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/20xxx/CVE-2027-20593.json) |
+| 12/20 04:32 | **CVE-2026-152654**<br>SonicWall SMA 1000シリーズ ファームウェア12.4.3-03670以前 | 管理コンソールのREST APIで認証を回避でき、未認証の攻撃者に設定の閲覧・変更をされ、SSHが到達可能な場合はOSを乗っ取られるおそれがあります。修正版ファームウェアへ更新し、管理インターフェースを外部に公開しないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152654.json) |
+| 12/20 04:32 | **CVE-2026-127175**<br>IBM SDK, Java Technology Edition 7.1.5.33、8.0.8.75 | ハードウェア支援の暗号化・復号処理の不具合により、範囲外の読み書きが発生し、情報漏えいや改ざんにつながるおそれがあります。IBMが提供する修正版SDKへ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-127175 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127175.json) |
 | 12/20 03:32 | **CVE-2026-79062**<br>MediaTek Wi-Fiチップセット(MT7613/7615/7629/7915/7916/7981/7986/7990/7992/7996) | WLANドライバの境界チェック不備による範囲外書き込みで、近接ネットワーク上の攻撃者がユーザー操作なしにコードを実行できるおそれがあります。機器メーカーが提供するMediaTek 2026年12月パッチ適用済みファームウェアへ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-79062 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79062.json) |
 | 12/20 03:32 | **CVE-2026-152407**<br>XStore(WordPressテーマ)9.7.12 未満 | 認証不要のブラインドSQLインジェクションにより、データベース内の情報を窃取されるおそれがあります。テーマを9.7.12以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-152407 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152407.json) |
 | 12/20 03:32 | **CVE-2026-137380**<br>IBM WebSphere eXtreme Scale 8.6.1.0〜8.6.2.2 | 高い権限を持つ認証済みの遠隔攻撃者が、本来アクセスできない機密情報を取得できるおそれがあります(CVSSはスコープ変更を伴う重大評価)。IBMのアドバイザリに従い修正版または回避策を適用してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-137380 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137380.json) |
