@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/19 09:33(日本時間)
-- 登録: 13866 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/19 10:32(日本時間)
+- 登録: 13870 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/19 10:32 | **CVE-2026-155513**<br>Acronis Backup plugin for cPanel & WHM (Linux) build 1.9.3.1040 未満 | 認可の欠如により、ローカルの攻撃者が権限を昇格できるおそれがあります。build 1.9.3.1040 以降へ更新してください。 | 8.8 (高)<br>v3.0 | 確認されていない | [CVE-2026-155513 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155513.json) |
+| 12/19 10:32 | **CVE-2026-155384**<br>Tapflow / @tapflowio/relay 0.27.1 未満 | リレーが WebSocket のエラーを処理しないため、認証前の不正なプロトコル通信でリレーが停止し、全セッションが切断されるおそれがあります。0.27.1 へ更新し、不要な外部公開を避けてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-155384 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155384.json) |
+| 12/19 10:32 | **CVE-2026-150378**<br>WsgiDAV 4.3.5 以前 | 共有の振り分けと実ファイル解決でパスの正規化が食い違うため、ドットを含むパスで保護された共有に認証なしで読み書き・削除できるおそれがあります。4.4.0 へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-150378 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150378.json) |
+| 12/19 10:32 | **CVE-2026-116024**<br>NetApp StorageGRID 11.9 以降(それ以前も影響の可能性) | 悪用されると、元の署名者がアクセスできる任意のデータへ不正にアクセス・複製されるおそれがあります。NetApp のアドバイザリに従い修正版を適用してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-116024 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116024.json) |
 | 12/19 09:33 | **CVE-2026-95681**<br>IBM Sterling B2B Integrator / File Gateway 6.2.1.0〜6.2.1.3、6.2.2.0〜6.2.2.2 | 入力検証の不備によるSSRFで、サーバーから内部ネットワーク等へ不正なリクエストを送らされるおそれがあります。IBM の修正版を適用してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-95681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95681.json) |
 | 12/19 09:33 | **CVE-2026-18088**<br>IBM Financial Transaction Manager 4.0.6.0〜4.0.11.2(各版) | クロスサイトスクリプティングにより、遠隔攻撃者が機密情報を取得したり不正な操作を行ったりするおそれがあります。IBM の修正を適用してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-18088 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18088.json) |
 | 12/19 09:33 | **CVE-2026-155382**<br>Tapflow 0.26.1 以前 | リレーの静的ファイル配信にパストラバーサルがあり、認証なしでデータベースや JWT シークレットを読まれ、なりすましにつながるおそれがあります。0.27.0 へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-155382 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155382.json) |
