@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 05:32(日本時間)
-- 登録: 14000 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 06:32(日本時間)
+- 登録: 14002 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 06:32 | **CVE-2026-149685**<br>LimeSurvey Community Edition 7.11.0〜7.15.0 | 中央参加者データベースの属性値にHTMLを保存できる利用者がいると、ログイン中の別の利用者が該当のJSONエンドポイントを開いたときにスクリプトが実行される格納型XSSです。7.15.1以降に更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-149685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149685.json) |
+| 12/20 06:32 | **CVE-2026-146651**<br>LimeSurvey Community Edition 7.11.0〜7.15.0 | アンケート作成権限を持つ利用者が細工したLSAアーカイブを取り込むと、管理者がそのアンケートのロジック概要画面を開いたときに任意のJavaScriptが実行される格納型XSSです。7.15.1以降に更新し、アンケート作成権限の付与先を見直してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-146651 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146651.json) |
 | 12/20 04:32 | **CVE-2027-20593**<br>MediaTek Wi-Fiチップセット(MT7613/MT7615/MT7915/MT7981/MT7986など) | 無線LAN処理の権限チェック欠如により、近接ネットワーク上の攻撃者が操作なしで権限昇格できるおそれがあります。2026年12月のMediaTekセキュリティ情報に基づく機器メーカーの更新を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2027-20593 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/20xxx/CVE-2027-20593.json) |
 | 12/20 04:32 | **CVE-2026-152654**<br>SonicWall SMA 1000シリーズ ファームウェア12.4.3-03670以前 | 管理コンソールのREST APIで認証を回避でき、未認証の攻撃者に設定の閲覧・変更をされ、SSHが到達可能な場合はOSを乗っ取られるおそれがあります。修正版ファームウェアへ更新し、管理インターフェースを外部に公開しないでください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152654.json) |
 | 12/20 04:32 | **CVE-2026-127175**<br>IBM SDK, Java Technology Edition 7.1.5.33、8.0.8.75 | ハードウェア支援の暗号化・復号処理の不具合により、範囲外の読み書きが発生し、情報漏えいや改ざんにつながるおそれがあります。IBMが提供する修正版SDKへ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-127175 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127175.json) |
