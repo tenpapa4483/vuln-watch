@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/19 18:32(日本時間)
-- 登録: 13879 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/19 19:32(日本時間)
+- 登録: 13880 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/19 19:32 | **CVE-2025-27407**<br>graphql-ruby 1.11.5以降(1.11.8/1.12.25/1.13.24/2.0.32/2.1.14/2.2.17/2.3.21未満) | 信頼できない入力から JSON のスキーマ定義を読み込む(GraphQL::Schema.from_introspection や GraphQL::Client による外部スキーマ取得)と、リモートからコードを実行されるおそれがあります。各系列の修正版へ更新し、外部スキーマの読み込みを見直してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2025-27407 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/27xxx/CVE-2025-27407.json) |
 | 12/19 18:32 | **CVE-2026-152363**<br>Graphene(WordPressテーマ)2.9.7未満 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。2.9.7以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152363 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152363.json) |
 | 12/19 18:32 | **CVE-2026-150628**<br>HitPay Payment Gateway for WooCommerce(WordPressプラグイン)4.2.4未満 | 格納型クロスサイトスクリプティングにより、決済画面などで任意のスクリプトが実行されるおそれがあります。4.2.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150628 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150628.json) |
 | 12/19 18:32 | **CVE-2026-148735**<br>Newsletters(WordPressプラグイン newsletters-lite)4.18.4未満 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。4.18.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148735 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148735.json) |
