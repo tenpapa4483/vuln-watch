@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/19 17:33(日本時間)
-- 登録: 13873 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/19 18:32(日本時間)
+- 登録: 13879 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/19 18:32 | **CVE-2026-152363**<br>Graphene(WordPressテーマ)2.9.7未満 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。2.9.7以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-152363 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152363.json) |
+| 12/19 18:32 | **CVE-2026-150628**<br>HitPay Payment Gateway for WooCommerce(WordPressプラグイン)4.2.4未満 | 格納型クロスサイトスクリプティングにより、決済画面などで任意のスクリプトが実行されるおそれがあります。4.2.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-150628 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150628.json) |
+| 12/19 18:32 | **CVE-2026-148735**<br>Newsletters(WordPressプラグイン newsletters-lite)4.18.4未満 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。4.18.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-148735 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148735.json) |
+| 12/19 18:32 | **CVE-2026-147316**<br>WP Rocket(WordPressプラグイン)3.24.3以前 | 格納型クロスサイトスクリプティングにより、サイト閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。3.24.4以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-147316 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147316.json) |
+| 12/19 18:32 | **CVE-2026-144120**<br>Product Delivery Date for WooCommerce – Lite(WordPressプラグイン)4.0.1未満 | 格納型クロスサイトスクリプティングにより、管理者や閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。4.0.1以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144120.json) |
+| 12/19 18:32 | **CVE-2026-144019**<br>Donation Platform for WooCommerce(WordPressプラグイン)1.5.2未満 | 格納型クロスサイトスクリプティングにより、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。1.5.2以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144019 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144019.json) |
 | 12/19 17:33 | **CVE-2026-152498**<br>PublishPress Revisions(WordPressプラグイン)4.4.2未満 | ブラインドSQLインジェクションにより、低権限の認証済み攻撃者がデータベース内の情報を窃取できるおそれがあります。4.4.2以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-152498 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152498.json) |
 | 12/19 17:33 | **CVE-2026-118130**<br>Gravity Forms(WordPressプラグイン)3.2.2以前 | ファイル拡張子の検証不備により、特定の非既定設定が重なった場合に未認証の攻撃者が実行可能ファイルをアップロードし、遠隔コード実行に至るおそれがあります。修正版への更新と、許可拡張子リストの空要素の除去・アップロード先でのPHP実行禁止を行ってください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-118130 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118130.json) |
 | 12/19 11:32 | **CVE-2026-155756**<br>ConnectWise R1Soft Server Backup Manager / Continuity Backup エージェント 6.18.8 より前 | エージェントの認証処理で予測可能な乱数が使われており、認証なしの遠隔攻撃者が正規のBackup Managerになりすましてエージェント権限でコマンドを実行できるおそれがあります。6.18.8.275(Windows版Continuity Agentは6.18.8.274)以降に更新し、TCP 1167番ポートへの接続を信頼できる管理ネットワークに限定してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-155756 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155756.json) |
