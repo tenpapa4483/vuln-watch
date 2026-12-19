@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 00:33(日本時間)
-- 登録: 13980 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 01:32(日本時間)
+- 登録: 13983 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 01:32 | **CVE-2026-85463**<br>Red Hat Quay 3(quay-operator) | 低権限ユーザーがQuayRegistryを作成してオペレーターにルートのホスト名を奪取させられ、クラスタ内の他サービスの通信傍受やサービス妨害につながるおそれがあります。Red Hatの修正版・回避策を適用してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-85463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85463.json) |
+| 12/20 01:32 | **CVE-2026-156210**<br>N-able ProSpamFilter add-on for DirectAdmin 4.0.1797661647未満 | 特権ヘルパーバイナリの呼び出し元検証が不十分で、ローカルユーザーがチェックを回避してアドオンの認証情報をroot権限で取得できるおそれがあります。4.0.1797661647以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156210 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156210.json) |
+| 12/20 01:32 | **CVE-2026-156209**<br>N-able ProSpamFilter add-on for cPanel v3.0.1797600620未満 | 特権ヘルパーバイナリの呼び出し元検証が不十分で、サーバー上でコマンドを実行できるローカルユーザーがアドオンの認証情報をroot権限で取得できるおそれがあります。v3.0.1797600620以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156209 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156209.json) |
 | 12/20 00:33 | **CVE-2026-156181**<br>BerriAI LiteLLM 1.87.0〜1.108.25未満、1.109.0〜1.112.2未満 ほか | Gemini agentsルートでリクエスト先を制限していないため、APIキーを持つ利用者がプロキシ経由で内部ネットワークにアクセスし、応答を読めます。修正版へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156181 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156181.json) |
 | 12/20 00:33 | **CVE-2026-156180**<br>web-token jwt-framework / jwt-library 4.2.7〜4.2.10未満、4.3.0 | ECDH-SSで鍵の種類と曲線を確認しないため、RSA秘密鍵の一部が楕円曲線の鍵として使われ、遠隔から秘密情報を推測されるおそれがあります。4.2.10 / 4.3.1以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156180 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156180.json) |
 | 12/20 00:33 | **CVE-2026-156179**<br>web-token jwt-framework / jwt-library 4.2.10未満、4.3.0 | 大量のハッシュ衝突ヘッダーと受信者を含むJWEを送ると処理が二次的に重くなり、認証なしでサービス停止を起こされます。4.2.10 / 4.3.1以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156179 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156179.json) |
