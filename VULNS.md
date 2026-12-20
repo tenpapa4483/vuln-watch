@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 11:32(日本時間)
-- 登録: 14009 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 12:32(日本時間)
+- 登録: 14012 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 12:32 | **CVE-2026-155970**<br>MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47 | ルーターの診断機能(mhs_diagnose.cgi)で diagAddr 引数の検証が不十分なため、ログインできる攻撃者がリモートから任意の OS コマンドを実行できるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理画面へのアクセスを信頼できるネットワークに限定し、機器の更新や置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155970 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155970.json) |
+| 12/20 12:32 | **CVE-2026-155969**<br>DrayTek Vigor2960 1.5.1.6以前 | Vigor2960 のスイッチ管理機能(mainfunction.cgi の setSWMOption)で mac_addr 引数の検証が不十分なため、ログインできる攻撃者がリモートから任意のコマンドを実行できるおそれがあり、実証コードも公開されています。1.5.1.7 以降へ更新し、管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155969 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155969.json) |
+| 12/20 12:32 | **CVE-2026-155968**<br>DrayTek Vigor2960 1.5.1.6以前 | Vigor2960 の Web 管理画面(mainfunction.cgi の delete_wlan_profile)で引数の検証が不十分なため、管理者権限でログインできる攻撃者がリモートから任意の OS コマンドを実行できるおそれがあり、実証コードも公開されています。1.5.1.7 以降へ更新し、管理画面をインターネットに公開しないでください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155968 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155968.json) |
 | 12/20 11:32 | **CVE-2026-155967**<br>DrayTek Vigor2960 1.5.1.6 | Vigor2960 の AP マップ削除処理(mainfunction.cgi の delete_map_profile)に OS コマンドインジェクションがあり、管理権限を持つ攻撃者がリモートから任意のコマンドを実行できるおそれがあり、実証コードも公開されています。1.5.1.7 以降へ更新し、管理画面へのアクセス元を制限してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155967 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155967.json) |
 | 12/20 11:32 | **CVE-2026-155966**<br>DrayTek Vigor2960 1.5.1.6以前 | Vigor2960 の Web 管理画面(mainfunction.cgi の set_ap_map_config)で引数の検証が不十分なため、管理画面にログインできる攻撃者がリモートから任意の OS コマンドを実行できるおそれがあり、実証コードも公開されています。1.5.1.7 以降へ更新し、管理画面をインターネットに公開しないでください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155966 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155966.json) |
 | 12/20 10:32 | **CVE-2026-156263**<br>DigitalOcean do-agent 1.1.3〜3.18.18未満(Linux) | do-agent のインストール時に、root 権限で実行されるバイナリや更新スクリプトなどが root 以外の所有になっており、ローカルの利用者がそれらを書き換えて root 権限でコードを実行できるおそれがあります。3.18.18 以降(所有権を修正する版)へ更新してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156263 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156263.json)<br>[do-agent 3.18.18 リリースノート(DigitalOcean)](https://github.com/digitalocean/do-agent/releases/tag/3.18.18) |
