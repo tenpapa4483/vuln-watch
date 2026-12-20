@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 23:32(日本時間)
-- 登録: 14044 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 00:32(日本時間)
+- 登録: 14045 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 00:32 | **CVE-2026-156211**<br>TOTOLINK X5000R ファームウェア 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515 | 管理用CGI(/cgi-bin/cstecgi.cgi)の認証処理に不備があり、遠隔の攻撃者が認証なしでルーターを操作できるおそれがあります。攻撃コードが公開済みのため、管理画面をインターネットに公開しないよう制限し、修正版ファームウェアが出たら速やかに適用してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156211 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156211.json) |
 | 12/20 23:32 | **CVE-2026-156203**<br>jorisvink kore 4.3.0 以前 | ワーカープロセス管理の worker_unlock 関数(src/worker.c)に NULL ポインタ参照の不具合があり、遠隔の攻撃者がサービスを停止させるおそれがあります。攻撃コードが公開済みのため、修正コミット c7dccaa を適用した版へ速やかに更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-156203 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156203.json) |
 | 12/20 22:32 | **CVE-2026-156197**<br>TOTOLINK N600R 4.3.0cu.7866_B20220506 | setDiagnosisCfg 機能の ipDoamin 引数を通じたOSコマンドインジェクションにより、遠隔から機器上で任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みのため、管理画面への外部アクセスを遮断し、修正ファームウェアの提供状況を確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156197 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156197.json) |
 | 12/20 22:32 | **CVE-2026-156196**<br>TOTOLINK A720R 4.1.5cu.532_B20210610 | /cgi-bin/cstecgi.cgi の UploadCustomModule 機能に認証の欠如があり、遠隔の未認証の攻撃者が任意のファイルを送り込んで機器を乗っ取るおそれがあります。攻撃コードが公開済みのため、修正版が出るまで管理画面をインターネットから遮断し、サポート終了なら機器の更新を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156196.json) |
