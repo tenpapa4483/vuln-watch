@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 21:32(日本時間)
-- 登録: 14041 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 22:32(日本時間)
+- 登録: 14043 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 22:32 | **CVE-2026-156197**<br>TOTOLINK N600R 4.3.0cu.7866_B20220506 | setDiagnosisCfg 機能の ipDoamin 引数を通じたOSコマンドインジェクションにより、遠隔から機器上で任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みのため、管理画面への外部アクセスを遮断し、修正ファームウェアの提供状況を確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156197 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156197.json) |
+| 12/20 22:32 | **CVE-2026-156196**<br>TOTOLINK A720R 4.1.5cu.532_B20210610 | /cgi-bin/cstecgi.cgi の UploadCustomModule 機能に認証の欠如があり、遠隔の未認証の攻撃者が任意のファイルを送り込んで機器を乗っ取るおそれがあります。攻撃コードが公開済みのため、修正版が出るまで管理画面をインターネットから遮断し、サポート終了なら機器の更新を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156196.json) |
 | 12/20 21:32 | **CVE-2026-156193**<br>Symetrix Edge Audio DSP 1.79 | dialer_cgi で File 引数の処理に範囲外書き込みがあり、遠隔からサービス停止やコード実行を引き起こされるおそれがあります。修正版が確認できないため、管理インターフェースを外部から到達できないようにしてください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156193 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156193.json) |
 | 12/20 21:32 | **CVE-2026-156192**<br>Symetrix Edge Audio DSP 1.26 | arc_mix_cgi/arc_web_cgi/dialer_cgi の認証判定に不備があり、遠隔から認証を回避して機器を操作されるおそれがあります。ベンダーの修正が確認できないため、Web管理インターフェースへのアクセスを信頼できるネットワークに限定してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156192 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156192.json) |
 | 12/20 21:32 | **CVE-2026-156191**<br>Symetrix Edge Audio DSP 1.26 | arc_mix_cgi の認証処理で Instance 引数の扱いに不備があり、遠隔からスタックバッファオーバーフローを起こされ任意コード実行に至るおそれがあります。攻撃コードが公開済みでベンダーの対応が確認できないため、管理画面をネットワークから隔離してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE Record CVE-2026-156191 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156191.json) |
