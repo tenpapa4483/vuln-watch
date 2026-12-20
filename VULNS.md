@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 05:32(日本時間)
-- 登録: 14115 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 06:32(日本時間)
+- 登録: 14117 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 06:32 | **CVE-2026-156235**<br>Seiko Epson L6490(Web Config、20261121 まで) | Web Config の初期管理者パスワードが推測可能な既定値のままだと、遠隔から管理画面にログインされ設定を変更されるおそれがあります(ベンダーは該当性に異議あり)。管理者パスワードを独自の値に変更し、Web Config へのアクセスを信頼できるネットワークに限定してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156235 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156235.json) |
+| 12/21 06:32 | **CVE-2026-156232**<br>TOTOLINK A3700R ファームウェア 6322 | cstecgi.cgi の UploadCustomModule 機能でファイルのアップロード制限が欠けており、遠隔の攻撃者が任意のファイルを機器に置いて悪用できるおそれがあります。攻撃手法が公開済みのため、管理画面を外部に公開しないようにし、修正ファームウェアの提供状況を確認してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156232 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156232.json) |
 | 12/21 04:33 | **CVE-2026-156226**<br>Netis NC63 3.0.0.3327 | netis.cgi内の処理にスタックバッファオーバーフローがあり、リモートから任意コード実行や機器の乗っ取りにつながるおそれがあり、攻撃手法も公開されています。管理インターフェースへのアクセスを信頼できるネットワークに限定し、修正版の提供状況を確認して更新または機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156226.json) |
 | 12/21 04:33 | **CVE-2026-156225**<br>Edimax BR-6208AC ファームウェア 1.03以前 | PPPoE設定処理(form_wan.cgiのformPPPoESetup)でpppUserNameの扱いにスタックバッファオーバーフローがあり、リモートから任意コード実行や機器停止を招くおそれがあり、攻撃手法も公開されています。管理画面を外部に公開しないよう制限し、修正版がなければ機器の更新・置き換えを検討してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-156225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156225.json) |
 | 12/21 03:32 | **CVE-2026-156223**<br>Restaurant-Management-Ordering-System(rishirajsinghjhelumi、コミット807a430まで) | 管理機能のadd_menu.phpのfood_categoryパラメータにSQLインジェクションがあり、リモートからデータベースを不正操作されるおそれがあり、攻撃コードも公開されています。開発元は未対応のため、利用停止か独自の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156223 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156223.json) |
