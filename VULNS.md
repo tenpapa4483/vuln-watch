@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 03:32(日本時間)
-- 登録: 14113 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 04:33(日本時間)
+- 登録: 14115 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 04:33 | **CVE-2026-156226**<br>Netis NC63 3.0.0.3327 | netis.cgi内の処理にスタックバッファオーバーフローがあり、リモートから任意コード実行や機器の乗っ取りにつながるおそれがあり、攻撃手法も公開されています。管理インターフェースへのアクセスを信頼できるネットワークに限定し、修正版の提供状況を確認して更新または機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156226.json) |
+| 12/21 04:33 | **CVE-2026-156225**<br>Edimax BR-6208AC ファームウェア 1.03以前 | PPPoE設定処理(form_wan.cgiのformPPPoESetup)でpppUserNameの扱いにスタックバッファオーバーフローがあり、リモートから任意コード実行や機器停止を招くおそれがあり、攻撃手法も公開されています。管理画面を外部に公開しないよう制限し、修正版がなければ機器の更新・置き換えを検討してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-156225 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156225.json) |
 | 12/21 03:32 | **CVE-2026-156223**<br>Restaurant-Management-Ordering-System(rishirajsinghjhelumi、コミット807a430まで) | 管理機能のadd_menu.phpのfood_categoryパラメータにSQLインジェクションがあり、リモートからデータベースを不正操作されるおそれがあり、攻撃コードも公開されています。開発元は未対応のため、利用停止か独自の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156223 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156223.json) |
 | 12/21 03:32 | **CVE-2026-156222**<br>Restaurant-Management-Ordering-System(rishirajsinghjhelumi、コミット807a430まで) | ask_contact_dine.phpのContactパラメータにSQLインジェクションがあり、リモートからデータベースを不正操作されるおそれがあり、攻撃コードも公開されています。開発元は未対応のため、利用停止か独自の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156222 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156222.json) |
 | 12/21 03:32 | **CVE-2026-156221**<br>code-projects Shoes Store In PHP 1.0 | storeClass.phpのstoreIdパラメータにSQLインジェクションがあり、リモートからデータベースの不正操作が可能で、攻撃コードも公開されています。利用を控えるか、入力値の検証やプリペアドステートメントによる修正を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156221 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156221.json) |
