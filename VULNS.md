@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 17:32(日本時間)
-- 登録: 14021 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 18:32(日本時間)
+- 登録: 14028 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 18:32 | **CVE-2026-155990**<br>Linksys MR6350 1.1.3.216943 | JNAP の btsmartconnect(BTRequestGetSmartConnectStatus)で pin 引数による OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあり、実証コードも公開されています。修正ファームウェアを確認し、それまでは管理インターフェースへのアクセスを制限してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155990.json) |
+| 12/20 18:32 | **CVE-2026-155989**<br>Linksys MR6350 1.1.3.216612 / 1.1.3.216943 | /usr/sbin/sct_server に OS コマンドインジェクションがあり、リモートから機器上で任意のコマンドを実行されるおそれがあり、実証コードも公開されています。修正ファームウェアを確認し、未提供の間は外部からのアクセスを遮断するか機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155989 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155989.json) |
+| 12/20 18:32 | **CVE-2026-155988**<br>Linksys MR6350 1.1.3.216612 / 1.1.3.216943 | /usr/sbin/offline-notifier.cron の処理に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあり、実証コードも公開されています。修正ファームウェアの有無を確認し、提供されるまでは管理画面へのアクセスを信頼できるネットワークに限定してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155988.json) |
+| 12/20 18:32 | **CVE-2026-152427**<br>WordPress Best Payments Plugin for WP(wp-payment-form)4.6.30 未満 | クロスサイトリクエストフォージェリ(CSRF)により、ログイン中の管理者が細工されたページを開くと決済フォーム設定の変更などを実行させられるおそれがあります。プラグインを 4.6.30 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152427 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152427.json) |
+| 12/20 18:32 | **CVE-2026-152426**<br>WordPress Lottie Player block プラグイン 1.5.0 未満 | 格納型クロスサイトスクリプティング(XSS)により、ページ閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。プラグインを 1.5.0 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152426 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152426.json) |
+| 12/20 18:32 | **CVE-2026-152399**<br>WordPress BlockArt Blocks プラグイン 2.4.7 未満 | 格納型クロスサイトスクリプティング(XSS)により、ページ閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。プラグインを 2.4.7 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152399 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152399.json) |
+| 12/20 18:32 | **CVE-2026-152395**<br>WordPress Magazine Blocks プラグイン 1.8.13 未満 | クロスサイトリクエストフォージェリ(CSRF)により、ログイン中の管理者が細工されたページを開くと意図しない操作を実行させられるおそれがあります。プラグインを 1.8.13 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152395 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152395.json) |
 | 12/20 17:32 | **CVE-2026-155985**<br>CmsEasy 7.7.7 / 7.7.8.0 | アーカイブ一覧の絞り込み処理(listscreening_action)で Category 引数による SQL インジェクションが可能で、リモートからデータベースの情報を読み取り・改ざんされるおそれがあり、実証コードも公開されています。公開されている修正パッチを適用し、適用までは該当機能へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155985.json) |
 | 12/20 17:32 | **CVE-2026-155984**<br>TRENDnet TEW-921DAP 2.18B03 | /www/cgi/ssi に認証の欠如があり、リモートから認証なしで機器の機能を操作されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースを外部から遮断し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155984 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155984.json) |
 | 12/20 17:32 | **CVE-2026-155983**<br>TRENDnet TEW-921DAP 2.18B03 まで | JSON Dispatcher の cloud_user_list_add 処理に認証がなく、リモートから認証なしでキャプティブポータルのユーザー設定を操作されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースへのアクセスを制限し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155983 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155983.json) |
