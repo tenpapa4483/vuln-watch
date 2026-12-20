@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 16:32(日本時間)
-- 登録: 14017 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 17:32(日本時間)
+- 登録: 14021 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 17:32 | **CVE-2026-155985**<br>CmsEasy 7.7.7 / 7.7.8.0 | アーカイブ一覧の絞り込み処理(listscreening_action)で Category 引数による SQL インジェクションが可能で、リモートからデータベースの情報を読み取り・改ざんされるおそれがあり、実証コードも公開されています。公開されている修正パッチを適用し、適用までは該当機能へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155985.json) |
+| 12/20 17:32 | **CVE-2026-155984**<br>TRENDnet TEW-921DAP 2.18B03 | /www/cgi/ssi に認証の欠如があり、リモートから認証なしで機器の機能を操作されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースを外部から遮断し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155984 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155984.json) |
+| 12/20 17:32 | **CVE-2026-155983**<br>TRENDnet TEW-921DAP 2.18B03 まで | JSON Dispatcher の cloud_user_list_add 処理に認証がなく、リモートから認証なしでキャプティブポータルのユーザー設定を操作されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースへのアクセスを制限し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155983 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155983.json) |
+| 12/20 17:32 | **CVE-2026-150906**<br>WordPress Category Discount Woocommerce プラグイン 5.20 未満 | クロスサイトリクエストフォージェリ(CSRF)により、管理者が細工されたページを開くと意図しない設定変更などの操作を実行させられるおそれがあります。プラグインを 5.20 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-150906 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150906.json) |
 | 12/20 16:32 | **CVE-2026-155982**<br>TRENDnet TEW-921DAP 2.13B02 / 2.18B03 | /www/cgi/ssi の file_path 引数の処理により、リモートから任意のファイルを制限なくアップロードされるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースへのアクセスを制限し、機器の置き換えを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155982.json) |
 | 12/20 16:32 | **CVE-2026-155981**<br>TRENDnet TEW-921DAP 2.13B02 以前 | get_func.lua の画像取得処理で url 引数を検証しないため、リモートから任意の OS コマンドを実行されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理画面へのアクセスを信頼できるネットワークに限定し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155981.json) |
 | 12/20 16:32 | **CVE-2026-155980**<br>TRENDnet TEW-921DAP 2.13B02 / 2.18B03 | ezmesh_connect.lua の dpp_info 引数の処理に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースを外部に公開せず、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155980.json) |
