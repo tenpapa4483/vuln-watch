@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 19:32(日本時間)
-- 登録: 14037 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 20:32(日本時間)
+- 登録: 14038 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 20:32 | **CVE-2026-155996**<br>ExpressLRS-Configurator 1.8.3 | シリアルモニターAPIの接続処理に認証がなく、リモートから認証なしでシリアルデバイスへの接続操作が行われるおそれがあり、攻撃コードも公開されています。1.8.4 へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-155996 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155996.json) |
 | 12/20 19:32 | **CVE-2026-155993**<br>ExpressLRS-Configurator 1.8.3 以前 | API サーバーのビルド処理で Target 引数による OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあり、実証コードも公開されています。1.8.4 以降に更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155993 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155993.json) |
 | 12/20 19:32 | **CVE-2026-155992**<br>Linksys MR6350 1.1.3.216943 | 認証情報登録処理(smcdb_auth)の ARG_LOGIN 引数に SQL インジェクションがあり、リモートから悪用されるおそれがあり、実証コードも公開されています。修正ファームウェアを確認し、それまでは管理インターフェースへのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155992 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155992.json) |
 | 12/20 19:32 | **CVE-2026-152464**<br>WordPress KiviCare(クリニック管理)プラグイン 4.5.7 未満 | クロスサイトリクエストフォージェリ(CSRF)により、ログイン中の利用者が細工されたページを開くと意図しない操作を実行させられるおそれがあります。プラグインを 4.5.7 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-152464 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152464.json) |
