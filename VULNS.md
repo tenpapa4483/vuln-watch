@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/20 15:32(日本時間)
-- 登録: 14013 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/20 16:32(日本時間)
+- 登録: 14017 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/20 16:32 | **CVE-2026-155982**<br>TRENDnet TEW-921DAP 2.13B02 / 2.18B03 | /www/cgi/ssi の file_path 引数の処理により、リモートから任意のファイルを制限なくアップロードされるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースへのアクセスを制限し、機器の置き換えを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155982 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155982.json) |
+| 12/20 16:32 | **CVE-2026-155981**<br>TRENDnet TEW-921DAP 2.13B02 以前 | get_func.lua の画像取得処理で url 引数を検証しないため、リモートから任意の OS コマンドを実行されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理画面へのアクセスを信頼できるネットワークに限定し、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155981.json) |
+| 12/20 16:32 | **CVE-2026-155980**<br>TRENDnet TEW-921DAP 2.13B02 / 2.18B03 | ezmesh_connect.lua の dpp_info 引数の処理に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理インターフェースを外部に公開せず、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155980 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155980.json) |
+| 12/20 16:32 | **CVE-2026-155979**<br>open-hand hzero 1.5.6 以前(hzero-oauth) | OAuth コンポーネントのページ描画処理で template 引数を検証しないため、リモートからコードを注入・実行されるおそれがあり、実証コードも公開されています。修正版の有無を確認して更新し、それまでは hzero-oauth への外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155979 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155979.json) |
 | 12/20 13:32 | **CVE-2026-155971**<br>EIPStackGroup OpENer 2.1.0〜2.3 | EtherNet/IP スタック OpENer のセッション終了処理(encap.c)で無限ループが発生し、認証不要のリモート攻撃者が細工した通信でサービスを停止させられるおそれがあり、実証情報も公開されています。修正版の提供状況を確認し、EtherNet/IP ポートへのアクセスを信頼できるネットワークに限定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155971 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155971.json) |
 | 12/20 12:32 | **CVE-2026-155970**<br>MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47 | ルーターの診断機能(mhs_diagnose.cgi)で diagAddr 引数の検証が不十分なため、ログインできる攻撃者がリモートから任意の OS コマンドを実行できるおそれがあり、実証コードも公開されています。ベンダーの対応は確認されていないため、管理画面へのアクセスを信頼できるネットワークに限定し、機器の更新や置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155970 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155970.json) |
 | 12/20 12:32 | **CVE-2026-155969**<br>DrayTek Vigor2960 1.5.1.6以前 | Vigor2960 のスイッチ管理機能(mainfunction.cgi の setSWMOption)で mac_addr 引数の検証が不十分なため、ログインできる攻撃者がリモートから任意のコマンドを実行できるおそれがあり、実証コードも公開されています。1.5.1.7 以降へ更新し、管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE Record CVE-2026-155969 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155969.json) |
