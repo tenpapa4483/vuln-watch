@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 04:33(日本時間)
-- 登録: 14392 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/22 05:36(日本時間)
+- 登録: 14401 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 05:36 | **CVE-2026-94552**<br>nfdump 1.7.9 未満(nfcapd) | 細工した IPFIX の UDP データを2つ送るだけで nfcapd がゼロ除算により異常終了し、認証なしの遠隔攻撃者にフロー収集を止められるおそれがあります。1.7.9 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-94552 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94552.json) |
+| 12/22 05:36 | **CVE-2026-156908**<br>Tuxera NTFS-3G 2026.11.23 未満 | マッピング情報の展開処理に整数オーバーフローがあり、setuid root の ntfs-3g で細工したイメージをマウントされると root 権限を取得されるおそれがあります。2026.11.23 以降へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156908 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156908.json) |
+| 12/22 05:36 | **CVE-2026-156906**<br>Tuxera NTFS-3G 2026.11.23 未満 | ビットマップ処理に数値の切り捨ての問題があり、setuid root の ntfs-3g で細工したイメージをマウントされ、他の欠陥との組み合わせで root 権限を取得されるおそれがあります。2026.11.23 以降へ更新してください。 | 7.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156906 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156906.json) |
+| 12/22 05:36 | **CVE-2026-156644**<br>Red Hat Data Grid 8(Infinispan Operator) | 名前空間の編集権限を持つ認証済みユーザーが、カスタムリソースのホスト名指定を通じて共有クラスタールーター上の任意のルートホスト名を取得できるおそれがあります。Red Hat の案内に従い緩和策を適用してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-156644 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156644.json) |
+| 12/22 05:36 | **CVE-2026-156516**<br>dahaltn php-basic-photo-cms コミット 02746c9 まで | full_photo.php の ID 引数に SQL インジェクションがあり、遠隔から攻撃されるおそれがあります。攻撃手法は公開済みで開発元の応答がないため、公開環境での利用停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156516 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156516.json) |
+| 12/22 05:36 | **CVE-2026-155803**<br>AWS Serverless MCP Server(aws-serverless-mcp-server)0.2.5 未満 | Webアプリのデプロイ機能にテンプレートインジェクションの問題があり、エージェントが処理する内容を細工されると、利用者のAWSアカウントにIAMロールなどのリソースを作成されるおそれがあります(書き込み許可で起動している場合)。0.2.5 以降へ更新してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-155803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155803.json) |
+| 12/22 05:36 | **CVE-2026-144981**<br>dnf5(dnf5daemon-server。Fedora Workstation の既定構成などを含む) | オフライン更新の準備処理で認可が省かれ、ローカルの一般ユーザーが次回起動時に root 権限で導入されるパッケージを署名検証なしで指定できるおそれがあります。修正を含む dnf5 パッケージへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144981 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144981.json) |
+| 12/22 05:36 | **CVE-2026-144748**<br>dnf5(dnf5daemon-server / libdnf5。Fedora Workstation の既定構成などを含む) | D-Bus サービスの認可不備とファイル書き込み先の検証不備により、ローカルの一般ユーザーが任意のファイルを上書きし root 権限を得るおそれがあります。修正を含む dnf5 パッケージへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-144748 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144748.json) |
+| 12/22 05:36 | **CVE-2026-119752**<br>NASA Trick 15.0.0〜25.2.0(JSON Variable Server を有効にしたビルド) | JSON Variable Server の要求解析にスタックバッファオーバーフローがあり、認証なしの遠隔の攻撃者がシミュレーションを停止させるおそれがあります。該当ポートへの接続を制限し、不要なら同機能を無効にしてください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-119752 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119752.json) |
 | 12/22 04:33 | **CVE-2026-91975**<br>Xen Orchestra Appliance の xoa-updater 0.53.0 未満 | XOA の SSH パスワードが XenStore やログに平文で残り、低権限ユーザーに取得されアプライアンスへSSH侵入されるおそれがあります。0.53.0 以降へ更新し、パスワードを変更してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-91975 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91975.json) |
 | 12/22 04:33 | **CVE-2026-85269**<br>Google Cloud Dataproc Metastore(2026-11-26 より前)、Cloud Dataproc 2.3 イメージ 2.3.42 未満 | Thrift メタストアの信頼できないデータのデシリアライズにより、エンドポイントに到達できる未認証の攻撃者が任意コードを実行するおそれがあります。修正済みイメージへの更新とエンドポイントのアクセス制限を行ってください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-85269 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85269.json) |
 | 12/22 04:33 | **CVE-2026-156860**<br>RAGFlow 0.26.0〜0.27.3 未満 | 画像取得処理の認可不備により、認証済みユーザーが他テナントの保存オブジェクトを読み取れるおそれがあります。0.27.3 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-156860 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156860.json) |
