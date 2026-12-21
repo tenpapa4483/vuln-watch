@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 08:32(日本時間)
-- 登録: 14134 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 09:32(日本時間)
+- 登録: 14135 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 09:32 | **CVE-2026-156250**<br>LobeHub LobeChat 1.143.3 以前 | API ルートハンドラの checkAuth 処理(createBizOpenAI)で認証が欠如しており、遠隔の攻撃者が認証なしで API を利用できるおそれがあります。攻撃手法が公開されているため、修正版への更新や外部からのアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156250 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156250.json) |
 | 12/21 08:32 | **CVE-2026-156417**<br>FFmpeg 8.0〜9.1(--enable-whisper ビルド) | whisper フィルタが入力フレームのサイズを確認せずにキューへコピーするため、大きな音声フレームでヒープオーバーフローが起きるおそれがあります。FFmpegを9.1より後の修正版に更新するか、該当コミットを適用してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-156417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156417.json) |
 | 12/21 08:32 | **CVE-2026-156416**<br>FFmpeg 5.1〜9.1 | blurdetect フィルタで奇数サイズのサブサンプリング映像を処理するとスコア配列の範囲外に書き込まれ、ヒープ破壊やクラッシュが起きるおそれがあります。FFmpegを9.1より後の修正版に更新するか、該当コミットを適用してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-156416 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156416.json) |
 | 12/21 08:32 | **CVE-2026-156414**<br>FFmpeg 5.0〜9.1 | morpho フィルタで主入力より幅の広い構造要素入力を与えると、ルックアップテーブルの範囲外を読み書きし、メモリ破壊やクラッシュにつながるおそれがあります。FFmpegを9.1より後の修正版に更新するか、該当コミットを適用してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-156414 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156414.json) |
