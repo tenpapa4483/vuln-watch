@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 21:32(日本時間)
-- 登録: 14225 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 22:32(日本時間)
+- 登録: 14233 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 22:32 | **CVE-2026-156535**<br>OpenPanel 3.0.0 より前 | パスワード保護された公開共有リンクで、署名のない Cookie があるだけで認証済みとみなされるため、shareId を知る未認証の攻撃者が保護されたダッシュボードやレポートを閲覧できるおそれがあります。3.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-156535 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156535.json) |
+| 12/21 22:32 | **CVE-2026-156532**<br>OpenPanel 3.16.2 より前 | 認証不要の /misc/og・/misc/favicon エンドポイントが外部URLの細工された画像を libvips で処理することでメモリ破損が起き、APIコンテナ上で任意のコードを実行されるおそれがあります。3.16.2 以降へ更新してください。 | 9.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156532 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156532.json) |
+| 12/21 22:32 | **CVE-2026-156530**<br>OpenPanel 3.38.0 より前 | 書き込み権限を持つプロジェクトメンバーが Webhook の JavaScript テンプレート検証のサンドボックスを脱出し、ホスト側で任意のコードを実行してデータベースや Redis の情報を読み取れるおそれがあります。3.38.0 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156530 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156530.json) |
+| 12/21 22:32 | **CVE-2026-156529**<br>OpenPanel 3.38.1 より前 | tRPCミドルウェアの認可チェックが __proto__ を使った入力で回避され、認証済みユーザーが他のプロジェクトや組織のダッシュボード・レポート・通知履歴を閲覧できるおそれがあります。3.38.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-156529 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156529.json) |
+| 12/21 22:32 | **CVE-2026-156350**<br>TOTOLINK X6000R 9.4.0cu.1360_B20241207 | cstecgi.cgi の getCrpcConfig 機能に認証がなく、遠隔の攻撃者が設定情報を取得・操作できるおそれがあります。攻撃コードが公開されているため、管理画面を外部に公開しないようにし、ベンダーの修正版を確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156350 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156350.json) |
+| 12/21 22:32 | **CVE-2026-156341**<br>woider ArticleCMS コミット 2b548ee まで | 管理画面の画像アップロード処理(ajaxUploadImage)でファイル種別が制限されず、遠隔から任意のファイルをアップロードされるおそれがあります。攻撃コードが公開されているため、修正が出るまでは管理画面へのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156341.json) |
+| 12/21 22:32 | **CVE-2026-133931**<br>ResourceSpace CMS 11.0 以前(パッチ r29767 未適用) | 高い権限を持つ認証済みの攻撃者が team_report.php へのブラインドSQLインジェクションで、データベースの機密情報を読み取ったり改ざんしたりできるおそれがあります。パッチ r29767 以降を適用してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-133931 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133931.json) |
+| 12/21 22:32 | **CVE-2026-116811**<br>OpenPanel 3.0.0 より前 | js-runtime 検証のAST許可リストが Function コンストラクタの別名参照で回避され、書き込み権限を持つプロジェクトメンバーがワーカープロセスで任意のコードを実行できるおそれがあります。3.0.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-116811 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116811.json) |
 | 12/21 21:32 | **CVE-2026-19236**<br>Mysoft Dijital Kargo CRM 03.045 以上 04.0266 未満 | Kargo CRM のSQLインジェクションを介してOSコマンドを実行されるおそれがあります。04.0266 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-19236 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19236.json) |
 | 12/21 21:32 | **CVE-2026-152300**<br>WordPress プラグイン GenerateBlocks 2.5.2 未満 | GenerateBlocks のCSRFにより、ログイン中の管理者に細工したページを開かせることで意図しない操作を実行させられるおそれがあります。2.5.2 以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-152300 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152300.json) |
 | 12/21 21:32 | **CVE-2026-150902**<br>WordPress プラグイン GenerateBlocks 2.5.2 未満 | GenerateBlocks のブラインドSQLインジェクションにより、ログイン済みの低権限ユーザーがデータベースの情報を取得できるおそれがあります。2.5.2 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150902 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150902.json) |
