@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 22:32(日本時間)
-- 登録: 14233 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 23:32(日本時間)
+- 登録: 14241 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 23:32 | **CVE-2026-91976**<br>Xen Orchestra xo-server-auth-ldap 0.10.14 より前 | session.signIn に null パスワードを渡すとLDAPの匿名バインドとして扱われ、ログイン名を知る攻撃者が管理者を含む任意のLDAPユーザーとしてログインできるおそれがあります。0.10.14 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-91976 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91976.json) |
+| 12/21 23:32 | **CVE-2026-85465**<br>Red Hat Quay の quay-bridge-operator | Quay APIクライアントのTLS証明書検証が常に無効になっており、通信を傍受できる攻撃者がスーパーユーザートークンを奪い、組織やリポジトリを操作できるおそれがあります。Red Hat の更新情報を確認して適用してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-85465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85465.json) |
+| 12/21 23:32 | **CVE-2026-2353**<br>Red Hat OpenShift AI (RHOAI) のオペレーター | オペレーターのクラスタ全体のRBAC権限が過剰で、redhat-ods-applications 名前空間の編集権限を持つユーザーがサービスアカウントのトークンを取得し、多数のシークレットにアクセスして権限昇格できるおそれがあります。Red Hat の修正・回避策を確認し適用してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-2353 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/2xxx/CVE-2026-2353.json) |
+| 12/21 23:32 | **CVE-2026-156190**<br>Symetrix Edge Audio DSP 1.26 | arc_mix_cgi コンポーネントのOSコマンドインジェクションにより、遠隔から任意コマンドを実行されるおそれがあります。ベンダーの応答がなく修正は未確認のため、機器の管理インターフェースをネットワークから隔離してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156190.json) |
+| 12/21 23:32 | **CVE-2026-156035**<br>FreeRDP 3.34.0 より前(freerdp-proxy) | プロキシの rdpdr チャネル処理にuse-after-freeの競合があり、遠隔のクライアントがプロキシとその全セッションをクラッシュさせられるおそれがあります。3.34.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-156035 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156035.json) |
+| 12/21 23:32 | **CVE-2026-148632**<br>qcadoo MES 3.2.3 より前 | 静的リソース処理のパストラバーサルにより、認証なしの遠隔攻撃者がアプリのクラスやパスワードハッシュを含むDBスキーマなどのファイルを読み取れるおそれがあります。3.2.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-148632 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148632.json) |
+| 12/21 23:32 | **CVE-2026-141176**<br>qcadoo MES 3.2.3 より前 | documentPositions の属性フィルタ(attrs.*)のパラメータ名を使ったブラインドSQLインジェクションで、認証済みの攻撃者がDBの任意データを読み取れるおそれがあります。3.2.3 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141176 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141176.json) |
+| 12/21 23:32 | **CVE-2026-141174**<br>qcadoo MES 3.2.3 より前 | documentPositions の sidx パラメータでSQLインジェクションが可能で、任意のアカウントを持つ攻撃者がパスワードハッシュや在庫情報などDB内のデータを読み取れるおそれがあります。3.2.3 以降へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141174 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141174.json) |
 | 12/21 22:32 | **CVE-2026-156535**<br>OpenPanel 3.0.0 より前 | パスワード保護された公開共有リンクで、署名のない Cookie があるだけで認証済みとみなされるため、shareId を知る未認証の攻撃者が保護されたダッシュボードやレポートを閲覧できるおそれがあります。3.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-156535 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156535.json) |
 | 12/21 22:32 | **CVE-2026-156532**<br>OpenPanel 3.16.2 より前 | 認証不要の /misc/og・/misc/favicon エンドポイントが外部URLの細工された画像を libvips で処理することでメモリ破損が起き、APIコンテナ上で任意のコードを実行されるおそれがあります。3.16.2 以降へ更新してください。 | 9.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156532 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156532.json) |
 | 12/21 22:32 | **CVE-2026-156530**<br>OpenPanel 3.38.0 より前 | 書き込み権限を持つプロジェクトメンバーが Webhook の JavaScript テンプレート検証のサンドボックスを脱出し、ホスト側で任意のコードを実行してデータベースや Redis の情報を読み取れるおそれがあります。3.38.0 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156530 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156530.json) |
