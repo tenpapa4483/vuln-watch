@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 13:32(日本時間)
-- 登録: 14161 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 14:32(日本時間)
+- 登録: 14163 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 14:32 | **CVE-2026-156336**<br>SourceCodester Basic Hotel Online Reservation System 1.0 | SourceCodester Basic Hotel Online Reservation System の add_query_reserve.php に SQL インジェクションがあり、リモートからデータベースの情報漏えいや改ざんが起こりえます。攻撃手法が公開されているため、利用中であれば公開を停止するか入力値検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156336 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156336.json) |
+| 12/21 14:32 | **CVE-2026-156281**<br>TOTOLINK CA3000X-PoE 9.4.0cu.905 | TOTOLINK CA3000X-PoE の Web サーバー(shttpd)に認証不備があり、リモートの未認証攻撃者が機器を乗っ取るおそれがあります。攻撃コードが公開されているため、管理画面をインターネットに公開しないようにし、ベンダーの修正版の提供状況を確認してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156281 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156281.json) |
 | 12/21 13:32 | **CVE-2026-82090**<br>Pocket(Android アプリ)8.33.0.0 以前 | Pocket の「Pocket に保存」機能が外部の HTML をそのまま画面に挿入するため、細工されたページを保存させることでスクリプトが実行され、アプリのネイティブ機能を操作されるおそれがあります(PoC 公開済み)。修正版が提供され次第更新し、それまでは信頼できないページの保存を避けてください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-82090 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82090.json) |
 | 12/21 13:32 | **CVE-2026-80183**<br>OpenStack Keystone 16.0.0〜27.0.2 / 28.0.0〜28.0.2 / 29.0.0〜29.0.2 | Keystone のロール割り当て一覧 API の権限チェックに不備があり、reader ロールしか持たない利用者がドメイン配下の全ユーザー・グループ・ロール割り当て情報を取得できるおそれがあります。27.0.3 / 28.0.3 / 29.0.3 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-80183 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80183.json) |
 | 12/21 13:32 | **CVE-2026-78132**<br>strongSwan 5.1.3 以降 6.1.0 より前 | strongSwan の x509 プラグインが細工された属性証明書を解析すると無限ループに陥り、認証不要でサービス停止を引き起こされるおそれがあります。6.1.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-78132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78132.json) |
