@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 10:32(日本時間)
-- 登録: 14137 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 11:32(日本時間)
+- 登録: 14142 件 / 悪用確認あり: 149 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 11:32 | **CVE-2026-156442**<br>Quantum CatDV Server 10.8.1 より前 | 認証済みユーザーがネットワーク経由で機密性・完全性を損なう操作を行えるおそれがあります。CVE記録には2026年12月に実環境で悪用されたとの記載があるため(ベンダー・公的機関での確認は未取得)、10.8.1 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-156442 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156442.json) |
+| 12/21 11:32 | **CVE-2026-156441**<br>Quantum CatDV Server 10.8.1 より前 | ユーザーアカウントの作成が適切に制限されておらず、遠隔の攻撃者が管理者アカウントなどを作成して認証済みのアクセスを得られるおそれがあります。CVE記録には2026年12月に実環境で悪用されたとの記載があるため(ベンダー・公的機関での確認は未取得)、速やかに 10.8.1 以降へ更新し、不審なアカウントがないか確認してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156441 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156441.json) |
+| 12/21 11:32 | **CVE-2026-156257**<br>rishirajsinghjhelumi Restaurant-Management-Ordering-System(コミット 807a430 まで) | 管理用の delete_menu.php に SQL インジェクションがあり、遠隔からデータベースの内容を読み取り・改ざんされるおそれがあります。攻撃手法が公開済みのため、利用している場合は公開を停止するか入力値の検証を追加してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156257 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156257.json) |
+| 12/21 11:32 | **CVE-2026-156256**<br>Linksys Velop LN1100 ファームウェア 1.0.1.213146 / 1.0.8.216033 / 1.0.9.216616 | BLE のプロビジョニング用 GATT サービス(btsetup)が X-JNAP-Authorization の値を適切に処理せず、認証なしで任意の OS コマンドを実行されるおそれがあります。攻撃手法が公開済みでベンダー対応も未確認のため、修正ファームウェアの提供状況を確認し、それまでは機器の設置場所や利用継続を見直してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156256 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156256.json) |
+| 12/21 11:32 | **CVE-2026-156255**<br>Linksys Velop LN1100 ファームウェア 1.0.9.216616 | Web管理画面の /cgi-bin/container.cgi(CMD=install)で c_name 引数のパス検証が不十分で、ログイン済みの攻撃者が遠隔からパストラバーサルにより機器を乗っ取るおそれがあります。攻撃手法が公開済みでベンダーの対応も確認できないため、管理画面へのアクセスを信頼できる端末に限り、修正版の提供状況を確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156255 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156255.json) |
 | 12/21 10:32 | **CVE-2026-156254**<br>Linksys Velop LN1100 ファームウェア 1.0.9.216616 | JNAP Diagnostics の ExecSysCommand 関数で cmd/param 引数の処理に不備があり、遠隔の攻撃者が任意の OS コマンドを実行できるおそれがあります。攻撃手法が公開済みでベンダーの対応も確認できないため、管理機能を信頼できるネットワークに限定し、修正ファームウェアの提供状況を確認してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156254 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156254.json) |
 | 12/21 10:32 | **CVE-2026-156252**<br>EMQ Neuron 2.15.0 まで | eKuiper プラグインの recv_data_callback 関数(plugins/ekuiper/read_write.c)に境界外読み取りの不具合があり、遠隔から情報漏えいやサービス停止を引き起こされるおそれがあります。ベンダーの対応が確認できないため、eKuiper プラグインの利用を見直し、ネットワークからの到達範囲を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156252 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156252.json) |
 | 12/21 09:32 | **CVE-2026-156250**<br>LobeHub LobeChat 1.143.3 以前 | API ルートハンドラの checkAuth 処理(createBizOpenAI)で認証が欠如しており、遠隔の攻撃者が認証なしで API を利用できるおそれがあります。攻撃手法が公開されているため、修正版への更新や外部からのアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156250 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156250.json) |
