@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 16:33(日本時間)
-- 登録: 14184 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 17:32(日本時間)
+- 登録: 14186 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 17:32 | **CVE-2026-156347**<br>TOTOLINK A950RG 4.1.2cu.5268_B20221104 | TOTOLINK A950RG のクラウド更新確認処理(cloudupdate_check の parse_upgserver_info、magicid/url 引数)にOSコマンドインジェクションがあり、リモートから任意のコマンドを実行されて機器を乗っ取られるおそれがあります。攻撃手法が公開されているため、管理画面を外部に公開せず、修正版の提供状況を確認し、提供がなければ機器の置き換えを検討してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156347 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156347.json) |
+| 12/21 17:32 | **CVE-2026-156287**<br>Twig (twig/twig) 3.32.1 未満 | Twig の非推奨の sandbox タグや include() の sandboxed 引数を使う環境で、ファイバーやコルーチンにより複数の描画が並行すると、サンドボックスが途中で解除され、攻撃者が用意したテンプレートから任意のPHP関数を実行されるおそれがあります。AMPHP・ReactPHP・Swoole などの非同期サーバで利用している場合は 3.32.1 以降へ更新し、信頼できないテンプレートは Twig\Sandbox\Sandbox クラスで描画してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-156287 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156287.json) |
 | 12/21 16:33 | **CVE-2026-156342**<br>RT-Thread 5.3.0 まで(rt-link コンポーネント) | RT-Thread の rt-link(rtlink.c の _long_handle_second)に境界外書き込みの脆弱性があり、リモートから細工したデータでメモリ破壊を起こされるおそれがあります。実証コードが公開されているため、修正コミット(e69e662)を含む版へ更新してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156342 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156342.json) |
 | 12/21 16:33 | **CVE-2026-143304**<br>Linux カーネル 7.3 以降(7.3.7 / 7.4 で修正) | Linux カーネルの nxpwifi ドライバが 11AX_CFG 応答の TLV 長を検証せず、バッファ溢れによるメモリ破壊が起きうる問題です。修正済みカーネル(7.3.7 以降)へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-143304 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143304.json) |
 | 12/21 16:33 | **CVE-2026-143296**<br>Linux カーネル 6.3 以降(6.6.164 / 6.12.120 / 6.18.66 / 7.3.7 で修正) | Linux カーネルの virtio-blk でゾーン追記の一括完了時に誤ったセクタが報告され、データの書き込み位置がずれて破損につながるおそれがあります。各安定版の修正版へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-143296 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143296.json) |
