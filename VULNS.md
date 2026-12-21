@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 18:32(日本時間)
-- 登録: 14198 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 19:32(日本時間)
+- 登録: 14203 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 19:32 | **CVE-2026-156489**<br>Pydantic Logfire Python SDK 3.12.0以上6.0.1未満(mcp v1 と instrument_mcp() 使用時) | 信頼できないMCPサーバーのツール名がスパンのメッセージテンプレートに入り込み、情報漏えい・サービス妨害・条件次第で任意コード実行につながるおそれがあります。6.0.1 以降へ更新するか、ツール名を検証してから呼び出してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156489 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156489.json) |
+| 12/21 19:32 | **CVE-2026-156488**<br>Pydantic Logfire Python SDK 0.27.0以上6.0.1未満 | LogfireLoggingHandler 等に利用者が制御できるキーを持つマッピングを渡すとメッセージテンプレートを乗っ取られ、情報漏えい・サービス妨害・条件次第で任意コード実行につながるおそれがあります。6.0.1 以降へ更新するか、そうしたマッピングを位置引数で渡してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156488 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156488.json) |
+| 12/21 19:32 | **CVE-2026-156354**<br>D-Link DCS-933L ファームウェア 1.14.11 | lanconfig の landap_change_idpassword 処理にOSコマンドインジェクションがあり、遠隔から任意コマンドを実行されるおそれがあり、攻撃コードも公開済みです。サポート状況を確認し、修正がなければ機器の更新やネットワークからの隔離を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156354 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156354.json) |
+| 12/21 19:32 | **CVE-2026-155421**<br>Axiomtek AXWIO64.sys ドライバ 1.0 | ドライバのIOCTLに十分なアクセス制御がなく、ローカルの認証済み攻撃者が物理メモリやI/Oポートを読み書きして権限昇格やシステム停止を引き起こすおそれがあります。ベンダー(TWCERT/CC公表)の修正版・対処情報を確認し適用してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-155421 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155421.json) |
+| 12/21 19:32 | **CVE-2026-154848**<br>はてな mackerel-agent for Linux 0.35.1以上0.89.0未満 | アクセス制限の不備により、対象システムにログインできる利用者がプラグインの実行権限で書き込める任意のファイルを改ざんできるおそれがあります。0.89.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-154848 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154848.json) |
 | 12/21 18:32 | **CVE-2026-99281**<br>Linux カーネル(各安定版の修正コミット適用前) | 所有者が設定されていない永続 tun/tap デバイスに、CAP_NET_ADMIN 権限のないローカルユーザーでも接続できるため、ネットワークトラフィックの傍受や注入に悪用されるおそれがあります。ディストリビューションが提供する修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-99281 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99281.json) |
 | 12/21 18:32 | **CVE-2026-99239**<br>Linux カーネル(各安定版の修正コミット適用前) | Bluetooth L2CAP の接続処理とバインド処理の競合により、1つのチャネルが接続に二重に登録され、解放済みメモリの使用などにつながるおそれがあります。ディストリビューションが提供する修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-99239 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99239.json) |
 | 12/21 18:32 | **CVE-2026-99238**<br>Linux カーネル(各安定版の修正コミット適用前) | モジュールのロード・アンロード時にトレースインスタンスの一覧をロックなしで走査するため、同時にインスタンスを削除すると解放済みメモリを参照するおそれがあります。ディストリビューションが提供する修正済みカーネルへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-99238 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/99xxx/CVE-2026-99238.json) |
