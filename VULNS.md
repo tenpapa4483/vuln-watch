@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 12:33(日本時間)
-- 登録: 14154 件 / 悪用確認あり: 149 件
+- 最終チェック: 12/21 13:32(日本時間)
+- 登録: 14161 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 13:32 | **CVE-2026-82090**<br>Pocket(Android アプリ)8.33.0.0 以前 | Pocket の「Pocket に保存」機能が外部の HTML をそのまま画面に挿入するため、細工されたページを保存させることでスクリプトが実行され、アプリのネイティブ機能を操作されるおそれがあります(PoC 公開済み)。修正版が提供され次第更新し、それまでは信頼できないページの保存を避けてください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-82090 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82090.json) |
+| 12/21 13:32 | **CVE-2026-80183**<br>OpenStack Keystone 16.0.0〜27.0.2 / 28.0.0〜28.0.2 / 29.0.0〜29.0.2 | Keystone のロール割り当て一覧 API の権限チェックに不備があり、reader ロールしか持たない利用者がドメイン配下の全ユーザー・グループ・ロール割り当て情報を取得できるおそれがあります。27.0.3 / 28.0.3 / 29.0.3 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-80183 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/80xxx/CVE-2026-80183.json) |
+| 12/21 13:32 | **CVE-2026-78132**<br>strongSwan 5.1.3 以降 6.1.0 より前 | strongSwan の x509 プラグインが細工された属性証明書を解析すると無限ループに陥り、認証不要でサービス停止を引き起こされるおそれがあります。6.1.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-78132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78132.json) |
+| 12/21 13:32 | **CVE-2026-77642**<br>Tor 0.2.8.2-alpha 以降 0.4.9.9 より前 | Tor がコンセンサスや署名の解析時に想定外のダイジェスト種別を受け取ると範囲外書き込みが起き、特にディレクトリオーソリティではサービス停止などの影響が大きくなるおそれがあります。0.4.9.9 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-77642 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77642.json) |
+| 12/21 13:32 | **CVE-2026-66138**<br>OpenStack Ironic Python Agent 11.6.0 以前の各系列 | Ironic Python Agent が ntp_server の設定値をシェルにそのまま渡すため、manager ロールを持つプロジェクトユーザーがエージェント上で任意のコードを実行できるおそれがあります。OSSA-2026-027 に従い修正版へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-66138 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/66xxx/CVE-2026-66138.json) |
+| 12/21 13:32 | **CVE-2026-54424**<br>Unity Parsec for Windows v2026-05-04.0 以前 | Windows 版 Parsec で SYSTEM 権限のプロセスがユーザー制御の環境変数を使ってしまう問題があり、ローカルユーザーが SYSTEM 権限に昇格できるおそれがあります。修正版(150-104a 以降)へ更新してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-54424 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/54xxx/CVE-2026-54424.json) |
+| 12/21 13:32 | **CVE-2026-48172**<br>LiteSpeed User-End cPanel Plugin 2.4.7 より前 / WHM Plugin 5.3.1.0 より前 | LiteSpeed の cPanel 用プラグインに認証なしで権限昇格(root まで到達しうる)できる脆弱性があり、2026年5月から実際の攻撃が確認されています。プラグインを修正版へ更新し、cPanel のログで不審なアクセス(redisAble 呼び出し)がないか確認してください。 | 10.0 (緊急)<br>v4.0 | **悪用確認あり**<br>CISA KEV に追加(2026-05-26)。ベンダーも実環境での悪用を確認 | [CVE-2026-48172 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/48xxx/CVE-2026-48172.json) |
 | 12/21 12:33 | **CVE-2026-156272**<br>SparkShop 1.1.13 まで | SparkShop の API 用 JWT 認証にハードコードされた鍵が使われており、遠隔の攻撃者がトークンを偽造して認証を回避できるおそれがあります。攻撃手法が公開済みのため、修正コミット f2fd96b を適用するか更新版へ移行してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156272 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156272.json) |
 | 12/21 12:33 | **CVE-2026-155931**<br>Tanium Cloud Workloads 1.0.791 より前 | Tanium Cloud Workloads(Enforce 機能)に解放後メモリ使用の脆弱性があり、コード実行や権限昇格につながるおそれがあります。TAN-2026-184 に従い 1.0.791 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-155931 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155931.json) |
 | 12/21 12:33 | **CVE-2026-155877**<br>Tanium TanOS 1.8.6.0224 / 1.9.0.0130 / 1.9.1.0271 より前 | TanOS に入力値検証の不備と TOCTOU 競合状態があり、ローカルの攻撃者に権限昇格されるおそれがあります。TAN-2026-213 に従い TanOS を更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-155877 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155877.json) |
