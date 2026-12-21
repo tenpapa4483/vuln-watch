@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/21 20:32(日本時間)
-- 登録: 14215 件 / 悪用確認あり: 150 件
+- 最終チェック: 12/21 21:32(日本時間)
+- 登録: 14225 件 / 悪用確認あり: 150 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/21 21:32 | **CVE-2026-19236**<br>Mysoft Dijital Kargo CRM 03.045 以上 04.0266 未満 | Kargo CRM のSQLインジェクションを介してOSコマンドを実行されるおそれがあります。04.0266 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-19236 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19236.json) |
+| 12/21 21:32 | **CVE-2026-152300**<br>WordPress プラグイン GenerateBlocks 2.5.2 未満 | GenerateBlocks のCSRFにより、ログイン中の管理者に細工したページを開かせることで意図しない操作を実行させられるおそれがあります。2.5.2 以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-152300 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152300.json) |
+| 12/21 21:32 | **CVE-2026-150902**<br>WordPress プラグイン GenerateBlocks 2.5.2 未満 | GenerateBlocks のブラインドSQLインジェクションにより、ログイン済みの低権限ユーザーがデータベースの情報を取得できるおそれがあります。2.5.2 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-150902 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150902.json) |
+| 12/21 21:32 | **CVE-2026-138454**<br>WordPress プラグイン Pods 3.3.9.3 未満 | Pods プラグインのSQLインジェクションにより、ログイン済みの低権限ユーザーがデータベースの情報を取得できるおそれがあります。3.3.9.3 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138454 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138454.json) |
+| 12/21 21:32 | **CVE-2026-129145**<br>Centreon Web(24.10.34 / 25.10.21 / 26.10.3 未満) | LDAP 同期グループ名を操作できる攻撃者が、ユーザーの初回ログイン時に任意のSQL文を実行できるおそれがあります。LDAP 連携を使う環境は修正版へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-129145 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129145.json) |
+| 12/21 21:32 | **CVE-2026-128844**<br>Centreon Web(24.10.34 / 25.10.21 / 26.10.3 未満) | Host Monitoring ウィジェットのエクスポート処理に保存型SQLインジェクションがあり、低権限ユーザーがデータベースを読み取り・改ざんできるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-128844 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128844.json) |
+| 12/21 21:32 | **CVE-2026-128843**<br>Centreon Web(24.10.34 / 25.10.21 / 26.10.3 未満) | カスタムビューのウィジェット設定に保存型SQLインジェクションがあり、低権限ユーザーが設定データベースを読み取り・改ざんできるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-128843 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128843.json) |
+| 12/21 21:32 | **CVE-2026-127022**<br>Centreon Open Tickets(24.10.19 / 25.10.14 / 26.10.2 未満) | Open Tickets 機能のSQLインジェクションにより、認証済みユーザーが Centreon のデータベースを読み取り・改ざんできるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-127022 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127022.json) |
+| 12/21 21:32 | **CVE-2026-126043**<br>Centreon Web(24.10.34 / 25.10.21 / 26.10.3 未満) | 低権限の認証済みユーザーがSQLインジェクション(ブラインド)により Centreon のデータベース内容を読み取れるおそれがあります。修正版へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-126043 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126043.json) |
+| 12/21 21:32 | **CVE-2026-111104**<br>Centreon AWIE モジュール(24.10.8 / 25.10.8 / 26.10.1 未満) | Centreon の AWIE モジュールにパストラバーサルがあり、認証なしの遠隔攻撃者がサーバー上のファイルを読み書きできるおそれがあります。修正版へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-111104 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111104.json) |
 | 12/21 20:32 | **CVE-2026-97253**<br>WordPress用 LayerSlider プラグイン 8.4.0以前 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザでスクリプトが実行されるおそれがあります。8.4.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-97253 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97253.json) |
 | 12/21 20:32 | **CVE-2026-84773**<br>WordPress用 EWWW Image Optimizer プラグイン 8.7.6以前 | 認証なしで蓄積型クロスサイトスクリプティングを仕込まれ、閲覧者のブラウザで任意のスクリプトが実行されるおそれがあります。8.7.7 以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-84773 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84773.json) |
 | 12/21 20:32 | **CVE-2026-78289**<br>WordPress用 CozyStay テーマ 1.10.0以前 | 反射型クロスサイトスクリプティングにより、細工したリンクを開いた利用者のブラウザでスクリプトが実行されるおそれがあります。1.10.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-78289 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78289.json) |
