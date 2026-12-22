@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 10:33(日本時間)
-- 登録: 14508 件 / 悪用確認あり: 152 件
+- 最終チェック: 12/22 11:33(日本時間)
+- 登録: 14513 件 / 悪用確認あり: 152 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 11:33 | **CVE-2026-157039**<br>Zone Wallet App 5.19.0 以前 | 弱い認証情報の使用により、認証なしのリモート攻撃者が対象者の生体認証データを差し替えて有効なアクセストークンを取得し、アカウントを乗っ取るおそれがあります。6.4.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157039 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157039.json) |
+| 12/22 11:33 | **CVE-2026-157038**<br>Zone Wallet App 5.19.0 以前 | 弱い認証情報の使用により、認証なしのリモート攻撃者が他の利用者になりすまし、一部の保護機能の利用やセキュリティ設定の変更を行うおそれがあります。6.4.0 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157038 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157038.json) |
+| 12/22 11:33 | **CVE-2026-157037**<br>Zone Wallet App 5.19.0 以前 | 認可チェックの欠如により、認証なしのリモート攻撃者が本人確認情報を偽造してアカウントの紐付け情報を変更し、アカウントを乗っ取るおそれがあります。6.4.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157037 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157037.json) |
+| 12/22 11:33 | **CVE-2026-157036**<br>Zone Wallet App 5.19.0 以前 | リクエスト数の制限がないサービス接続先があり、認証なしのリモート攻撃者が大量の要求を送ることで、応答の遅延やリソース枯渇を起こされるおそれがあります。6.4.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-157036 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157036.json) |
+| 12/22 11:33 | **CVE-2026-156591**<br>D-Link DCS-1100 / DCS-1130L 1.08.8707 | ネットワークカメラの Web 管理画面(infMain.sh)に OS コマンドインジェクションがあり、低い権限を持つ攻撃者にリモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156591 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156591.json) |
 | 12/22 10:33 | **CVE-2026-156590**<br>D-Link DIR-868L 2.03B01 / 2.05B02 | ルーターの DS-Lite DHCPv6 AFTR 設定スクリプト(IPV4.DSLITE.php)に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156590 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156590.json) |
 | 12/22 10:33 | **CVE-2026-156589**<br>TRENDnet TV-IP751WIC 1.03.03 | ネットワークカメラの lanconfig の認証処理(landap_authentication)にスタックバッファオーバーフローがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156589 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156589.json) |
 | 12/22 10:33 | **CVE-2026-156588**<br>TRENDnet TEW-751DR 1.03B03 | ルーターの UPnP イベント処理(genacgi_main)に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156588 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156588.json) |
