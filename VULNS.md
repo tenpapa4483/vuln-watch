@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 16:33(日本時間)
-- 登録: 14548 件 / 悪用確認あり: 155 件
+- 最終チェック: 12/22 17:32(日本時間)
+- 登録: 14553 件 / 悪用確認あり: 155 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 17:32 | **CVE-2026-62007**<br>Unlimited Elements For Elementor(WordPress プラグイン)2.0.26 以前 | 反射型のクロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザで任意のスクリプトを実行されるおそれがあります。2.0.27 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-62007 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/62xxx/CVE-2026-62007.json) |
+| 12/22 17:32 | **CVE-2026-157106**<br>Ultimate Member(WordPress プラグイン)全バージョン(公開時点で修正版なし) | 本人限定に設定したプロフィールのファイル項目に閲覧制限が効かず、購読者権限のログインユーザーに、他の会員がアップロードした身分証などのファイルを取得されるおそれがあります。修正版が出るまで、機密ファイルの受け付け停止や新規登録の制限を検討してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-157106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157106.json) |
+| 12/22 17:32 | **CVE-2026-150083**<br>hackney(Erlang/Elixir 用 HTTP クライアント)4.0.1 以降 4.14.0 より前 | 悪意ある HTTP サーバーが不正な形式の Alt-Svc ヘッダーを返すと、解析処理の負荷が急増し、クライアント側の CPU が占有されて他の通信が滞るおそれがあります。4.14.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-150083 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150083.json) |
+| 12/22 17:32 | **CVE-2026-147783**<br>hackney(Erlang/Elixir 用 HTTP クライアント)4.0.1 以降 4.14.0 より前 | 悪意ある WebSocket サーバーが空の断片フレームを送り続けると、メッセージサイズの上限が働かず、接続したクライアント側のメモリが枯渇するおそれがあります。4.14.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-147783 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147783.json) |
+| 12/22 17:32 | **CVE-2026-141131**<br>hackney(Erlang/Elixir 用 HTTP クライアント)4.0.0 以降 4.14.0 より前 | 悪意ある HTTP/2 サーバーが Alt-Svc ヘッダーを大量に繰り返した応答を返すと、接続したクライアント側のメモリが枯渇し、ノードが停止するおそれがあります。4.14.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-141131 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141131.json) |
 | 12/22 16:33 | **CVE-2026-157002**<br>WordPress プラグイン Participants Database 2.7.9 より前 | SQL インジェクションの不備があり、高い権限を持つ利用者にデータベース内の情報を読み取られるおそれがあります。2.7.9 以降へ更新してください。 | 7.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-157002 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157002.json) |
 | 12/22 16:33 | **CVE-2026-135115**<br>Samba 4.2.0 以降 4.23.15 / 4.24.11 / 4.25.4 より前の各系列(Red Hat Enterprise Linux 7〜10 の samba も影響) | ローカル RPC の認証に迂回の不備があり、サーバー上の低権限ユーザーに SYSTEM 権限のセッションを得られ、AD のディレクトリ情報やローカルアカウントを閲覧・改ざんされるおそれがあります。4.23.15 / 4.24.11 / 4.25.4 以降へ更新し、すぐに更新できない場合は非特権ユーザー名前空間の無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-135115 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135115.json) |
 | 12/22 15:33 | **CVE-2026-86572**<br>Hitachi Volume Replication Driver for Linux 01-01 以降 01-03 より前 | メモリの二重解放により、ローカルの低権限ユーザーに情報の漏えい・改ざんやシステム停止を引き起こされるおそれがあります。01-03 以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-86572 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86572.json) |
