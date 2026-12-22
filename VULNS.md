@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 08:34(日本時間)
-- 登録: 14499 件 / 悪用確認あり: 152 件
+- 最終チェック: 12/22 09:33(日本時間)
+- 登録: 14504 件 / 悪用確認あり: 152 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 09:33 | **CVE-2026-156586**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の Wi-Fi スケジュール設定処理にスタックバッファオーバーフローがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156586 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156586.json) |
+| 12/22 09:33 | **CVE-2026-156585**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の getCrpcConfig に認証の欠如があり、リモートから認証なしで機能を呼び出されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156585 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156585.json) |
+| 12/22 09:33 | **CVE-2026-156584**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の MAC アドレス処理(mac_del_split)に範囲外書き込みがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156584 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156584.json) |
+| 12/22 09:33 | **CVE-2026-156583**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の静的 DHCP 設定処理に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156583 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156583.json) |
+| 12/22 09:33 | **CVE-2026-138610**<br>Apereo openEQUELLA 2026.2.0 より前 | リソース配信用サーブレットに任意ファイル読み取りの欠陥があり、未認証の攻撃者に、データベースの認証情報や保管ファイルなど、サービスの権限で読めるファイルを取得されるおそれがあります。2026.2.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-138610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138610.json) |
 | 12/22 08:34 | **CVE-2026-97391**<br>Pheditor 2.0.7 未満 | ターミナル機能のコマンド制限を引数の指定で回避でき、利用権限を持つ攻撃者に Web サーバーの権限で任意のコマンドを実行されるおそれがあります。2.0.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-97391 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97391.json) |
 | 12/22 08:34 | **CVE-2026-92858**<br>Canva Cavalry(Mac / Windows)2.8.0 未満 | ファイルパスのヌルバイトの扱いに問題があり、細工されたシーンを開くと PC 内の任意のファイルの内容が出力に含まれるおそれがあります。2.8.0 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-92858 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92858.json) |
 | 12/22 08:34 | **CVE-2026-77437**<br>Kiwi TCMS 16.2 未満 | API の検索条件が制限されておらず、権限を持つ認証済みユーザーにパスワードハッシュなどの機密値を推測されるおそれがあります。16.2 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-77437 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/77xxx/CVE-2026-77437.json) |
