@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 09:33(日本時間)
-- 登録: 14504 件 / 悪用確認あり: 152 件
+- 最終チェック: 12/22 10:33(日本時間)
+- 登録: 14508 件 / 悪用確認あり: 152 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 10:33 | **CVE-2026-156590**<br>D-Link DIR-868L 2.03B01 / 2.05B02 | ルーターの DS-Lite DHCPv6 AFTR 設定スクリプト(IPV4.DSLITE.php)に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156590 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156590.json) |
+| 12/22 10:33 | **CVE-2026-156589**<br>TRENDnet TV-IP751WIC 1.03.03 | ネットワークカメラの lanconfig の認証処理(landap_authentication)にスタックバッファオーバーフローがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156589 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156589.json) |
+| 12/22 10:33 | **CVE-2026-156588**<br>TRENDnet TEW-751DR 1.03B03 | ルーターの UPnP イベント処理(genacgi_main)に OS コマンドインジェクションがあり、リモートから任意のコマンドを実行されるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156588 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156588.json) |
+| 12/22 10:33 | **CVE-2026-156587**<br>TRENDnet TV-IP121W 1.1.1 Build 36 | ネットワークカメラに認証情報がハードコードされており、リモートから不正にアクセスされるおそれがあります。攻撃コードが公開されています。機器をインターネットに公開せず、修正版の有無をベンダーに確認し、提供がなければ利用停止や置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156587 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156587.json) |
 | 12/22 09:33 | **CVE-2026-156586**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の Wi-Fi スケジュール設定処理にスタックバッファオーバーフローがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156586 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156586.json) |
 | 12/22 09:33 | **CVE-2026-156585**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の getCrpcConfig に認証の欠如があり、リモートから認証なしで機能を呼び出されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-156585 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156585.json) |
 | 12/22 09:33 | **CVE-2026-156584**<br>TOTOLINK A3700R 9.1.2u.6322_20220609 | cstecgi.cgi の MAC アドレス処理(mac_del_split)に範囲外書き込みがあり、リモートから攻撃されるおそれがあります。攻撃コードが公開されています。管理画面を外部に公開せず、修正版の有無をベンダーに確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156584 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156584.json) |
