@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 07:33(日本時間)
-- 登録: 14897 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 08:32(日本時間)
+- 登録: 14901 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 08:32 | **CVE-2026-157165**<br>CodehubX Gas Connection Booking コミット 4a8339b 以前 | admin_log.php の aid パラメータに SQL インジェクションがあり、未認証の遠隔攻撃者にデータベースを閲覧・改ざんされるおそれがあります。攻撃手法が公開済みで、CVE 情報に修正版の記載はないため、外部公開を避け、入力値の検証とプレースホルダーの使用で対処してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157165.json) |
+| 12/23 08:32 | **CVE-2026-157164**<br>CyberPanel 1.9.1 以前(Cloud API) | 高可用性管理の leaveSwarm 処理に OS コマンドインジェクションがあり、高い権限を持つ遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面と API への接続元を制限し、開発元の情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157164.json) |
+| 12/23 08:32 | **CVE-2026-156814**<br>Elastic Kibana 8.18.0〜8.19.26、9.0.0〜9.5.7(Fleet) | Fleet のパッケージポリシー更新 API の検証が不十分なため、Fleet 管理権限を持つ攻撃者に権限を昇格され、内部インデックスの閲覧や限定的な書き込みをされるおそれがあります。8.19.27 または 9.5.8 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-156814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156814.json) |
+| 12/23 08:32 | **CVE-2026-156665**<br>Elastic Kibana 9.5.0〜9.5.8(Agent Builder) | 取り込まれたデータに仕込まれた細工済みの内容により AI エージェントが不正な操作を行い、処理を依頼した利用者の権限でデータを閲覧・改ざんされるおそれがあります。Alert analysis ワークフローを検知ルールに紐付けている場合は利用者の操作なしで成立します(CVSS 7.4 はこの条件での値、通常は 6.8)。9.5.9 へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-156665 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156665.json) |
 | 12/23 07:33 | **CVE-2026-158329**<br>Mage AI 0.9.81 以前 | イベント関連 API に認証の欠落があり、認証を有効にしていても、未認証の攻撃者にパイプラインを起動されたり、トークンや変数を読み取られたりするおそれがあります。外部からの接続を制限し、提供元の修正情報を確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-158329 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158329.json) |
 | 12/23 07:33 | **CVE-2026-158328**<br>SGLang 1.0.1 以前(Qwen3-VL / Qwen3.5 を --disable-radix-cache で提供する構成) | input_embeds を含む /generate リクエスト 1 件で、未認証の攻撃者にサーバーを停止させられるおそれがあります。API への接続を信頼できる範囲に制限し、提供元の修正情報を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158328 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158328.json) |
 | 12/23 07:33 | **CVE-2026-158327**<br>SGLang 1.0.1 未満 | LoRA を有効にしたサーバーで、細工された /generate リクエストにより例外が起き、未認証の攻撃者にサーバーを停止させられるおそれがあります。1.0.1 へ更新し、API を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158327 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158327.json) |
