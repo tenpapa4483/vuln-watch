@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 17:32(日本時間)
-- 登録: 14553 件 / 悪用確認あり: 155 件
+- 最終チェック: 12/22 18:32(日本時間)
+- 登録: 14554 件 / 悪用確認あり: 155 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 18:32 | **CVE-2026-85041**<br>Red Hat insights-core / insights-client(RHEL 8・9・10、Satellite 6、Lightspeed 関連製品) | insights-client が情報を収集する際、実行中プロセスから得た実行ファイルのパスの検証が不十分なため、ローカルの一般ユーザーに root 権限で任意のコードを実行されるおそれがあります。自動実行の定期収集でも成立し、有効な緩和策は示されていないため、Red Hat の情報を確認し、修正パッケージが提供され次第更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-85041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85041.json) |
 | 12/22 17:32 | **CVE-2026-62007**<br>Unlimited Elements For Elementor(WordPress プラグイン)2.0.26 以前 | 反射型のクロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザで任意のスクリプトを実行されるおそれがあります。2.0.27 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-62007 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/62xxx/CVE-2026-62007.json) |
 | 12/22 17:32 | **CVE-2026-157106**<br>Ultimate Member(WordPress プラグイン)全バージョン(公開時点で修正版なし) | 本人限定に設定したプロフィールのファイル項目に閲覧制限が効かず、購読者権限のログインユーザーに、他の会員がアップロードした身分証などのファイルを取得されるおそれがあります。修正版が出るまで、機密ファイルの受け付け停止や新規登録の制限を検討してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-157106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157106.json) |
 | 12/22 17:32 | **CVE-2026-150083**<br>hackney(Erlang/Elixir 用 HTTP クライアント)4.0.1 以降 4.14.0 より前 | 悪意ある HTTP サーバーが不正な形式の Alt-Svc ヘッダーを返すと、解析処理の負荷が急増し、クライアント側の CPU が占有されて他の通信が滞るおそれがあります。4.14.0 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-150083 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150083.json) |
