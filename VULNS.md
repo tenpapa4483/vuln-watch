@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/22 18:32(日本時間)
-- 登録: 14554 件 / 悪用確認あり: 155 件
+- 最終チェック: 12/22 19:32(日本時間)
+- 登録: 14558 件 / 悪用確認あり: 155 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/22 19:32 | **CVE-2026-156833**<br>D-Link DIR-882 ファームウェア 4.0.1(TR-069 CWMP クライアント) | TR-069 クライアントの STUN 処理にスタックバッファオーバーフローがあり、遠隔の未認証の攻撃者に機器を乗っ取られるおそれがあります。攻撃手法が公開済みで、CVE記録に修正版の記載がないため、TR-069 の無効化や外部からのアクセス遮断、機器の置き換えを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156833 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156833.json) |
+| 12/22 19:32 | **CVE-2026-155128**<br>Red Hat OpenShift API for Data Protection(OADP、非管理者バックアップ機能の有効時) | 非管理者バックアップを有効にしていると、名前空間の利用者が細工した AWS 認証情報を登録し、広いクラスター権限を持つ Velero の Pod 内で任意のコマンドを実行できるおそれがあります。修正版が出るまで、信頼できない利用者への同機能の提供を避け、保存先の登録を管理者の承認制にしてください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-155128 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155128.json) |
+| 12/22 19:32 | **CVE-2026-137688**<br>QEMU(qemu-kvm)の vhost-net(Red Hat Enterprise Linux 8・9・10、OpenShift Container Platform 4・5 が影響) | 解放済みメモリの使用により、仮想マシンの高権限ユーザーがホスト側の QEMU プロセスで任意のコードを実行できるおそれがあり、実証も報告されています。有効な緩和策は示されていないため、Red Hat などの情報を確認し、修正パッケージが提供され次第更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-137688 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137688.json) |
+| 12/22 19:32 | **CVE-2026-107939**<br>HCL Commerce 8 / 9.0.1 / 9.1.0〜9.1.21(Transaction Server) | 遠隔の未認証の攻撃者に、利用者のプロフィール情報を閲覧されるおそれがあります。HCL のサポート情報(KB0135504)を確認し、案内された修正を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-107939 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107939.json) |
 | 12/22 18:32 | **CVE-2026-85041**<br>Red Hat insights-core / insights-client(RHEL 8・9・10、Satellite 6、Lightspeed 関連製品) | insights-client が情報を収集する際、実行中プロセスから得た実行ファイルのパスの検証が不十分なため、ローカルの一般ユーザーに root 権限で任意のコードを実行されるおそれがあります。自動実行の定期収集でも成立し、有効な緩和策は示されていないため、Red Hat の情報を確認し、修正パッケージが提供され次第更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-85041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85041.json) |
 | 12/22 17:32 | **CVE-2026-62007**<br>Unlimited Elements For Elementor(WordPress プラグイン)2.0.26 以前 | 反射型のクロスサイトスクリプティングがあり、細工したリンクを開いた利用者のブラウザで任意のスクリプトを実行されるおそれがあります。2.0.27 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-62007 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/62xxx/CVE-2026-62007.json) |
 | 12/22 17:32 | **CVE-2026-157106**<br>Ultimate Member(WordPress プラグイン)全バージョン(公開時点で修正版なし) | 本人限定に設定したプロフィールのファイル項目に閲覧制限が効かず、購読者権限のログインユーザーに、他の会員がアップロードした身分証などのファイルを取得されるおそれがあります。修正版が出るまで、機密ファイルの受け付け停止や新規登録の制限を検討してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-157106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157106.json) |
