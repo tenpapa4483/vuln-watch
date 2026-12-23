@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 16:33(日本時間)
-- 登録: 15002 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 17:32(日本時間)
+- 登録: 15010 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 17:32 | **CVE-2026-158644**<br>Crypto++ 8.9.0 以前 | 楕円曲線(二進体)の圧縮点の復号で値の検証が不足しており、細工した公開鍵などを受け取ると無限ループに陥り、サービス停止になるおそれがあります。修正を含むリリースは公開時点で未提供のため、修正コミット 749f7d4 を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-158644 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158644.json) |
+| 12/23 17:32 | **CVE-2026-157122**<br>Thinking Software Technology EFence(1.2.66 DB 55 以前) | CVE-2026-157121 とは別の SQL インジェクションがあり、未認証の遠隔の攻撃者にデータベースの内容を閲覧・改ざん・削除されるおそれがあります。1.2.69 DB Ver:58 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157122 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157122.json) |
+| 12/23 17:32 | **CVE-2026-157121**<br>Thinking Software Technology EFence(1.2.66 DB 55 以前) | SQL インジェクションがあり、未認証の遠隔の攻撃者にデータベースの内容を閲覧・改ざん・削除されるおそれがあります。1.2.69 DB Ver:58 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157121.json) |
+| 12/23 17:32 | **CVE-2026-157120**<br>Thinking Software Technology EFence(1.2.66 DB 55 以前) | 認証の欠如により、有効な登録 ID を使う未認証の遠隔の攻撃者に、モバイル端末の管理(MDM)制御を解除されるおそれがあります。1.2.69 DB Ver:58 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-157120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157120.json) |
+| 12/23 17:32 | **CVE-2026-138757**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 整数オーバーフローに起因するバッファオーバーフローがあり、未認証の遠隔の攻撃者にサービス停止を引き起こされるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138757 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138757.json) |
+| 12/23 17:32 | **CVE-2026-133614**<br>Yordam Medya Arşiv Yönetim Otomasyonu(V.2.1.3 未満) | 重要な機能に認証がなく、公開を想定していない機能を外部から使われるおそれがあります。V.2.1.3 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-133614 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133614.json) |
+| 12/23 17:32 | **CVE-2026-133008**<br>Yordam Medya Arşiv Yönetim Otomasyonu(V.2.1.3 未満) | 危険な種類のファイルを未認証でアップロードでき、Web シェルを設置されてサーバー上で任意のコードを実行されるおそれがあります。V.2.1.3 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-133008 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133008.json) |
+| 12/23 17:32 | **CVE-2026-132852**<br>Yordam Medya Arşiv Yönetim Otomasyonu(V.2.1.3 未満) | パストラバーサルがあり、本来アクセスできないディレクトリのファイルを参照されるおそれがあります。V.2.1.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132852 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132852.json) |
 | 12/23 16:33 | **CVE-2026-82167**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 境界外書き込みの問題があり、未認証の遠隔の攻撃者にコマンドを実行されるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-82167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82167.json) |
 | 12/23 16:33 | **CVE-2026-15504**<br>WordPress プラグイン Challan Pro 5.0.1 以前 | フォントのアップロード処理でファイル種別と権限の確認が不十分なため、購読者権限以上のユーザーに任意のファイルを置かれ、コードを実行されるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-15504 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/15xxx/CVE-2026-15504.json) |
 | 12/23 16:33 | **CVE-2026-144413**<br>WordPress プラグイン WooCommerce Multiple Email Recipients 1.2.16 以前 | 未認証の攻撃者がパスワード再設定メールの宛先に自分のアドレスを追加でき、管理者アカウントを乗っ取られるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144413 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144413.json) |
