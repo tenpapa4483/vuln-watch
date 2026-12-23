@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/24 07:33(日本時間)
-- 登録: 15337 件 / 悪用確認あり: 256 件
+- 最終チェック: 12/24 08:33(日本時間)
+- 登録: 15342 件 / 悪用確認あり: 256 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/24 08:33 | **CVE-2026-72772**<br>n8n 2.31.5 未満、2.32.0(2.32.1 で修正) | 外部トークンでログインする Token Exchange の埋め込みログイン機能で、メールアドレスが確認済みかを検証しないため、既存の利用者になりすまされアカウントを乗っ取られるおそれがあります。影響は同機能を有効にし、信頼する鍵を設定した環境に限られます。2.31.5 または 2.32.1 以降へ更新してください。 | 8.9 (高)<br>v4.0 | 確認されていない | [CVE-2026-72772 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72772.json) |
+| 12/24 08:33 | **CVE-2026-154691**<br>Open WebUI 0.6.16 以上 0.12.4 未満 | チャットの入力変数フォームの不備により、ログイン中の利用者が細工されたリンクを開くとスクリプトが実行され、セッショントークンを盗まれて権限を悪用されるおそれがあります。0.12.4 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-154691 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154691.json) |
+| 12/24 08:33 | **CVE-2026-125343**<br>Google Chrome 159.0.8154.58 未満 | Compositing のバッファオーバーフローにより、レンダラープロセスを乗っ取った攻撃者に、細工したページ経由でサンドボックス外で任意のコードを実行されるおそれがあります。159.0.8154.58 以降へ更新してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-125343 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125343.json) |
+| 12/24 08:33 | **CVE-2026-121168**<br>Google Chrome 158.0.8127.36 未満 | DevTools の不備により、利用者をだまして細工したページを操作させることで、サンドボックス内で任意のコードを実行されるおそれがあります。158.0.8127.36 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-121168 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121168.json) |
+| 12/24 08:33 | **CVE-2026-108393**<br>dd-plist(Java ライブラリ)1.30 未満 | バイナリ形式のプロパティリストの解析時に要素数やデータ長の検証が不足しており、細工した小さなデータでメモリを使い果たし、サービス停止に陥るおそれがあります。1.30 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-108393 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108393.json) |
 | 12/24 07:33 | **CVE-2026-95606**<br>WordPress 用プラグイン The Events Calendar 6.17.4 以前 | 信頼できないデータのデシリアライズにより、PHP オブジェクトを注入されるおそれがあります。6.17.4.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-95606 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95606.json) |
 | 12/24 07:33 | **CVE-2026-55560**<br>WsgiDAV 4.3.5 未満 | 共有フォルダー内に外部を指すディレクトリのシンボリックリンクがある場合、WebDAV の利用者に、共有範囲外のファイルを読み取り・変更・削除されるおそれがあります。4.3.5 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-55560 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55560.json) |
 | 12/24 07:33 | **CVE-2026-54814**<br>WordPress 用プラグイン Motors 1.4.109 以前 | 読み込むファイル名の検証不備により、サーバー内の PHP ファイルを不正に読み込まれるおそれがあります(ローカルファイルインクルード)。1.4.110 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-54814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/54xxx/CVE-2026-54814.json) |
