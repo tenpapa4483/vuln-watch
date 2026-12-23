@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 11:32(日本時間)
-- 登録: 14920 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 12:32(日本時間)
+- 登録: 14921 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 12:32 | **CVE-2026-158483**<br>llama.cpp b13638 以前(ggml-rpc サーバー) | テンソルのストライド値の検証不足により、未認証の攻撃者が細工した RPC リクエストでヒープ領域外を読み書きし、メモリ破壊やサーバーのクラッシュを起こすおそれがあります。修正を含む版の有無を確認して更新し、RPC サーバーを信頼できないネットワークに公開しないでください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-158483 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158483.json) |
 | 12/23 11:32 | **CVE-2026-91838**<br>NetworkManager-sstp(GNOME、Linux 用 SSTP VPN プラグイン) | VPN 接続プロファイルの CA 証明書やプロキシなどの項目でシェルの特殊文字が無害化されず、ローカルの一般ユーザーに root 権限で任意のコマンドを実行されるおそれがあります。ディストリビューションの更新情報を確認し、不要ならパッケージを削除してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-91838 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/91xxx/CVE-2026-91838.json) |
 | 12/23 11:32 | **CVE-2026-153412**<br>ASUS ProArt PA32UCX(モニター、ファームウェア MCM108) | 公開されているファームウェア更新イメージに暗号鍵が埋め込まれており、第三者に HDCP 2.x 受信機の秘密鍵を取り出されるおそれがあります。ASUS のセキュリティアドバイザリで対処情報を確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-153412 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153412.json) |
 | 12/23 11:32 | **CVE-2026-151954**<br>WordPress プラグイン Subscriptions for WooCommerce 2.1.4 以前 | 定期購入ボックスの入力欄に格納型 XSS があり、未認証の攻撃者に不正なスクリプトを埋め込まれ、閲覧者のブラウザで実行されるおそれがあります。CVE 情報に修正版の記載はないため、更新の有無を確認し、当面は該当機能の停止を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-151954 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151954.json) |
