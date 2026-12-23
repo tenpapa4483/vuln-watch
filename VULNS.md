@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 19:33(日本時間)
-- 登録: 15013 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 20:33(日本時間)
+- 登録: 15016 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 20:33 | **CVE-2026-158531**<br>eosphoros-ai DB-GPT 0.8.3 以前 | データソース管理 API に認可チェックの欠如があり、遠隔の攻撃者にデータソース接続の編集・削除や情報の参照をされるおそれがあります。攻撃手法が公開済みで修正版は確認できていないため、API へのアクセスを信頼できる範囲に制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-158531 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158531.json) |
+| 12/23 20:33 | **CVE-2026-123822**<br>DRIMO CMS 2.0(サポート終了) | 管理画面のエンドポイントに SQL インジェクションがあり、認証なしの遠隔攻撃者にエラーメッセージを通じてデータベースの情報を取得されるおそれがあります。修正版は提供されないため、利用を中止して別製品へ移行してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-123822 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123822.json) |
+| 12/23 20:33 | **CVE-2026-123821**<br>DRIMO CMS 2.0(サポート終了) | ログイン処理に固定の認証情報が埋め込まれており、これを知った遠隔の攻撃者にシステム全体を乗っ取られ、保存データを閲覧されるおそれがあります。サポート終了製品で修正版は提供されないため、利用を中止して別製品へ移行してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-123821 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123821.json) |
 | 12/23 18:33 | **CVE-2026-156463**<br>Apache APISIX Ingress Controller 2.0.0〜2.2.0(APISIX 3.17.0〜3.21.0 と併用時) | 監視対象の名前空間で Ingress やルートのリソースを作成できる利用者に、Admin API キーを含むゲートウェイの秘密情報を取得され、ゲートウェイを完全に制御されるおそれがあります。2.3.0 へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156463.json) |
 | 12/23 18:33 | **CVE-2026-156462**<br>Apache APISIX Ingress Controller 2.1.0〜2.2.0(admission webhook 有効時) | admission webhook に認証がなく、クラスター内ネットワークから到達できるワークロードに、APISIX ゲートウェイ上で任意のコードを実行され、全名前空間の Secret を取得されるおそれがあります。2.3.0 へ更新し、すぐに更新できない場合は webhook を無効にするか NetworkPolicy で接続元を制限してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156462 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156462.json) |
 | 12/23 18:33 | **CVE-2026-126058**<br>Google Cloud Managed Service for Apache Spark(2026-10-24 より前) | 認可チェックの欠如により、認証済みの攻撃者に、他プロジェクトのセッションテンプレート設定(機密性の高い実行時プロパティを含む)を読み取られるおそれがありました。Google 側で 2026-10-24 に修正済みで、利用者の対応は不要です。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-126058 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126058.json) |
