@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 21:34(日本時間)
-- 登録: 15032 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 22:33(日本時間)
+- 登録: 15037 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 22:33 | **CVE-2026-158779**<br>Smart Gateways Smart Meter Gateway ファームウェア 2026120201 以前 | 初期設定の管理者認証情報が運用開始後も変更を求められずに有効なままで、遠隔の攻撃者に管理者権限で機器を操作されるおそれがあります。直ちに初期パスワードを変更し、管理画面をインターネットに公開しないでください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-158779 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158779.json) |
+| 12/23 22:33 | **CVE-2026-158533**<br>TOTOLINK N350RT ファームウェア 9.3.5u.6466_B20250825 | 管理画面の setPasswordCfg 処理にスタックバッファオーバーフローがあり、遠隔から細工した要求を送られると、機器の異常終了や任意コード実行につながるおそれがあります。攻撃手法が公開済みで CVE記録に修正版の記載がないため、管理画面へのアクセスを制限し、機器の置き換えを検討してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-158533 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158533.json) |
+| 12/23 22:33 | **CVE-2026-158193**<br>Red Hat build of Apache Camel - HawtIO 4(Hawtio Operator) | Jolokia 用クライアント証明書の秘密鍵がテナントの名前空間に複製されることがあり、Secret を読めるテナントが、その証明書を信頼するサービスに認証できるおそれがあります。Red Hat の情報で修正状況を確認し、Hawtio リソースの作成権限と Secret の閲覧権限を見直してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158193 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158193.json) |
+| 12/23 22:33 | **CVE-2026-155801**<br>GNU Emacs(Red Hat Enterprise Linux 6〜10 のパッケージなど) | 表計算機能の SES モードでセル名の検証に不備があり、細工されたファイルを開くと、利用者の権限で任意のコードを実行されるおそれがあります。信頼できない SES ファイルを開かず、修正版の提供状況を確認して更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-155801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155801.json) |
+| 12/23 22:33 | **CVE-2026-10614**<br>Hugging Face Transformers 5.10.1 より前 | compressed-tensors の量子化設定の検証不備により、細工されたモデルリポジトリを読み込むと、trust_remote_code を無効にしていても任意のコードを実行されるおそれがあります。5.10.1 以降へ更新し、信頼できないモデルを読み込まないでください。 | 7.8 (高)<br>v3.0 | 確認されていない | [CVE-2026-10614 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/10xxx/CVE-2026-10614.json) |
 | 12/23 21:34 | **CVE-2026-76065**<br>NASA CryptoLib 1.2.2〜1.5.2 | KMC 暗号サービスクライアントの文字列終端処理に不備があり、KMC の応答を操作できる攻撃者に範囲外読み取りを起こされ、プロセスが異常終了するおそれがあります。修正の提供状況を確認し、信頼できる KMC サーバーとのみ通信させてください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-76065 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76065.json) |
 | 12/23 21:34 | **CVE-2026-158774**<br>D-Link DIR-819 ファームウェア 1.06B05〜1.06B06 | telnet を有効化する機能に認証がなく、隣接ネットワーク上の攻撃者が telnet を開放し、初期設定の認証情報で機器を操作できるおそれがあります。CVE記録に修正版の記載がないため、初期パスワードの変更と管理画面へのアクセス制限を行い、機器の置き換えを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158774 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158774.json) |
 | 12/23 21:34 | **CVE-2026-158720**<br>valkey-search 1.1.0〜1.3.0 | 検索式の処理に再帰回数の制限不備があり、演算子を大量に連ねた FT.AGGREGATE の式を送られると valkey-server が異常終了するおそれがあります。修正版の提供状況を確認し、それまでは接続元を信頼できるクライアントに限定してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158720 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158720.json) |
