@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 17:32(日本時間)
-- 登録: 15010 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 18:33(日本時間)
+- 登録: 15013 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 18:33 | **CVE-2026-156463**<br>Apache APISIX Ingress Controller 2.0.0〜2.2.0(APISIX 3.17.0〜3.21.0 と併用時) | 監視対象の名前空間で Ingress やルートのリソースを作成できる利用者に、Admin API キーを含むゲートウェイの秘密情報を取得され、ゲートウェイを完全に制御されるおそれがあります。2.3.0 へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156463 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156463.json) |
+| 12/23 18:33 | **CVE-2026-156462**<br>Apache APISIX Ingress Controller 2.1.0〜2.2.0(admission webhook 有効時) | admission webhook に認証がなく、クラスター内ネットワークから到達できるワークロードに、APISIX ゲートウェイ上で任意のコードを実行され、全名前空間の Secret を取得されるおそれがあります。2.3.0 へ更新し、すぐに更新できない場合は webhook を無効にするか NetworkPolicy で接続元を制限してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-156462 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156462.json) |
+| 12/23 18:33 | **CVE-2026-126058**<br>Google Cloud Managed Service for Apache Spark(2026-10-24 より前) | 認可チェックの欠如により、認証済みの攻撃者に、他プロジェクトのセッションテンプレート設定(機密性の高い実行時プロパティを含む)を読み取られるおそれがありました。Google 側で 2026-10-24 に修正済みで、利用者の対応は不要です。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-126058 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126058.json) |
 | 12/23 17:32 | **CVE-2026-158644**<br>Crypto++ 8.9.0 以前 | 楕円曲線(二進体)の圧縮点の復号で値の検証が不足しており、細工した公開鍵などを受け取ると無限ループに陥り、サービス停止になるおそれがあります。修正を含むリリースは公開時点で未提供のため、修正コミット 749f7d4 を適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-158644 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158644.json) |
 | 12/23 17:32 | **CVE-2026-157122**<br>Thinking Software Technology EFence(1.2.66 DB 55 以前) | CVE-2026-157121 とは別の SQL インジェクションがあり、未認証の遠隔の攻撃者にデータベースの内容を閲覧・改ざん・削除されるおそれがあります。1.2.69 DB Ver:58 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157122 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157122.json) |
 | 12/23 17:32 | **CVE-2026-157121**<br>Thinking Software Technology EFence(1.2.66 DB 55 以前) | SQL インジェクションがあり、未認証の遠隔の攻撃者にデータベースの内容を閲覧・改ざん・削除されるおそれがあります。1.2.69 DB Ver:58 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157121.json) |
