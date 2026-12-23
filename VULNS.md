@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 15:33(日本時間)
-- 登録: 14995 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 16:33(日本時間)
+- 登録: 15002 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 16:33 | **CVE-2026-82167**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 境界外書き込みの問題があり、未認証の遠隔の攻撃者にコマンドを実行されるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-82167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82167.json) |
+| 12/23 16:33 | **CVE-2026-15504**<br>WordPress プラグイン Challan Pro 5.0.1 以前 | フォントのアップロード処理でファイル種別と権限の確認が不十分なため、購読者権限以上のユーザーに任意のファイルを置かれ、コードを実行されるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-15504 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/15xxx/CVE-2026-15504.json) |
+| 12/23 16:33 | **CVE-2026-144413**<br>WordPress プラグイン WooCommerce Multiple Email Recipients 1.2.16 以前 | 未認証の攻撃者がパスワード再設定メールの宛先に自分のアドレスを追加でき、管理者アカウントを乗っ取られるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-144413 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144413.json) |
+| 12/23 16:33 | **CVE-2026-138763**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 整数オーバーフローに起因するバッファオーバーフローがあり、未認証の遠隔の攻撃者にサービス停止を引き起こされるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138763 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138763.json) |
+| 12/23 16:33 | **CVE-2026-138762**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 整数オーバーフローに起因するバッファオーバーフローがあり、未認証の遠隔の攻撃者にサービス停止を引き起こされるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138762 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138762.json) |
+| 12/23 16:33 | **CVE-2026-138761**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 整数オーバーフローに起因するバッファオーバーフローがあり、未認証の遠隔の攻撃者にサービス停止を引き起こされるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138761 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138761.json) |
+| 12/23 16:33 | **CVE-2026-138759**<br>Dell iDRAC Service Module(iSM)Windows/Linux/ESXi 版 6.2.0.0 未満 | 整数オーバーフローに起因するバッファオーバーフローがあり、未認証の遠隔の攻撃者にサービス停止を引き起こされるおそれがあります。6.2.0.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-138759 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138759.json) |
 | 12/23 15:33 | **CVE-2026-85039**<br>WordPress プラグイン Massive Cryptocurrency Widgets 3.3.1 以前 | 購読者以上の権限を持つ利用者が設定値に不正なスクリプトを保存でき、ページの閲覧者のブラウザーで実行されるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-85039 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85039.json) |
 | 12/23 15:33 | **CVE-2026-158501**<br>snappy-java(BitShuffle.unshuffle の ByteBuffer 版。Red Hat の Camel・OpenShift Serverless 等にも関係) | 入力バッファーの位置が出力側より大きい状態で呼び出すと領域外書き込みが起き、メモリ破壊や JVM のクラッシュにつながるおそれがあります。CVE の参照情報にある 1.1.10.13 への更新を確認し、更新までは両バッファーを slice() してから渡してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-158501 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158501.json) |
 | 12/23 15:33 | **CVE-2026-158151**<br>Netcore POWER 8L 3.0.8.904 | get_wan_type.cgi の uiname 引数の処理で NULL ポインタ参照が起き、遠隔からサービス不能にされるおそれがあります。攻撃コードが公開済みでベンダーの回答はないため、管理画面を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158151 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158151.json) |
