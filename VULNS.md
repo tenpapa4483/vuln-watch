@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 09:33(日本時間)
-- 登録: 14911 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 10:32(日本時間)
+- 登録: 14913 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 10:32 | **CVE-2026-157172**<br>NASA CryptoLib 1.5.1 以前(TM セキュリティ処理) | Crypto_TM_Do_Decrypt 関数に整数アンダーフローがあり、遠隔からの攻撃で処理の異常などを引き起こされるおそれがあります。攻撃手法が公開済みで、CVE 情報に修正版の記載はないため、信頼できない TM フレームの入力を制限し、開発元の更新情報を確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157172 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157172.json) |
+| 12/23 10:32 | **CVE-2026-157171**<br>NASA CryptoLib 1.5.1 以前(AOS フレーム処理) | Crypto_AOS_ProcessSecurity 関数に整数アンダーフローがあり、遠隔からの攻撃で処理の異常などを引き起こされるおそれがあります。攻撃手法が公開済みのため、修正版の 1.5.2 へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157171 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157171.json) |
 | 12/23 09:33 | **CVE-2026-158355**<br>Forgejo 15.0.14 未満、16.0.0〜16.0.7、17.0.4 未満 | 特殊文字を含むファイル名が保護対象のパターンと照合されず、書き込み権限を持つ共同作業者に、保護ブランチ上の CI ワークフローなどの保護ファイルを変更されるおそれがあります。15.0.14 または 17.0.4 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-158355 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158355.json) |
 | 12/23 09:33 | **CVE-2026-158339**<br>NASA F Prime 4.3.0〜4.4.2(CfdpManager) | CFDP の受信処理にパストラバーサルがあり、アップリンクに CFDP データを送れる攻撃者に、任意の場所のファイルを作成・上書きされるおそれがあります。CVE 情報に修正版の記載はないため、受信経路の制限と宛先ファイル名の検証を行い、開発元の情報を確認してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-158339 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158339.json) |
 | 12/23 09:33 | **CVE-2026-158338**<br>zip-a-folder(npm)2.0.0〜7.0.0 | glob パターンの検証不足によるパストラバーサルがあり、圧縮元の指定を操作できる攻撃者に、Node.js プロセスが読める作業ディレクトリ外のファイルを取得されるおそれがあります。7.0.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158338 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158338.json) |
