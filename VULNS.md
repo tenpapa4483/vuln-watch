@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/24 06:33(日本時間)
-- 登録: 15331 件 / 悪用確認あり: 256 件
+- 最終チェック: 12/24 07:33(日本時間)
+- 登録: 15337 件 / 悪用確認あり: 256 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/24 07:33 | **CVE-2026-95606**<br>WordPress 用プラグイン The Events Calendar 6.17.4 以前 | 信頼できないデータのデシリアライズにより、PHP オブジェクトを注入されるおそれがあります。6.17.4.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-95606 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/95xxx/CVE-2026-95606.json) |
+| 12/24 07:33 | **CVE-2026-55560**<br>WsgiDAV 4.3.5 未満 | 共有フォルダー内に外部を指すディレクトリのシンボリックリンクがある場合、WebDAV の利用者に、共有範囲外のファイルを読み取り・変更・削除されるおそれがあります。4.3.5 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-55560 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55560.json) |
+| 12/24 07:33 | **CVE-2026-54814**<br>WordPress 用プラグイン Motors 1.4.109 以前 | 読み込むファイル名の検証不備により、サーバー内の PHP ファイルを不正に読み込まれるおそれがあります(ローカルファイルインクルード)。1.4.110 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-54814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/54xxx/CVE-2026-54814.json) |
+| 12/24 07:33 | **CVE-2026-159121**<br>MongoDB Ops Manager 7.0.0 以上 7.0.23 未満、8.0.0 以上 8.0.25 未満 | 監査ログにパスワード再設定用の情報が含まれるため、読み取り専用などの限定的なグローバル権限を持つ利用者に、管理者権限を奪われるおそれがあります。7.0.23 または 8.0.25 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-159121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159121.json) |
+| 12/24 07:33 | **CVE-2026-159120**<br>MongoDB Ops Manager 7.0.0 以上 7.0.23 未満、8.0.0 以上 8.0.25 未満 | ログイン処理の不備により、ローカルパスワードが未設定のアカウント(外部認証からローカル認証へ移行した環境など)のパスワード再設定用の情報が認証なしで漏れ、アカウントを乗っ取られるおそれがあります。7.0.23 または 8.0.25 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-159120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159120.json) |
+| 12/24 07:33 | **CVE-2026-102840**<br>mediasoup npm 版 3.20.0 以上 3.23.0 未満、Rust 版 0.22.0 以上 0.24.0 未満、mediasoup-sys 0.12.0 以上 0.14.0 未満 | SCTP エラー処理の整数オーバーフローにより、DataChannel を接続した相手にワーカーを停止させられ、他の通話も中断するおそれがあります。npm 版 3.23.0、Rust 版 0.24.0、mediasoup-sys 0.14.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-102840 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/102xxx/CVE-2026-102840.json) |
 | 12/24 06:33 | **CVE-2026-61796**<br>GLPI 用プラグイン Oauthimap 1.5.0 以上 1.5.3 未満 | 認可情報のメール欄がエスケープされず、編集権限を持つ利用者に、閲覧者のブラウザーでスクリプトを実行されるおそれがあります(格納型 XSS)。1.5.3 以降へ更新してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-61796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/61xxx/CVE-2026-61796.json) |
 | 12/24 06:33 | **CVE-2026-159088**<br>MongoDB Ops Manager 7.0.0 以上 7.0.23 未満、8.0.0 以上 8.0.25 未満 | 監視設定に細工された正規表現を保存されると処理が終わらなくなり、全プロジェクトの監視が止まるおそれがあります。悪用には監視の管理権限が必要です。7.0.23 または 8.0.25 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-159088 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159088.json) |
 | 12/24 06:33 | **CVE-2026-159042**<br>HDF5 2.3.0 以前 | v2 B-tree の総レコード数の検証不備により、細工された HDF5 ファイルを開くとヒープ領域を破壊され、任意のコードを実行されるおそれがあります。出所の不明なファイルを開かず、HDF Group の修正情報を確認してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-159042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159042.json) |
