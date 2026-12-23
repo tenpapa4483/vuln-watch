@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/23 14:34(日本時間)
-- 登録: 14989 件 / 悪用確認あり: 156 件
+- 最終チェック: 12/23 15:33(日本時間)
+- 登録: 14995 件 / 悪用確認あり: 156 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/23 15:33 | **CVE-2026-85039**<br>WordPress プラグイン Massive Cryptocurrency Widgets 3.3.1 以前 | 購読者以上の権限を持つ利用者が設定値に不正なスクリプトを保存でき、ページの閲覧者のブラウザーで実行されるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-85039 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85039.json) |
+| 12/23 15:33 | **CVE-2026-158501**<br>snappy-java(BitShuffle.unshuffle の ByteBuffer 版。Red Hat の Camel・OpenShift Serverless 等にも関係) | 入力バッファーの位置が出力側より大きい状態で呼び出すと領域外書き込みが起き、メモリ破壊や JVM のクラッシュにつながるおそれがあります。CVE の参照情報にある 1.1.10.13 への更新を確認し、更新までは両バッファーを slice() してから渡してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-158501 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158501.json) |
+| 12/23 15:33 | **CVE-2026-158151**<br>Netcore POWER 8L 3.0.8.904 | get_wan_type.cgi の uiname 引数の処理で NULL ポインタ参照が起き、遠隔からサービス不能にされるおそれがあります。攻撃コードが公開済みでベンダーの回答はないため、管理画面を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158151 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158151.json) |
+| 12/23 15:33 | **CVE-2026-158150**<br>Netcore POWER 8L 3.0.8.904 | plugin_local_debug_set.cgi の localdebug 引数の処理で NULL ポインタ参照が起き、遠隔からサービス不能にされるおそれがあります。攻撃コードが公開済みでベンダーの回答はないため、管理画面を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158150 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158150.json) |
+| 12/23 15:33 | **CVE-2026-154041**<br>EC-CUBE 3系 3.0.2〜3.0.18-p7 | 別経路による認証回避があり、未認証の攻撃者に管理画面の操作やデータの閲覧・改ざんをされるおそれがあります。開発元の案内に従って修正を適用し、適用までは管理画面への接続元を制限してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-154041 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154041.json) |
+| 12/23 15:33 | **CVE-2026-147719**<br>WordPress プラグイン Product Option Kit(WooCommerce 用)1.6.0 以前 | 未認証の攻撃者が商品オプションの入力値に不正なスクリプトを保存でき、管理者が注文画面を開いた際などに実行されるおそれがあります。修正版の有無を確認して更新し、なければ無効化を検討してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-147719 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147719.json) |
 | 12/23 14:34 | **CVE-2026-158149**<br>Netcore POWER 8L 3.0.8.904 | CGI の plugin_update_status_set 処理に NULL ポインタ参照があり、遠隔の攻撃者にサービスを停止されるおそれがあります。攻撃手法は公開済みで、CVE 情報に修正版の記載はありません。管理画面を外部に公開せず、接続元を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158149 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158149.json) |
 | 12/23 14:34 | **CVE-2026-151988**<br>WordPress プラグイン Essential Addons for Elementor 6.8.12 以前 | args パラメータの処理に SQL インジェクションがあり、未認証の攻撃者にデータベースの情報を盗み出されるおそれがあります。修正版への更新を確認し、適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-151988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151988.json) |
 | 12/23 14:34 | **CVE-2026-149806**<br>WordPress プラグイン Activity Logs(PublishPress / Logtivity)3.3.15 以前 | 表示名の処理に安全でないデシリアライズがあり、購読者以上の権限を持つ攻撃者に PHP オブジェクトを注入されるおそれがあります。実害が生じるのは、悪用可能なコードを含む別のプラグインやテーマがある場合です。修正版への更新を確認し、適用してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-149806 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149806.json) |
