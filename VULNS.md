@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/24 09:34(日本時間)
-- 登録: 15379 件 / 悪用確認あり: 257 件
+- 最終チェック: 12/24 10:32(日本時間)
+- 登録: 15383 件 / 悪用確認あり: 257 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/24 10:32 | **CVE-2026-155099**<br>MongoDB Ops Manager 8.0.0 以上 8.0.29 未満、9.0.0 以上 9.0.3 未満 | 同梱の Java ランタイムの Base64 復号処理にメモリ安全性の問題があり、特定の CPU 環境では未認証の第三者の入力が該当処理に届く可能性があります。ベンダーは製品への実際の影響は確認されていないとしていますが、8.0.29 または 9.0.3 以降への更新を推奨します。 | 9.5 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-155099 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155099.json) |
+| 12/24 10:32 | **CVE-2026-102889**<br>Ferret (MontFerret) 2.0.0-alpha.30~2.0.0-alpha.33 | 既定の HTTP ポリシーが内部ネットワークやループバック宛ての通信を許可しており、クエリや URL を操作できる攻撃者に、サーバー経由で内部サービスの応答を読み取られるおそれがあります(SSRF)。2.0.0-alpha.34 以降へ更新してください。 | 7.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-102889 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/102xxx/CVE-2026-102889.json) |
+| 12/24 10:32 | **CVE-2026-102883**<br>esm.sh 138 未満 | 細工された npm パッケージをビルドさせることで、パッケージ外のパスを参照され、サーバー上の JSON ファイル(設定内の秘密情報など)を読み取られるおそれがあります。138 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-102883 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/102xxx/CVE-2026-102883.json) |
+| 12/24 10:32 | **CVE-2026-102545**<br>esm.sh 136 以上 138 未満(プライベート npm レジストリの認証情報を設定した自己ホスト環境) | パッケージ取得時に配布元 URL がレジストリと同一かを確認せず認証情報を送るため、メタデータを操作できる攻撃者にレジストリの認証情報を盗まれるおそれがあります。138 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-102545 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/102xxx/CVE-2026-102545.json) |
 | 12/24 09:34 | **CVE-2026-159194**<br>Forgejo 15.0.15 未満、16.0.0 以上 17.0.5 未満 | プルリクエストのマージ先に想定外の Git 参照を指定できるため、攻撃者が用意したワークフローを実行され、リポジトリのシークレットを盗まれるおそれがあります。15.0.15 または 17.0.5 以降へ速やかに更新し、シークレットの交換も検討してください。 | 9.9 (緊急)<br>v3.1 | **悪用確認あり**<br>CVE レコード(MITRE)に 2026年12月の悪用確認の記載 | [CVE-2026-159194 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159194.json) |
 | 12/24 09:34 | **CVE-2026-159185**<br>Filestash(コミット efb6752 より前) | OnlyOffice 連携の権限確認漏れにより、閲覧専用の共有リンクなどを持つ利用者に、文書を任意の内容で上書きされるおそれがあります。コミット efb6752 を含む版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-159185 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159185.json) |
 | 12/24 09:34 | **CVE-2026-159184**<br>Filestash(コミット efb6752 より前) | OnlyOffice 連携の通知処理の不備により、文書キーを持つ攻撃者に、サーバーから内部ネットワークやクラウドのメタデータへ通信させられ、応答を読み取られるおそれがあります(SSRF)。コミット efb6752 を含む版へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-159184 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159184.json) |
