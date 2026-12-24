@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 01:32(日本時間)
-- 登録: 15467 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 02:32(日本時間)
+- 登録: 15471 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 02:32 | **CVE-2026-159552**<br>ProFTPD 1.3.9g 以前、1.3.10rc1〜1.3.10rc7(mod_ban 使用時) | mod_ban の一覧が満杯になると処理が無限ループし、BanOnEvent ルールを設定した環境では認証なしのリモート攻撃者にサービスを停止させられるおそれがあります。CVE公開時点で修正を含むリリースはないため、修正コミット b037e9c を適用するか、適用まで BanOnEvent ルールの利用を見直してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159552 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159552.json) |
+| 12/25 02:32 | **CVE-2026-159537**<br>Argo CD 2.8.0 以上 3.4.15 未満、3.5.0 以上 3.5.9 未満、3.6.0 以上 3.6.3 未満 | 許可された Helm チャートリポジトリを操作できる攻撃者が chart の home URL に不正なリンクを仕込み、利用者がクリックするとその権限で Argo CD の API を操作されるおそれがあります。3.4.15、3.5.9、3.6.3 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-159537 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159537.json) |
+| 12/25 02:32 | **CVE-2026-159271**<br>the-book-group_admin edu_mall_java_api 20261211 以前 | orderField 引数の処理不備により、リモートから SQL インジェクション攻撃を受けるおそれがあります。攻撃コードが公開されており修正版は確認できないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159271 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159271.json) |
+| 12/25 02:32 | **CVE-2026-159270**<br>alldatacenter alldata 0.7.1 以前(service-data-dts) | JobInfoController の glueType/glueSource 引数の処理不備により、リモートから OS コマンドを実行されるおそれがあります。攻撃コードが公開されており修正版は確認できないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159270 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159270.json) |
 | 12/25 01:32 | **CVE-2026-159511**<br>Rebacklogs 4.3.5 未満 | チケットやスプリントなどの処理で権限確認が欠けており、プロジェクトに属さないログイン済みユーザーに非公開チケットの閲覧やステータス・カテゴリの削除をされるおそれがあります。4.3.5 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-159511 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159511.json) |
 | 12/25 01:32 | **CVE-2026-159510**<br>treg (tools-registry) 0.1.0 以上 0.28.0 未満 | POST /run の引数処理の不備により、ツール登録権限を持つ組織メンバーに拒否パターンを回避され、サーバーの実行ユーザー権限で任意のプログラムを実行されるおそれがあります。0.28.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159510 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159510.json) |
 | 12/25 01:32 | **CVE-2026-159508**<br>RuView wifi-densepose-sensing-server 0.3.1〜0.3.4 | APIトークンを設定していてもストリーミング用エンドポイントに認証がかからず、認証なしの第三者に在室・姿勢・バイタル情報の配信を閲覧されるおそれがあります。開発元の修正を確認して適用し、それまでは外部からの接続を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159508 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159508.json) |
