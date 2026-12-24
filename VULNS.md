@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/24 21:34(日本時間)
-- 登録: 15419 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/24 22:33(日本時間)
+- 登録: 15423 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/24 22:33 | **CVE-2026-155579**<br>Joomla 用拡張 JoomCCK 1.0〜6.4.8 | 動画フィールドのダウンロード処理にパストラバーサルの不備があり、レコードを投稿できる未認証の攻撃者にサーバー上の任意のファイルを読み取られるおそれがあります。6.4.9 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-155579 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155579.json) |
+| 12/24 22:33 | **CVE-2026-155578**<br>Joomla 用拡張 JoomCCK 1.0〜6.4.8 | 画像フィールドのファイルパスの扱いに不備があり、レコードを投稿できる未認証の攻撃者に Joomla 配下の任意のファイルを削除されるおそれがあります。6.4.9 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-155578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155578.json) |
+| 12/24 22:33 | **CVE-2026-155576**<br>Joomla 用拡張 JoomCCK 1.0〜6.4.8 | レコードのコピー処理でファイル名や拡張子が検証されず、認証なしの攻撃者に PHP ファイルを設置され、任意のコードを実行されるおそれがあります。6.4.9 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-155576 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155576.json) |
+| 12/24 22:33 | **CVE-2026-133808**<br>Dell SupportAssist for Aluminium OS 1.1.0 未満 | 暗号鍵がソフトウェアに固定で埋め込まれており、認証なしの遠隔の攻撃者に情報を改ざんされるおそれがあります。1.1.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-133808 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133808.json) |
 | 12/24 21:34 | **CVE-2026-89035**<br>MikroTik RouterOS 7.23.6 以前、7.24.0〜7.24.5(WebFig) | WebFig のセッショントークンが通信ごとに結び付けられておらず、盗み取ったトークンを再利用されて管理者としてアクセスされ続けるおそれがあります。ベンダーの修正状況を確認して更新し、WebFig への接続元を信頼できるネットワークに限定してください。 | 9.1 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-89035 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89035.json) |
 | 12/24 21:34 | **CVE-2026-73611**<br>File Browser 2.50.0 以上 2.63.22 未満 | プロキシ認証と独自のログアウトページを併用する構成では JWT の有効期限が検証されず、過去のトークンで管理機能などにアクセスされ続けるおそれがあります。2.63.22 以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-73611 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/73xxx/CVE-2026-73611.json) |
 | 12/24 21:34 | **CVE-2026-63089**<br>WireGuard Easy(wg-easy)15.3.0 以前 | 設定配布用ワンタイムリンクのトークンが推測しやすく、認証なしの遠隔の攻撃者に総当たりされて VPN 接続用の秘密鍵を盗まれ、利用者になりすまされるおそれがあります。修正コミット 66b292b を含む版へ更新し、管理画面の公開範囲を制限してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-63089 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63089.json) |
