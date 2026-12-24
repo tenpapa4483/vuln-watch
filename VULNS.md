@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 04:32(日本時間)
-- 登録: 15476 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 05:32(日本時間)
+- 登録: 15478 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 05:32 | **CVE-2026-159283**<br>Canner WrenAI GenBI Classic 0.29.2 以前(wren-ui) | wren-ui のデータソース保存処理に認証がなく、リモートの第三者に不正に操作されるおそれがあります。攻撃コードが公開されており、旧製品系列のため修正の予定もないことから、外部からの接続を遮断し、利用の継続を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159283 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159283.json) |
+| 12/25 05:32 | **CVE-2026-124757**<br>needrestart 3.11.1 未満 | cgroup パスの照合が不十分なため、ローカルの一般ユーザーが管理者セッションのプロセスを装い、通知フック経由で root 権限の任意コマンドを実行できるおそれがあります。3.11.1 以降、または各ディストリビューションの修正済みパッケージへ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-124757 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124757.json) |
 | 12/25 04:32 | **CVE-2026-159599**<br>MongoDB Ops Manager 7.0.16〜7.0.23 未満 / 8.0.10〜8.0.25 未満 | プロジェクトの Monitoring Admin 権限を持つ利用者が、細工した Webhook 通知テンプレートでサーバーの処理を占有し、全プロジェクトのアラート通知を止められるおそれがあります。影響範囲外の版(7.0.23 以降または 8.0.25 以降)へ更新し、権限の付与先を見直してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-159599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159599.json) |
 | 12/25 04:32 | **CVE-2026-159594**<br>BlueZ(Red Hat Enterprise Linux 6 / 7 / 8 / 9 / 10 の bluez パッケージ) | 署名付き書き込みの送信データを組み立てる処理でサイズ計算の整数オーバーフローが起き、ヒープ領域があふれてメモリが破壊されるおそれがあります。CVE 情報には修正版の記載がないため、Red Hat の更新情報を確認し、提供され次第 bluez を更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-159594 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159594.json) |
 | 12/25 04:32 | **CVE-2026-159274**<br>alldatacenter alldata 0.7.1 以前(data-dts) | data-dts のデータソース照会処理に SQL インジェクションがあり、リモートからデータの閲覧や改ざんを受けるおそれがあります。攻撃コードが公開されており、開発元は対応予定なしとしているため、外部からの接続を遮断し、利用の継続を見直してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159274 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159274.json) |
