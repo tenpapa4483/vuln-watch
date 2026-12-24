@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/24 14:33(日本時間)
-- 登録: 15392 件 / 悪用確認あり: 257 件
+- 最終チェック: 12/24 15:32(日本時間)
+- 登録: 15393 件 / 悪用確認あり: 257 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/24 15:32 | **CVE-2026-159231**<br>Osmocom libosmo-sigtran 2.3.0 未満 | ISUP の電話番号情報(party)を解析する処理にスタックバッファオーバーフローがあり、認証なしでネットワーク経由から細工したデータを送られ、サービス停止を引き起こされるおそれがあります。2.3.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159231 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159231.json) |
 | 12/24 14:33 | **CVE-2026-13227**<br>ERPNext 15.115.0 未満、16.x の 16.26.0 未満 | 見込み客(Prospect)に紐づく商談を取得する API に権限確認の漏れがあり、ログイン済みの利用者に、本来閲覧できない商談や連絡先の情報を読み取られるおそれがあります。15.115.0 または 16.26.0 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-13227 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13227.json)<br>[GHSA-g8r3-82j6-wp48 (ERPNext 公式セキュリティアドバイザリ)](https://github.com/frappe/erpnext/security/advisories/GHSA-g8r3-82j6-wp48) |
 | 12/24 13:33 | **CVE-2026-159219**<br>dtSearch Engine(開発者向けSDK)/ Desktop / Network / Web / Publish の 2026.02(build 8873)より前 | 文書の解析処理に不備があり、細工された文書を索引付けや変換の対象にされると、プロセスが停止したり、任意のコードを実行されたりするおそれがあります。2026.02(build 8873)以降へ更新し、dtSearch Engine を組み込んだ製品を使っている場合は提供元の対応状況も確認してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159219 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159219.json) |
 | 12/24 12:34 | **CVE-2026-150519**<br>Movable Type / Advanced(9.3.3・9.0.13・8.8.9 より前)、Premium 系(9.3.3・9.0.13 より前、2.x 系を含む) | 出力のエスケープ処理に不備があり、認証なしのリモート攻撃でパスワード再設定メールの内容を改ざんされるおそれがあります。JPCERT/CC が 2026-12-22 に注意喚起した Movable Type の脆弱性4件のうちの1件です。9.3.3 / 9.0.13 / 8.8.9 へ更新してください(Premium 2.x 系はベンダーの案内を確認)。 | 5.3 (中)<br>v3.0 | 確認されていない | [CVE-2026-150519 (CVE Program cvelistV5、登録元 JPCERT/CC)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150519.json) |
