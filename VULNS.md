@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 02:32(日本時間)
-- 登録: 15471 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 03:35(日本時間)
+- 登録: 15473 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 03:35 | **CVE-2026-159548**<br>Red Hat OpenShift Container Platform 4 の PTP Operator(4.12〜4.15 系で影響) | OLMv0 のロール集約が有効な環境で、名前空間の edit/admin 権限を持つ利用者が PTP のカスタムリソースを操作し、本来の管理範囲を超えて権限を昇格できるおそれがあります。Red Hat のセキュリティ情報 RHSB-2026-022 に示された緩和手順を適用してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159548 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159548.json) |
+| 12/25 03:35 | **CVE-2026-159272**<br>bensonarts GalleryCMS 2.0 | セッション認証の設定ファイル(config.php)に暗号鍵が固定で埋め込まれており、リモートから悪用されるおそれがあります。攻撃コードが公開されており修正版は確認できないため、鍵を独自の値に変更し、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159272 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159272.json) |
 | 12/25 02:32 | **CVE-2026-159552**<br>ProFTPD 1.3.9g 以前、1.3.10rc1〜1.3.10rc7(mod_ban 使用時) | mod_ban の一覧が満杯になると処理が無限ループし、BanOnEvent ルールを設定した環境では認証なしのリモート攻撃者にサービスを停止させられるおそれがあります。CVE公開時点で修正を含むリリースはないため、修正コミット b037e9c を適用するか、適用まで BanOnEvent ルールの利用を見直してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159552 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159552.json) |
 | 12/25 02:32 | **CVE-2026-159537**<br>Argo CD 2.8.0 以上 3.4.15 未満、3.5.0 以上 3.5.9 未満、3.6.0 以上 3.6.3 未満 | 許可された Helm チャートリポジトリを操作できる攻撃者が chart の home URL に不正なリンクを仕込み、利用者がクリックするとその権限で Argo CD の API を操作されるおそれがあります。3.4.15、3.5.9、3.6.3 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-159537 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159537.json) |
 | 12/25 02:32 | **CVE-2026-159271**<br>the-book-group_admin edu_mall_java_api 20261211 以前 | orderField 引数の処理不備により、リモートから SQL インジェクション攻撃を受けるおそれがあります。攻撃コードが公開されており修正版は確認できないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159271 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159271.json) |
