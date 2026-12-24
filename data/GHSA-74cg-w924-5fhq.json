@@ -1,0 +1,15 @@
+{
+  "cve": "GHSA-74cg-w924-5fhq",
+  "product": "n8n 1.123.112 未満、2.x の 2.50.19 未満、3.x の 3.7.5 未満、3.8.0",
+  "summary": "Onfleet ノードの入力検証不備により、ワークフローを作成・実行できる利用者に暗号化キーを盗まれたり、ホスト上で任意のコードを実行されたりするおそれがあります。1.123.112、2.50.19、3.7.5、3.8.1 以降へ更新してください。",
+  "cvss": 8.7,
+  "cvssVersion": "4.0",
+  "exploited": "none",
+  "sources": [
+    {
+      "title": "GHSA-74cg-w924-5fhq (n8n 公式セキュリティアドバイザリ)",
+      "url": "https://github.com/n8n-io/n8n/security/advisories/GHSA-74cg-w924-5fhq"
+    }
+  ],
+  "detectedAt": "2026-12-24T02:32:49Z"
+}
