@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 04:33(日本時間)
-- 登録: 15613 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 05:32(日本時間)
+- 登録: 15616 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 05:32 | **CVE-2026-132820**<br>strongSwan 4.0.0 以上 6.2.0 未満 | libstrongswan が X.509 拡張の OID を解析する処理に不備があり、認証を回避されるおそれがあります。6.2.0 以降に更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-132820 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132820.json) |
+| 12/26 05:32 | **CVE-2026-132817**<br>strongSwan 4.1.9 以上 6.2.0 未満 | 確立前の IKE SA に対して AUTH_LIFETIME 通知を含む INFORMATIONAL 要求を受け取ると、libcharon がクラッシュし、サービス停止に陥るおそれがあります。6.2.0 以降に更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132817 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132817.json) |
+| 12/26 05:32 | **CVE-2026-132813**<br>strongSwan 5.0.3 以上 6.2.0 未満 | libpttls における PT-TLS メッセージの処理に不備があり、リソース枯渇やクラッシュによってサービス停止に陥るおそれがあります。6.2.0 以降に更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132813.json) |
 | 12/26 03:32 | **CVE-2026-160039**<br>HexaCluster pg_dbms_job(PostgreSQL 拡張)2.0 以上 2.2 未満 | ジョブが本来とは異なる権限で実行される不備があり、ジョブ内で RESET ROLE を使うなどの方法で、任意の SQL がスーパーユーザー権限で実行されるおそれがあります。2.2 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-160039 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160039.json) |
 | 12/26 01:32 | **CVE-2026-160028**<br>barebox 2026.04.3 未満、2026.05.0 以上 2026.11.0 未満 | USB 設定情報の解析に境界外書き込みがあり、物理的に接触できる攻撃者が細工した USB 機器を接続すると、コード実行やクラッシュが起きるおそれがあります。2026.04.3 または 2026.11.0 以降に更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-160028 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160028.json) |
 | 12/26 01:32 | **CVE-2026-160027**<br>FastapiAdmin 3.5.3 未満 | 削除処理でデータ範囲の権限確認が漏れており、限定的な削除権限を持つ利用者が、チケットや SSH ホストなど他の利用者のデータを削除できるおそれがあります。3.5.3 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160027.json) |
