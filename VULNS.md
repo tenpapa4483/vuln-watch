@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 12:33(日本時間)
-- 登録: 15529 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 13:33(日本時間)
+- 登録: 15533 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 13:33 | **CVE-2026-159353**<br>ngzxing IntellectKindergarten_Managamenet_System(コミット e01c2d3 以前) | profileStudentProcess.php の stdName の処理に SQL インジェクションがあり、遠隔からデータベースの情報を読み取られたり改ざんされたりするおそれがあります。攻撃手法が公開済みで修正版は確認できないため、外部公開の停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159353 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159353.json) |
+| 12/25 13:33 | **CVE-2026-159350**<br>ImageCMS 4.12.1 以前 | 同梱の Responsive FileManager の設定に認証の欠落があり、遠隔の第三者にファイル管理機能を不正に使われるおそれがあります。攻撃コードが公開済みで開発元の対応は確認できないため、ファイルマネージャーへの外部アクセスの遮断や無効化を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159350 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159350.json) |
+| 12/25 13:33 | **CVE-2026-157056**<br>JPKI利用者ソフト for Android 2.4.0 以前(地方公共団体情報システム機構) | ブラウザ連携機能で許可する接続先の制限が緩く、想定外のサイトから機能を呼び出されて、利用者が別サイトへ誘導されたり機密情報を取得されたりするおそれがあります。2.4.0 より新しい版が提供されているか公式の配布ページで確認し、更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-157056 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157056.json) |
+| 12/25 13:33 | **CVE-2026-153641**<br>TCPDF 6.9.1 未満 | PDF 生成ライブラリ TCPDF にパストラバーサルの脆弱性があり、本来参照できないファイルの内容を遠隔から読み取られるおそれがあります。6.9.1 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-153641 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/153xxx/CVE-2026-153641.json) |
 | 12/25 12:33 | **CVE-2026-84726**<br>日立 HA Monitor Option 4.2.6 未満 | OS コマンドインジェクションの脆弱性があり、攻撃者に任意の OS コマンドを実行されるおそれがあります。日立のセキュリティ情報を確認し、4.2.6 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-84726 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84726.json) |
 | 12/25 12:33 | **CVE-2026-159691**<br>Pages CMS 2.1.8 以前 | 設定ファイル .pages.yml へのアクセス確認に不備があり、招待された共同編集者に設定を書き換えられ、自身の権限を広げられるおそれがあります。影響を受ける版はサポート対象外とされているため、3.0.0 以降への移行を検討してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159691 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159691.json) |
 | 12/25 12:33 | **CVE-2026-159690**<br>Pages CMS 2.1.8 以前 | フォルダーの範囲確認に不備があり、特定のフォルダーに限定された編集者に、名前の先頭が同じ隣のフォルダーのファイルを閲覧・変更・削除されるおそれがあります。影響を受ける版はサポート対象外とされているため、3.0.0 以降への移行を検討してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-159690 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159690.json) |
