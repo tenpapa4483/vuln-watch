@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 15:40(日本時間)
-- 登録: 15540 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 16:32(日本時間)
+- 登録: 15543 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 16:32 | **CVE-2026-159364**<br>OpenAirInterface oai-cn5g-amf 2.2.1 以前 | N1N2 メッセージ転送処理で bcEmptyAreaList の値に起因する例外が適切に扱われず、遠隔の第三者にサービスを停止されるおそれがあります。2.2.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159364 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159364.json) |
+| 12/25 16:32 | **CVE-2026-159363**<br>OpenAirInterface oai-cn5g-amf 2.2.2 以前 | 5G コアの AMF が SBI で受け取るメッセージの処理で例外を適切に扱えず、遠隔の第三者にサービスを停止されるおそれがあります。修正版は確認できていないため、SBI への接続を信頼できるネットワーク機能だけに制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159363 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159363.json) |
+| 12/25 16:32 | **CVE-2026-143802**<br>Vestel Smart Life API 0.3.19.0〜0.3.49.0(2024-04-15 より前に作成されたトルコのアカウント) | ログインした攻撃者が、利用者側で書き換えられるアカウント属性を改ざんすることで他人の家庭の情報を閲覧し、接続機器を操作できるおそれがあります。ベンダーが運用するクラウド側の問題のため、対象アカウントの利用者はベンダーの案内を確認し、見覚えのないメンバーや連携がないか点検してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-143802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143802.json) |
 | 12/25 15:40 | **CVE-2026-159359**<br>music-you 3.0.1 以前(GuMengYu) | ローカル API サーバーにサーバーサイドリクエストフォージェリの脆弱性があり、遠隔から意図しない宛先へ通信させられるおそれがあります。開発元のサポートが終了しているため、使用の中止や代替製品への移行を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159359 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159359.json) |
 | 12/25 15:40 | **CVE-2026-159358**<br>ExpressLRS Configurator 1.8.3 以前 | AmazonS3 処理部にサーバーサイドリクエストフォージェリの脆弱性があり、遠隔から意図しない宛先へ通信させられるおそれがあります。攻撃手法が公開されているため、1.8.4 以降へ更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159358 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159358.json) |
 | 12/25 15:40 | **CVE-2026-158623**<br>UX4G Web Components(UX4G Design System)3.4.0 未満 | 検索・ドロップダウン・コンボボックスのコンポーネントに DOM ベースのクロスサイトスクリプティングの脆弱性があり、細工された選択肢のラベルと、それに一致する検索を通じて、利用者のブラウザ上で任意のスクリプトを実行されるおそれがあります。3.4.0 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-158623 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158623.json) |
