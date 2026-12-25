@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 23:32(日本時間)
-- 登録: 15603 件 / 悪用確認あり: 263 件
+- 最終チェック: 12/26 00:33(日本時間)
+- 登録: 15604 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 00:32 | **CVE-2026-157196**<br>WordPress プラグイン WPMobile.App 11.100 未満 | 格納型クロスサイトスクリプティングにより、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。11.100 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-157196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157196.json) |
 | 12/25 23:32 | **CVE-2026-158662**<br>WordPress プラグイン MailChimp Block 1.1.21 未満 | サーバーサイドリクエストフォージェリにより、サイトのサーバーから任意の宛先へリクエストを送信させられるおそれがあります。1.1.21 以降に更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-158662 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158662.json) |
 | 12/25 23:32 | **CVE-2026-158654**<br>WordPress プラグイン Testimonial Slider 3.0.6 未満 | 格納型クロスサイトスクリプティングにより、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。3.0.6 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158654.json) |
 | 12/25 23:32 | **CVE-2026-158503**<br>WordPress プラグイン Ultra Addons for WPForms 1.1.4 未満 | DOM ベースのクロスサイトスクリプティングにより、細工されたリンクなどを開いた利用者のブラウザで任意のスクリプトが実行されるおそれがあります。1.1.4 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158503 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158503.json) |
@@ -765,7 +766,7 @@
 | 12/23 06:33 | **CVE-2026-157109**<br>GoldWay ERP 1.0.0(Ausland Consultoria & Informática) | ライセンス情報 API の認証処理に重要な手順の欠落があり、遠隔から悪用されるおそれがあります。攻撃手法が公開され、ベンダーの応答もないため、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157109 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157109.json) |
 | 12/23 06:33 | **CVE-2026-157092**<br>httpsig(ahknight)1.3.0 以前 | HTTP 署名ヘッダーの検証に不備があり、遠隔の攻撃者に署名の検証をすり抜けられるおそれがあります。開発は終了していて修正の予定がないため、別のライブラリへ移行してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-157092 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157092.json) |
 | 12/23 06:33 | **CVE-2026-155827**<br>Dolibarr ERP/CRM 23.0.2 以上 24.0.5 未満 | 計算式を評価する処理の制限を回避でき、管理者権限を持つ攻撃者に Web サーバーの権限で任意の OS コマンドを実行されるおそれがあります。24.0.5 へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-155827 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155827.json) |
-| 12/23 06:33 | **CVE-2026-146670**<br>Evidian Web Access Manager 9.0.7.5〜9.0.9.10(オンプレミス)、SaaS 版は 2026-12-14 以前 | WebAuthn/FIDO2 用 REST API に認証がなく、遠隔の攻撃者が既存アカウントに自分の認証器を登録し、その利用者としてログインできるおそれがあります。オンプレミス版は、ベンダーが示す 9.0.10 系の修正済み HotFix を適用してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-146670 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146670.json) |
+| 12/23 06:33 | **CVE-2026-146670**<br>Evidian Web Access Manager 9.0.7.5〜9.0.9.10(オンプレミス)、SaaS 版は 2026-12-14 以前 | WebAuthn/FIDO2 用 REST API に認証がなく、遠隔の攻撃者が既存アカウントに自分の認証器を登録し、その利用者としてログインできるおそれがあります。オンプレミス版は、ベンダーが示す 9.0.10 系の修正済み HotFix を適用してください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CERT-FR が CERTFR-2026-AVI-1751(2026-12-23)で悪用を確認(悪用日 2026-12-05)。検索結果で確認、原文は未閲覧。CISA KEV には未掲載 | [CVE-2026-146670 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146670.json) |
 | 12/23 06:33 | **CVE-2026-142621**<br>Grafana OSS / Enterprise(12.1.10、12.2.8、12.3.6、12.4.2、13.0.0 以降の各系列。詳細はベンダー情報を参照) | SQL Expressions 機能の競合状態でメモリ破損が起き、Viewer 権限の利用者(匿名閲覧が有効なら匿名の訪問者も)にサーバーを停止させられたり、任意のコードを実行されたりするおそれがあります。ベンダーの修正版を確認して更新し、できない場合は sqlExpressions 機能を無効にしてください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-142621 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142621.json) |
 | 12/23 06:33 | **CVE-2026-132554**<br>macOS Tahoe 26.7.4 / Golden Gate 27.3 より前 | ロジックに不備があり、アプリに権限を昇格されるおそれがあります。修正済みの macOS へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-132554 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132554.json) |
 | 12/23 06:33 | **CVE-2026-132464**<br>macOS Tahoe 26.7.4 / Golden Gate 27.3 より前 | エンタイトルメントの確認に不備があり、アプリに root 権限を取得されるおそれがあります。修正済みの macOS へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-132464 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132464.json) |
