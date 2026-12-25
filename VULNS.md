@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 10:32(日本時間)
-- 登録: 15504 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 11:32(日本時間)
+- 登録: 15506 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 11:32 | **CVE-2026-159342**<br>PENTAMIS MIS-Final-Project コミット 700fdefa まで | project_file_upload.php にアップロードできるファイルの制限不備があり、遠隔の第三者に認証なしで危険なファイルを置かれるおそれがあります。攻撃コードが公開されており、修正版の情報は確認できないため、外部公開を避けてアクセス元を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159342 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159342.json) |
+| 12/25 11:32 | **CVE-2026-159341**<br>PENTAMIS MIS-Final-Project コミット 700fdefa まで | project_file.php の ID パラメータの処理に SQL インジェクションがあり、遠隔の第三者に認証なしでデータベースの情報を盗まれたり改ざんされたりするおそれがあります。攻撃コードが公開されており、修正版の情報は確認できないため、外部公開を避けてアクセス元を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159341.json) |
 | 12/25 09:32 | **CVE-2026-159336**<br>itsourcecode Stock Management System 1.0 | php_action/core.php に認証の欠落があり、遠隔の第三者にログインなしで機能を悪用されるおそれがあります。攻撃コードが公開されており、修正版の情報は確認できないため、外部公開を避けてアクセス元を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159336 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159336.json) |
 | 12/25 09:32 | **CVE-2026-159334**<br>HarnessRouter 0.44.0 以上 0.44.4 以下 | 管理コンソールに既定の認証情報が使われる問題があり、遠隔の第三者に認証なしで不正にアクセスされるおそれがあります。攻撃方法が公開されているため、修正版の 0.44.5 以降へ早めに更新してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-159334 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159334.json) |
 | 12/25 08:32 | **CVE-2026-159651**<br>anacron 2.3-46 以上 2.3-53.1 未満(Ubuntu 26.10 の 2.3-50ubuntu1 を含む) | anacron にバックドアが仕込まれており、特定のハッシュ値に一致する内容を /tmp に置けるローカル利用者が、root 権限で任意のコードを実行できるおそれがあります。該当する内容は作成者しか知らない可能性が高いとされますが、修正版の 2.3-53.1 以降、またはディストリビューションの修正パッケージへ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-159651 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159651.json) |
