@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/25 17:32(日本時間)
-- 登録: 15544 件 / 悪用確認あり: 262 件
+- 最終チェック: 12/25 18:32(日本時間)
+- 登録: 15546 件 / 悪用確認あり: 262 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/25 18:32 | **CVE-2026-94234**<br>Huawei SmartHEMS(EMMA APP)V100R023C10SPC103、V100R024C00〜V100R024C10SPC112、V100R025C00〜V100R025C00SPC140 のうち該当版 | EMMA APP の認証を回避され、隣接ネットワーク上の第三者に認証なしでパスワードを変更されるおそれがあります。Huawei のセキュリティ情報で修正版の有無を確認して更新し、それまでは機器が接続するネットワークへのアクセスを制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-94234 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94234.json) |
+| 12/25 18:32 | **CVE-2026-159545**<br>D-Link DIR-X3000Z 1.0.3.250716 | ルーターのバックアップ機能(/cgi-bin/backup)で使われる URL デコード処理の効率が悪く、遠隔から過大な負荷をかけられてサービスが停止するおそれがあります。攻撃手法が公開済みで修正版は確認できていないため、管理画面をインターネットに公開せず、信頼できる端末だけに接続を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159545 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159545.json) |
 | 12/25 17:32 | **CVE-2026-159543**<br>D-Link DIR-1260 4.0.1 | ルーターの Web 管理機能(anweb)に再帰処理を制限できない不備があり、遠隔の第三者にサービスを停止されるおそれがあります。攻撃手法が公開済みで修正版は確認できていないため、管理画面をインターネットに公開せず、信頼できる端末だけに接続を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159543 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159543.json) |
 | 12/25 16:32 | **CVE-2026-159364**<br>OpenAirInterface oai-cn5g-amf 2.2.1 以前 | N1N2 メッセージ転送処理で bcEmptyAreaList の値に起因する例外が適切に扱われず、遠隔の第三者にサービスを停止されるおそれがあります。2.2.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159364 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159364.json) |
 | 12/25 16:32 | **CVE-2026-159363**<br>OpenAirInterface oai-cn5g-amf 2.2.2 以前 | 5G コアの AMF が SBI で受け取るメッセージの処理で例外を適切に扱えず、遠隔の第三者にサービスを停止されるおそれがあります。修正版は確認できていないため、SBI への接続を信頼できるネットワーク機能だけに制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159363 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159363.json) |
