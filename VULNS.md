@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 07:33(日本時間)
-- 登録: 15617 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 08:32(日本時間)
+- 登録: 15619 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 08:32 | **CVE-2026-124454**<br>KDE Okular 26.08.2 未満 | 解放済みメモリ使用の不具合により、細工された PDF 文書を通じて JavaScript コードが実行されるおそれがあります。26.08.2 以降へ更新し、更新までは信頼できない PDF を開かないでください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-124454 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124454.json) |
+| 12/26 08:32 | **CVE-2026-108172**<br>Docusnap 15.0.528.26302 未満(15系)、14.0.2895.26300 未満 | 検出クライアントから送られるスナップショットの JSON デシリアライズ処理が安全でなく、クライアントのパスワードも固定ソルトから導出されるため、HTTPS API に到達できる未認証の攻撃者に任意のシステムコマンドを実行されるおそれがあります。15.0.528.26302 または 14.0.2895.26300 以降へ更新し、API への接続元も制限してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-108172 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json) |
 | 12/26 07:33 | **CVE-2026-144715**<br>MIT krb5 (Kerberos 5) 1.0 以上 1.22.4 未満 | KDB のデータベースエントリに過大な長期鍵が含まれている場合、KDC や kadmind でメモリ破壊が起きるおそれがあります。こうした鍵は set-key 権限を使って作成される可能性があるため、krb5 1.22.4 以降へ更新し、同権限の付与先も確認してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-144715 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144715.json) |
 | 12/26 05:32 | **CVE-2026-132820**<br>strongSwan 4.0.0 以上 6.2.0 未満 | libstrongswan が X.509 拡張の OID を解析する処理に不備があり、認証を回避されるおそれがあります。6.2.0 以降に更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-132820 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132820.json) |
 | 12/26 05:32 | **CVE-2026-132817**<br>strongSwan 4.1.9 以上 6.2.0 未満 | 確立前の IKE SA に対して AUTH_LIFETIME 通知を含む INFORMATIONAL 要求を受け取ると、libcharon がクラッシュし、サービス停止に陥るおそれがあります。6.2.0 以降に更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-132817 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132817.json) |
