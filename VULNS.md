@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 00:33(日本時間)
-- 登録: 15604 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 01:32(日本時間)
+- 登録: 15612 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 01:32 | **CVE-2026-160028**<br>barebox 2026.04.3 未満、2026.05.0 以上 2026.11.0 未満 | USB 設定情報の解析に境界外書き込みがあり、物理的に接触できる攻撃者が細工した USB 機器を接続すると、コード実行やクラッシュが起きるおそれがあります。2026.04.3 または 2026.11.0 以降に更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-160028 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160028.json) |
+| 12/26 01:32 | **CVE-2026-160027**<br>FastapiAdmin 3.5.3 未満 | 削除処理でデータ範囲の権限確認が漏れており、限定的な削除権限を持つ利用者が、チケットや SSH ホストなど他の利用者のデータを削除できるおそれがあります。3.5.3 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160027 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160027.json) |
+| 12/26 01:32 | **CVE-2026-160025**<br>Websoft9 2.4.7 未満 | apphub の管理 API に公開済みの固定 API キーが使われており、コンテナ内でコードを実行できる攻撃者にアプリの配備やホスト設定の変更を行われるおそれがあります。2.4.7 以降に更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160025 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160025.json) |
+| 12/26 01:32 | **CVE-2026-160024**<br>Websoft9 2.4.7 未満 | apphub の管理 API の一部で認証が行われず、同じ Docker ネットワーク上のコンテナを操作できる攻撃者に管理者セッションやホストの Docker を掌握されるおそれがあります。2.4.7 以降に更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160024 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160024.json) |
+| 12/26 01:32 | **CVE-2026-160023**<br>Magnitude CLI 0.1.4 未満 | ローカルサービスの CORS 設定が緩く、利用者が悪意のあるウェブページを開くと、その利用者の権限で任意のコマンドが実行されるおそれがあります。0.1.4 以降に更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160023 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160023.json) |
+| 12/26 01:32 | **CVE-2026-160022**<br>Taskosaur 0.1.4 未満 | RolesGuard の認可不備により、ログイン済みの利用者が他テナントの Jira・Trello 連携を利用し、設定の変更や連携の削除を行えるおそれがあります。0.1.4 以降に更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-160022 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160022.json) |
+| 12/26 01:32 | **CVE-2026-160021**<br>Taskosaur 0.1.4 未満 | Jira 同期処理の認可不備により、ログイン済みの利用者が他テナントのタスクを自分のプロジェクトへ移し、説明やコメントを閲覧できるおそれがあります。0.1.4 以降に更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160021 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160021.json) |
+| 12/26 01:32 | **CVE-2026-160020**<br>ai-jail 3.8.0 以上 3.10.2 未満 | --protect-git-metadata の保護を回避され、サンドボックス内のプロセスが git のメタデータを差し替えることで、ホスト側で任意のコマンドが実行されるおそれがあります。3.10.2 以降に更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-160020 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160020.json) |
 | 12/26 00:32 | **CVE-2026-157196**<br>WordPress プラグイン WPMobile.App 11.100 未満 | 格納型クロスサイトスクリプティングにより、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。11.100 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-157196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157196.json) |
 | 12/25 23:32 | **CVE-2026-158662**<br>WordPress プラグイン MailChimp Block 1.1.21 未満 | サーバーサイドリクエストフォージェリにより、サイトのサーバーから任意の宛先へリクエストを送信させられるおそれがあります。1.1.21 以降に更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-158662 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158662.json) |
 | 12/25 23:32 | **CVE-2026-158654**<br>WordPress プラグイン Testimonial Slider 3.0.6 未満 | 格納型クロスサイトスクリプティングにより、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。3.0.6 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158654 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158654.json) |
