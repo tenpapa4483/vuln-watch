@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 02:32(日本時間)
-- 登録: 15726 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 03:32(日本時間)
+- 登録: 15733 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 03:32 | **CVE-2026-160333**<br>Dozzle 11.6.0未満 | クロスサイトリクエストフォージェリの不備により、利用者が細工したページを開くと、ログを外部へ送る通知設定を追加されたり、操作機能が有効な場合はコンテナを停止・削除されたりするおそれがあります。11.6.0以降へ更新してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160333 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160333.json) |
+| 12/27 03:32 | **CVE-2026-160332**<br>Dozzle 11.6.0未満 | Hostヘッダーを検証しないため、認証なしの構成では、細工したページを開いた利用者を経由してDNSリバインディングで接続され、シェル機能が有効ならコンテナ内でコマンドを実行されるおそれがあります。11.6.0以降へ更新し、認証を有効にしてください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160332 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160332.json) |
+| 12/27 03:32 | **CVE-2026-160330**<br>Halo 2.27.2未満 | 投稿のテンプレート指定にパストラバーサルの不備があり、投稿者がアップロードしたファイルをテンプレートとして実行させ、環境変数などの内部情報を公開させるおそれがあります。2.27.2以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160330 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160330.json) |
+| 12/27 03:32 | **CVE-2026-160329**<br>Django-CRM 3.1.1以前 | 署名のプレビュー処理にテンプレートインジェクションの不備があり、ログイン済みのマネージャーに他の利用者のパスワードハッシュやメールサーバーの平文パスワードを読み取られるおそれがあります。CVEレコードに修正版の記載はないため、マネージャー権限を絞り、開発元の更新情報を確認してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160329 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160329.json) |
+| 12/27 03:32 | **CVE-2026-157922**<br>HikaShop extension for Joomla(hikashop.com)1.0.0〜6.8.5 | 一括処理機能で実行者の権限が確認されず、この機能を使える管理画面の利用者が自分や他人をSuper Userに昇格できるおそれがあります。修正版の6.8.6へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-157922 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157922.json) |
+| 12/27 03:32 | **CVE-2026-156700**<br>HikaShop extension for Joomla(hikashop.com)1.0.0〜6.8.5 | PayPal Checkoutのエクスプレス決済でメールアドレスだけを基に顧客を特定するため、未認証の攻撃者が登録済み顧客になりすまし、注文や住所を閲覧できるおそれがあります。修正版の6.8.6へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-156700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156700.json) |
+| 12/27 03:32 | **CVE-2026-156691**<br>JS Jobs extension for Joomla(JoomSky)1.0.0〜1.5.9(PHP 8.1未満の環境) | 独自求人項目の絞り込み処理にSQLインジェクションの不備があり、PHP 8.1未満で該当項目を公開しているサイトでは、未認証の攻撃者に任意のSQL文を実行されるおそれがあります。修正版の1.6.0へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156691 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156691.json) |
 | 12/27 02:32 | **CVE-2026-156699**<br>BwPostman extension for Joomla(boldt-webservice.de)2.0.0〜4.3.5 | 購読者情報の保存・購読解除の処理で本人確認が行われず、未認証の攻撃者に任意の購読者データを変更・削除されるおそれがあります。修正版の4.4.0へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-156699 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156699.json) |
 | 12/27 02:32 | **CVE-2026-156695**<br>BreezingForms NG extension for Joomla(vcmb.fr)1.0.0〜6.1.4 | HTML5アップローダーで送信されたファイルがアクセス保護なしで保存されるため、ファイル名を知るか推測した未認証の第三者に、他の訪問者の提出ファイルを取得されるおそれがあります。修正版の6.1.5へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-156695 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156695.json) |
 | 12/27 02:32 | **CVE-2026-156694**<br>BreezingForms NG extension for Joomla(vcmb.fr)1.0.0〜6.1.4 | QuickModeフォームエディターの保存処理に権限確認の漏れがあり、コード管理権限のないフォーム編集者でもサーバー上で任意のPHPコードを実行できるおそれがあります。修正版の6.1.5へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-156694 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156694.json) |
