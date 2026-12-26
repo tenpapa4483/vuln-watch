@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 19:32(日本時間)
-- 登録: 15683 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/26 20:33(日本時間)
+- 登録: 15690 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 20:33 | **CVE-2026-160191**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | 暗号鍵が製品内に固定で埋め込まれているため、未認証の攻撃者に認証を回避され、API ゲートウェイの管理機能を不正に操作されるおそれがあります。2027.01.02 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160191 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160191.json) |
+| 12/26 20:33 | **CVE-2026-160190**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | キャッシュモジュールの重要な機能に認証がなく、未認証の攻撃者に認証を回避され、情報の閲覧や改ざんを行われるおそれがあります。2027.01.02 以降へ更新してください。 | 9.4 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160190.json) |
+| 12/26 20:33 | **CVE-2026-160189**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | 暗号署名の検証が不適切なため、未認証の攻撃者に認証を回避され、情報の閲覧や改ざんを行われるおそれがあります。2027.01.02 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160189 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160189.json) |
+| 12/26 20:33 | **CVE-2026-160075**<br>ThinkCMF 8.0.0、8.0.1 | ユーザー用 REST API の権限確認に不備があり、遠隔の攻撃者に user_type を操作され、本来許可されない操作を行われるおそれがあります。攻撃手法が公開済みで、修正版は確認できていないため、API への接続元を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160075 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160075.json) |
+| 12/26 20:33 | **CVE-2026-157195**<br>WordPress プラグイン UsersWP 1.2.88 未満 | 入力の無害化が不十分なため、未認証の攻撃者にスクリプトを保存され、該当ページを開いた利用者のブラウザー上で実行されるおそれがあります(格納型 XSS)。1.2.88 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-157195 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157195.json) |
+| 12/26 20:33 | **CVE-2026-156663**<br>go-parsesyslog 0.3.0 以上 0.3.2 未満 | RFC 5424 パーサーがメッセージの宣言長を検証しないため、宣言長がヘッダーより短い細工された syslog を受け取ると、処理中のプログラムが異常終了するおそれがあります。0.3.2 へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-156663 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156663.json) |
+| 12/26 20:33 | **CVE-2026-105063**<br>WordPress プラグイン Simple Payment 2.5.25 未満 | 入力の無害化が不十分なため、未認証の攻撃者にスクリプトを保存され、該当ページを開いた利用者のブラウザー上で実行されるおそれがあります(格納型 XSS)。2.5.25 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-105063 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105063.json) |
 | 12/26 19:32 | **CVE-2026-159307**<br>WordPress プラグイン WC Vendors Marketplace 2.7.4.2 未満 | 入力の無害化が不十分なため、細工されたリンクなどを開いた利用者のブラウザー上でスクリプトを実行されるおそれがあります(反射型 XSS)。2.7.4.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159307 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159307.json) |
 | 12/26 19:32 | **CVE-2026-159106**<br>WordPress プラグイン Push Notification for Post and BuddyPress 3.27 未満 | 入力の無害化が不十分なため、細工されたリンクなどを開いた利用者のブラウザー上でスクリプトを実行されるおそれがあります(反射型 XSS)。3.27 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159106.json) |
 | 12/26 19:32 | **CVE-2026-158772**<br>WordPress プラグイン Text To Speech TTS Accessibility 2.4.5 未満 | 信頼できないデータを復元する処理の不備(PHP オブジェクトインジェクション)により、低い権限でログインできる攻撃者にサイトの情報や動作へ大きな影響を与えられるおそれがあります。2.4.5 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-158772 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158772.json) |
