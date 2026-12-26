@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 09:32(日本時間)
-- 登録: 15625 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 10:33(日本時間)
+- 登録: 15626 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 10:33 | **CVE-2026-111796**<br>SPIP 4.4.25(フォーラム機能) | フォーラム投稿の参照サイトURL欄の検証が不十分な格納型XSSで、匿名の投稿者が仕込んだリンクを管理者がクリックすると、セッションを盗まれ管理者権限で操作されるおそれがあります。CVEレコードに修正版の記載がないため、SPIP公式の更新情報を確認し、それまでは匿名投稿の停止や、投稿内リンクを開かないなどの対策をしてください。 | 8.9 (高)<br>v3.1 | 確認されていない | [CVE-2026-111796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111796.json) |
 | 12/26 09:32 | **CVE-2026-150062**<br>Haivision(旧 Aviwest)Streamhub 4.0.0 未満 | ハードコードされた値を使って JWT を偽造でき、認証を回避して WebSocket の管理機能にアクセスされ、設定情報の漏えいやシステムへの干渉につながるおそれがあります。4.0.0 以降(CVE-2026-150061 の修正も含めるなら 4.4.9 以降)へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150062 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150062.json) |
 | 12/26 09:32 | **CVE-2026-150061**<br>Haivision(旧 Aviwest)Streamhub 4.4.9 未満 | Samba/FTP パスワード更新時の入力値の無害化が不十分で、認証済みユーザーに管理者権限で任意の Linux コマンドを実行されるおそれがあります。4.4.9 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150061 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150061.json) |
 | 12/26 09:32 | **CVE-2026-112890**<br>InfoScale License Management Service (LMS) 9.2.0 未満 | OS コマンドインジェクションの脆弱性があり、LMS の稼働ホスト上で任意のコマンドを実行されるおそれがあります。9.2.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-112890 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112890.json) |
