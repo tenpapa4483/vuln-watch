@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 12:33(日本時間)
-- 登録: 15665 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 13:33(日本時間)
+- 登録: 15669 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 13:33 | **CVE-2026-90665**<br>Stellar Cyber Agent Sensor for Windows 6.6.0 未満 | 設定値や管理用の値がコマンドの一部として解釈されるため、センサーの設定を変更できる、または管理経路を操作できるローカルの攻撃者に、SYSTEM 権限で任意のコマンドを実行されるおそれがあります。6.6.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-90665 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90665.json) |
+| 12/26 13:33 | **CVE-2026-100226**<br>Input Leap 3.0.3 以前(Windows、input-leapd をサービスとして実行する構成) | ローカルの内部通信(127.0.0.1:24801)に実質的なアクセス制御がなく、端末にログインできる利用者に SYSTEM 権限でコマンドを実行されるおそれがあります。開発元の修正版の有無を確認し、それまではサービスとしての実行を止めることを検討してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-100226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100226.json) |
+| 12/26 13:33 | **CVE-2023-7028**<br>GitLab CE/EE 16.1~16.7 の各系統(16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2 より前) | パスワード再設定メールが未確認のメールアドレスにも届くため、第三者にアカウントを乗っ取られるおそれがあります。各系統の修正版以降へ更新してください(2024年1月公開の既知の脆弱性で、CVE の記録が 2026-12-26 に更新されたもの)。 | 10.0 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2024-05-01、CVE レコードの CISA ADP 情報) | [CVE-2023-7028 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/7xxx/CVE-2023-7028.json) |
+| 12/26 13:33 | **CVE-2023-6371**<br>GitLab CE/EE 16.8.5 未満、16.9 以上 16.9.3 未満、16.10 以上 16.10.1 未満 | 細工した Wiki ページを通じてスクリプトを保存され、閲覧した利用者の権限で操作を実行されるおそれがあります。16.8.5、16.9.3、16.10.1 以降へ更新してください(2024年3月公開の既知の脆弱性で、CVE の記録が 2026-12-26 に更新されたもの)。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2023-6371 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/6xxx/CVE-2023-6371.json) |
 | 12/26 12:33 | **CVE-2026-160132**<br>css-select 7.0.0 以前 | 兄弟結合子(~)を連ねたセレクターの照合効率が悪く、攻撃者が用意した要素数の多い HTML を処理すると Node.js のイベントループが長時間止まるおそれがあります。開発元の修正状況を確認し、それまでは外部から受け取る HTML のサイズや該当セレクターの使用を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160132.json) |
 | 12/26 12:33 | **CVE-2026-160131**<br>@smenikdov/libreoffice-convert 1.0.6 未満 | convertWordFiles() に渡す出力先や出力形式の値が適切に処理されず、これらを操作できる攻撃者に、Node.js プロセスの権限で任意の OS コマンドを実行されるおそれがあります。1.0.6 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160131 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160131.json) |
 | 12/26 12:33 | **CVE-2026-160128**<br>llm-d-router 0.4.0~1.1.0 | pd-sidecar が prefill の応答を上限なしでメモリに保持するため、未認証の攻撃者に長いプロンプトを送られるとメモリが枯渇し、Pod が停止してリクエスト処理が失敗するおそれがあります。修正コミット 4045091 を含む版へ更新し、それまでは接続元を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160128 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160128.json) |
