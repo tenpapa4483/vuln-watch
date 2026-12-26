@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 21:32(日本時間)
-- 登録: 15690 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/26 22:32(日本時間)
+- 登録: 15695 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 22:32 | **CVE-2026-160205**<br>dots.ocr(コミット 36d7248 まで) | バッチ処理用デモ画面の高度なスクリプト欄に入力した内容がそのまま実行されるため、デモに接続できる未認証の攻撃者に任意の Python コードを実行されるおそれがあります。修正版は確認できていないため、デモを外部に公開せず、接続元を制限してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160205 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160205.json) |
+| 12/26 22:32 | **CVE-2026-160204**<br>MuseHub(Windows 版)3.4.0 (2335) 未満 | 更新サービスの名前付きパイプに認証がないため、端末の一般ユーザーが DLL ハイジャックによって SYSTEM 権限でコードを実行できるおそれがあります。3.4.0 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-160204 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160204.json) |
+| 12/26 22:32 | **CVE-2026-160203**<br>Project Zomboid Build 42.23 未満 | 悪意ある Lua MOD がパストラバーサルを使って設定フォルダー外にファイルを書き込み、Windows のスタートアップ経由で任意のコードを実行するおそれがあります。Build 42.23 以降へ更新し、信頼できない MOD は導入しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160203 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160203.json) |
+| 12/26 22:32 | **CVE-2026-160076**<br>ThinkCMF 5.1.5 以前、6.0.0〜6.0.8、8.0.0〜8.0.2 | インストール機能の設定ファイル作成処理でテーブル接頭辞の検証が不十分なため、遠隔の攻撃者にコードを注入されるおそれがあります。攻撃コードが公開済みで修正版は確認できていないため、インストール画面への外部からのアクセスを遮断してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160076 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160076.json) |
+| 12/26 22:32 | **CVE-2026-159325**<br>WordPress プラグイン Smart Admin Assistant 2.4.6 未満 | クロスサイトリクエストフォージェリ(CSRF)の脆弱性により、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられるおそれがあります。2.4.6 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159325 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159325.json) |
 | 12/26 20:33 | **CVE-2026-160191**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | 暗号鍵が製品内に固定で埋め込まれているため、未認証の攻撃者に認証を回避され、API ゲートウェイの管理機能を不正に操作されるおそれがあります。2027.01.02 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160191 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160191.json) |
 | 12/26 20:33 | **CVE-2026-160190**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | キャッシュモジュールの重要な機能に認証がなく、未認証の攻撃者に認証を回避され、情報の閲覧や改ざんを行われるおそれがあります。2027.01.02 以降へ更新してください。 | 9.4 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160190 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160190.json) |
 | 12/26 20:33 | **CVE-2026-160189**<br>PruvaSoft Apinizer API GW 2027.01.02 未満 | 暗号署名の検証が不適切なため、未認証の攻撃者に認証を回避され、情報の閲覧や改ざんを行われるおそれがあります。2027.01.02 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160189 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160189.json) |
