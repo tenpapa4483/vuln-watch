@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 14:32(日本時間)
-- 登録: 15671 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/26 15:33(日本時間)
+- 登録: 15673 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 15:33 | **CVE-2026-71197**<br>OpenStack Glance 16.0.0 以上 30.2.1 未満、31.0.0 以上 31.1.1 未満、32.0.0 以上 32.0.1 未満(web-download インポートが有効な構成) | イメージ取り込み先の拒否リストが名前解決前のホスト名だけで判定されるため、細工したドメインや DNS リバインディングで回避され、認証済みの利用者にメタデータサービスなど内部の情報を読み取られるおそれがあります。30.2.1、31.1.1、32.0.1 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-71197 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71197.json) |
+| 12/26 15:33 | **CVE-2026-105084**<br>MittagQI translate5 7.40.6 未満 | バックグラウンド処理用の古いワーカー API が有効なまま残っており、認証なしで遠隔から呼び出され、情報の漏えいや改ざんにつながるおそれがあります。7.40.6 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-105084 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105084.json) |
 | 12/26 14:32 | **CVE-2026-78120**<br>HAProxy 2.6~3.4.2、HAProxy Enterprise 2.6~3.3、ALOHA Appliance 14.5~18(影響は使用する変換関数により異なる) | bytes() や ltrim() などの変換結果をより大きなバイナリ型の stick-table キーに使う構成で、ヒープの範囲外書き込みが起き、遠隔からサービス停止を引き起こされるおそれがあります。該当する設定の有無を点検し、開発元の修正版の情報を確認して更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-78120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78120.json) |
 | 12/26 14:32 | **CVE-2026-71196**<br>OpenStack Glance 16.0.0 以上 30.2.1 未満、31.0.0 以上 31.1.1 未満、32.0.0 以上 32.0.1 未満(web-download インポートが有効で、フィルター設定が初期値の構成) | イメージ取り込み時の接続先が初期設定では制限されず、認証済みの利用者にクラウドのメタデータサービスなど内部 URL の内容を読み取られるおそれがあります。30.2.1、31.1.1、32.0.1 以降へ更新し、import_filtering_opts で接続先を制限してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-71196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71196.json) |
 | 12/26 13:33 | **CVE-2026-90665**<br>Stellar Cyber Agent Sensor for Windows 6.6.0 未満 | 設定値や管理用の値がコマンドの一部として解釈されるため、センサーの設定を変更できる、または管理経路を操作できるローカルの攻撃者に、SYSTEM 権限で任意のコマンドを実行されるおそれがあります。6.6.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-90665 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90665.json) |
