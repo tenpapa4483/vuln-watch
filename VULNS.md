@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 13:33(日本時間)
-- 登録: 15669 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/26 14:32(日本時間)
+- 登録: 15671 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 14:32 | **CVE-2026-78120**<br>HAProxy 2.6~3.4.2、HAProxy Enterprise 2.6~3.3、ALOHA Appliance 14.5~18(影響は使用する変換関数により異なる) | bytes() や ltrim() などの変換結果をより大きなバイナリ型の stick-table キーに使う構成で、ヒープの範囲外書き込みが起き、遠隔からサービス停止を引き起こされるおそれがあります。該当する設定の有無を点検し、開発元の修正版の情報を確認して更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-78120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78120.json) |
+| 12/26 14:32 | **CVE-2026-71196**<br>OpenStack Glance 16.0.0 以上 30.2.1 未満、31.0.0 以上 31.1.1 未満、32.0.0 以上 32.0.1 未満(web-download インポートが有効で、フィルター設定が初期値の構成) | イメージ取り込み時の接続先が初期設定では制限されず、認証済みの利用者にクラウドのメタデータサービスなど内部 URL の内容を読み取られるおそれがあります。30.2.1、31.1.1、32.0.1 以降へ更新し、import_filtering_opts で接続先を制限してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-71196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71196.json) |
 | 12/26 13:33 | **CVE-2026-90665**<br>Stellar Cyber Agent Sensor for Windows 6.6.0 未満 | 設定値や管理用の値がコマンドの一部として解釈されるため、センサーの設定を変更できる、または管理経路を操作できるローカルの攻撃者に、SYSTEM 権限で任意のコマンドを実行されるおそれがあります。6.6.0 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-90665 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90665.json) |
 | 12/26 13:33 | **CVE-2026-100226**<br>Input Leap 3.0.3 以前(Windows、input-leapd をサービスとして実行する構成) | ローカルの内部通信(127.0.0.1:24801)に実質的なアクセス制御がなく、端末にログインできる利用者に SYSTEM 権限でコマンドを実行されるおそれがあります。開発元の修正版の有無を確認し、それまではサービスとしての実行を止めることを検討してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-100226 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100226.json) |
 | 12/26 13:33 | **CVE-2023-7028**<br>GitLab CE/EE 16.1~16.7 の各系統(16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2 より前) | パスワード再設定メールが未確認のメールアドレスにも届くため、第三者にアカウントを乗っ取られるおそれがあります。各系統の修正版以降へ更新してください(2024年1月公開の既知の脆弱性で、CVE の記録が 2026-12-26 に更新されたもの)。 | 10.0 (緊急)<br>v3.1 | **悪用確認あり**<br>CISA KEV に追加(2024-05-01、CVE レコードの CISA ADP 情報) | [CVE-2023-7028 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/7xxx/CVE-2023-7028.json) |
