@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 18:32(日本時間)
-- 登録: 15679 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/26 19:32(日本時間)
+- 登録: 15683 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 19:32 | **CVE-2026-159307**<br>WordPress プラグイン WC Vendors Marketplace 2.7.4.2 未満 | 入力の無害化が不十分なため、細工されたリンクなどを開いた利用者のブラウザー上でスクリプトを実行されるおそれがあります(反射型 XSS)。2.7.4.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159307 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159307.json) |
+| 12/26 19:32 | **CVE-2026-159106**<br>WordPress プラグイン Push Notification for Post and BuddyPress 3.27 未満 | 入力の無害化が不十分なため、細工されたリンクなどを開いた利用者のブラウザー上でスクリプトを実行されるおそれがあります(反射型 XSS)。3.27 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159106 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159106.json) |
+| 12/26 19:32 | **CVE-2026-158772**<br>WordPress プラグイン Text To Speech TTS Accessibility 2.4.5 未満 | 信頼できないデータを復元する処理の不備(PHP オブジェクトインジェクション)により、低い権限でログインできる攻撃者にサイトの情報や動作へ大きな影響を与えられるおそれがあります。2.4.5 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-158772 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158772.json) |
+| 12/26 19:32 | **CVE-2026-152341**<br>WordPress プラグイン Masteriyo - LMS 3.5.3 未満 | リクエストの正当性確認が不十分(CSRF)なため、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行され、サイトの情報や設定に大きな影響が出るおそれがあります。3.5.3 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152341 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152341.json) |
 | 12/26 18:32 | **CVE-2026-159023**<br>WordPress プラグイン Order Limit for WooCommerce 4.0.2 未満 | リクエストの正当性確認が不十分(CSRF)なため、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行され、サイトの情報や設定に大きな影響が出るおそれがあります。4.0.2 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159023 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159023.json) |
 | 12/26 17:32 | **CVE-2026-158770**<br>WordPress プラグイン Appointment Hour Booking 1.6.19 未満 | 入力の無害化が不十分なため、未認証の攻撃者にスクリプトを保存され、該当ページを開いた利用者のブラウザー上で実行されるおそれがあります(格納型 XSS)。1.6.19 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158770 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158770.json) |
 | 12/26 17:32 | **CVE-2026-158764**<br>WordPress プラグイン VikBooking Hotel Booking Engine & PMS 1.8.25 未満 | 入力の無害化が不十分なため、細工されたリンクなどを開いた利用者のブラウザー上でスクリプトを実行されるおそれがあります(反射型 XSS)。1.8.25 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-158764 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158764.json) |
