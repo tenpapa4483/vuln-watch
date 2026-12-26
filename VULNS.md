@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 11:33(日本時間)
-- 登録: 15659 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 12:33(日本時間)
+- 登録: 15665 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 12:33 | **CVE-2026-160132**<br>css-select 7.0.0 以前 | 兄弟結合子(~)を連ねたセレクターの照合効率が悪く、攻撃者が用意した要素数の多い HTML を処理すると Node.js のイベントループが長時間止まるおそれがあります。開発元の修正状況を確認し、それまでは外部から受け取る HTML のサイズや該当セレクターの使用を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160132 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160132.json) |
+| 12/26 12:33 | **CVE-2026-160131**<br>@smenikdov/libreoffice-convert 1.0.6 未満 | convertWordFiles() に渡す出力先や出力形式の値が適切に処理されず、これらを操作できる攻撃者に、Node.js プロセスの権限で任意の OS コマンドを実行されるおそれがあります。1.0.6 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160131 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160131.json) |
+| 12/26 12:33 | **CVE-2026-160128**<br>llm-d-router 0.4.0~1.1.0 | pd-sidecar が prefill の応答を上限なしでメモリに保持するため、未認証の攻撃者に長いプロンプトを送られるとメモリが枯渇し、Pod が停止してリクエスト処理が失敗するおそれがあります。修正コミット 4045091 を含む版へ更新し、それまでは接続元を制限してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160128 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160128.json) |
+| 12/26 12:33 | **CVE-2026-160127**<br>wvp-GB28181-pro v2.7.4-20260107 以前 | API キー管理機能に権限の確認がなく、管理者でない認証済みユーザーに管理者用の無期限キーを作成されたり、全キーを閲覧されたりして、管理者権限を奪われるおそれがあります。開発元の修正コミット 6aa658c を適用し、不審な API キーがないか確認してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160127 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160127.json) |
+| 12/26 12:33 | **CVE-2026-146900**<br>Solace Event Broker(PubSub+)10.8.1.638 未満、10.9 以上 10.25.0.435 未満、10.26 以上 10.26.0.9280 未満、10.26.11 以上 10.26.11.15216 未満 | HTTP/WebSocket 通信の再構成処理で長さの計算を誤り、未認証の攻撃者にヒープ領域を破壊され、ブローカーの再起動によるサービス停止などを起こされるおそれがあります。10.8.1.638、10.25.0.435、10.26.0.9280、10.26.11.15216 以降へ更新してください。 | 9.9 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-146900 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146900.json) |
+| 12/26 12:33 | **CVE-2026-131919**<br>OpenStack Networking-Generic-Switch 8.0.2 未満、9.0.0 以上 9.1.2 未満、10.0.0 以上 10.1.1 未満、10.2.0 | 入力の検証が不十分なため、認証済みユーザーに細工したネットワークのメタデータを設定され、スイッチ上で任意のコマンドを実行されるおそれがあります。8.0.2、9.1.2、10.1.1 など各系統の修正版へ更新し、10.2.0 は修正の提供状況を開発元の情報(OSSA-2026-053)で確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-131919 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131919.json) |
 | 12/26 11:33 | **CVE-2026-160126**<br>@inverz/shield 0.2.0 以上 0.4.1 未満 | XML の ENTITY 検査に使う正規表現の処理負荷が大きく、未認証の攻撃者に細工した XML を送られると Node.js の処理が停止するおそれがあります。0.4.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160126 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160126.json) |
 | 12/26 11:33 | **CVE-2026-160125**<br>@inverz/shield 0.2.0 以上 0.4.1 未満 | CRLF インジェクション検出用の正規表現の処理負荷が大きく、未認証の攻撃者に改行を大量に含む要求を送られると Node.js の処理が停止するおそれがあります。0.4.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160125 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160125.json) |
 | 12/26 11:33 | **CVE-2026-160121**<br>Mockoon(@mockoon/commons-server)5.1.0 以上 9.12.0 未満 | ファイルを返す経路に Range ヘッダー付きの要求を繰り返されるとファイル記述子が枯渇し、未認証の攻撃者にサーバーを停止させられるおそれがあります。9.12.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160121.json) |
