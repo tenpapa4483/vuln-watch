@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/26 08:32(日本時間)
-- 登録: 15619 件 / 悪用確認あり: 264 件
+- 最終チェック: 12/26 09:32(日本時間)
+- 登録: 15625 件 / 悪用確認あり: 264 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/26 09:32 | **CVE-2026-150062**<br>Haivision(旧 Aviwest)Streamhub 4.0.0 未満 | ハードコードされた値を使って JWT を偽造でき、認証を回避して WebSocket の管理機能にアクセスされ、設定情報の漏えいやシステムへの干渉につながるおそれがあります。4.0.0 以降(CVE-2026-150061 の修正も含めるなら 4.4.9 以降)へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150062 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150062.json) |
+| 12/26 09:32 | **CVE-2026-150061**<br>Haivision(旧 Aviwest)Streamhub 4.4.9 未満 | Samba/FTP パスワード更新時の入力値の無害化が不十分で、認証済みユーザーに管理者権限で任意の Linux コマンドを実行されるおそれがあります。4.4.9 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-150061 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150061.json) |
+| 12/26 09:32 | **CVE-2026-112890**<br>InfoScale License Management Service (LMS) 9.2.0 未満 | OS コマンドインジェクションの脆弱性があり、LMS の稼働ホスト上で任意のコマンドを実行されるおそれがあります。9.2.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-112890 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112890.json) |
+| 12/26 09:32 | **CVE-2026-110355**<br>pirobase-imperia imperia CMS 11.8.0 未満 | 認証不要の site_active.pl がリクエストの値をテンプレート名として処理するため、サーバーサイドテンプレートインジェクションが可能で、PHP 実行ファイルがある環境ではコマンド実行に至るおそれがあります。11.8.0 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-110355 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/110xxx/CVE-2026-110355.json) |
+| 12/26 09:32 | **CVE-2026-109079**<br>Samsung Magician 8.1~9.0.1 | 特権的なプロセス間通信機能が信頼できない Web コンテンツに公開されており、利用者の操作を伴ってアプリの権限でリモートからコードを実行されるおそれがあります。Samsung の製品セキュリティ情報で修正版を確認し、9.0.1 より新しい版へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-109079 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109079.json) |
+| 12/26 09:32 | **CVE-2026-103052**<br>RSA Authentication Manager 8.7 SP2 P8 未満、8.8 P5 未満、8.9 P4 未満 | CT-KIP Web サービスに、認証なしでリモートコード実行に至る問題があります。このサービスは外部公開を前提とした設計のため影響が大きく、8.9 P4、8.8 P5、8.7 SP2 P8 のいずれか以降へ早急に更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-103052 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103052.json) |
 | 12/26 08:32 | **CVE-2026-124454**<br>KDE Okular 26.08.2 未満 | 解放済みメモリ使用の不具合により、細工された PDF 文書を通じて JavaScript コードが実行されるおそれがあります。26.08.2 以降へ更新し、更新までは信頼できない PDF を開かないでください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-124454 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124454.json) |
 | 12/26 08:32 | **CVE-2026-108172**<br>Docusnap 15.0.528.26302 未満(15系)、14.0.2895.26300 未満 | 検出クライアントから送られるスナップショットの JSON デシリアライズ処理が安全でなく、クライアントのパスワードも固定ソルトから導出されるため、HTTPS API に到達できる未認証の攻撃者に任意のシステムコマンドを実行されるおそれがあります。15.0.528.26302 または 14.0.2895.26300 以降へ更新し、API への接続元も制限してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-108172 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json) |
 | 12/26 07:33 | **CVE-2026-144715**<br>MIT krb5 (Kerberos 5) 1.0 以上 1.22.4 未満 | KDB のデータベースエントリに過大な長期鍵が含まれている場合、KDC や kadmind でメモリ破壊が起きるおそれがあります。こうした鍵は set-key 権限を使って作成される可能性があるため、krb5 1.22.4 以降へ更新し、同権限の付与先も確認してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-144715 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144715.json) |
