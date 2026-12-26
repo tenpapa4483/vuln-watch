@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 01:32(日本時間)
-- 登録: 15718 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 02:32(日本時間)
+- 登録: 15726 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 02:32 | **CVE-2026-156699**<br>BwPostman extension for Joomla(boldt-webservice.de)2.0.0〜4.3.5 | 購読者情報の保存・購読解除の処理で本人確認が行われず、未認証の攻撃者に任意の購読者データを変更・削除されるおそれがあります。修正版の4.4.0へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-156699 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156699.json) |
+| 12/27 02:32 | **CVE-2026-156695**<br>BreezingForms NG extension for Joomla(vcmb.fr)1.0.0〜6.1.4 | HTML5アップローダーで送信されたファイルがアクセス保護なしで保存されるため、ファイル名を知るか推測した未認証の第三者に、他の訪問者の提出ファイルを取得されるおそれがあります。修正版の6.1.5へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-156695 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156695.json) |
+| 12/27 02:32 | **CVE-2026-156694**<br>BreezingForms NG extension for Joomla(vcmb.fr)1.0.0〜6.1.4 | QuickModeフォームエディターの保存処理に権限確認の漏れがあり、コード管理権限のないフォーム編集者でもサーバー上で任意のPHPコードを実行できるおそれがあります。修正版の6.1.5へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-156694 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156694.json) |
+| 12/27 02:32 | **CVE-2026-156692**<br>EasyDiscuss extension for Joomla(StackIdeas)1.0.0〜5.0.20 | コメント読み込み処理にSQLインジェクションの不備があり、未認証の攻撃者に任意のSQL文を実行され、データベースの情報を盗まれたり改ざんされたりするおそれがあります。修正版の5.0.21へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156692.json) |
+| 12/27 02:32 | **CVE-2026-156687**<br>JS Jobs extension for Joomla(JoomSky)1.0.0〜1.5.9 | 保存した求人検索の条件値の処理にSQLインジェクションの不備があり、登録済みの利用者に任意のSQL文を実行されるおそれがあります。修正版の1.6.0へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-156687 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156687.json) |
+| 12/27 02:32 | **CVE-2026-156686**<br>JS Jobs extension for Joomla(JoomSky)1.0.0〜1.5.9 | 履歴書の保存時に送信された利用者IDをそのまま受け入れるため、登録済みの利用者が他人の履歴書の所有者になりすまし、個人情報を閲覧できるおそれがあります。修正版の1.6.0へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-156686 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156686.json) |
+| 12/27 02:32 | **CVE-2026-156685**<br>JS Jobs extension for Joomla(JoomSky)1.0.0〜1.5.9 | 履歴書の保存処理で所有者の確認が行われず、未認証の攻撃者に他人の履歴書データを変更・削除されるおそれがあります。修正版の1.6.0へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-156685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156685.json) |
+| 12/27 02:32 | **CVE-2026-155584**<br>EasyDiscuss extension for Joomla(StackIdeas)1.0.0〜5.0.20 | サイト側のAJAX窓口から管理者用の処理を認証なしで呼び出せるため、未認証の攻撃者に設定やテンプレートのカスタムCSSを書き換えられ、公開ページに不正なコードを埋め込まれるおそれがあります。修正版の5.0.21へ更新してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-155584 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155584.json) |
 | 12/27 01:32 | **CVE-2026-155702**<br>EasyDiscuss extension for Joomla(StackIdeas)1.0.0〜5.0.20 | プロフィール画像のパス検証に不備があり、登録済みの利用者が画像の削除操作を通じてサイト内の任意のファイルを削除できるおそれがあります。修正版の5.0.21へ更新してください。 | 7.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-155702 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155702.json) |
 | 12/27 00:32 | **CVE-2026-160078**<br>WebEngine CMS(Lautaro Angelico)1.2.0〜1.2.7 | パスワード再設定やメールアドレス変更の確認処理に認証の不備があり、遠隔から未認証の攻撃者に利用者アカウントを不正に操作されるおそれがあります。攻撃手法は公開済みで、CVE情報に修正版の記載がないため、該当機能の停止や公開範囲の制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160078 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160078.json) |
 | 12/26 23:32 | **CVE-2026-160240**<br>rustguac 1.14.0〜1.15.5 未満 | ユーザー管理権限を持つ利用者が管理者アカウントの API トークンを発行し、自身を管理者に昇格させるおそれがあります。1.15.5 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-160240 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160240.json) |
