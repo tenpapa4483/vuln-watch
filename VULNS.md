@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 17:32(日本時間)
-- 登録: 15776 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 18:32(日本時間)
+- 登録: 15781 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 18:32 | **CVE-2026-160163**<br>DEENUU1 property-aggregator(コミット 87f67c9 まで) | 認証機能の設定例ファイル(.env_example)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160163 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160163.json) |
+| 12/27 18:32 | **CVE-2026-160162**<br>DJWOMS useful(コミット 051e1c0 まで) | 認証機能の設定ファイルに暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160162 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160162.json) |
+| 12/27 18:32 | **CVE-2026-160161**<br>DJWOMS blog_FastAPI(コミット f584634 まで) | 設定ファイル(core/config.py)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160161 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160161.json) |
+| 12/27 18:32 | **CVE-2026-160160**<br>geekape geek-navigation(コミット f5b0bcb まで) | JWT 認証の設定に暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160160 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160160.json) |
+| 12/27 18:32 | **CVE-2026-159405**<br>WordPress プラグイン Contact Form by Supsystic 1.13.5 未満 | 反射型クロスサイトスクリプティングの問題があり、細工されたリンクを開いた利用者のブラウザで不正なスクリプトが実行されるおそれがあります。1.13.5 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159405 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159405.json) |
 | 12/27 17:32 | **CVE-2026-160159**<br>BrodyGaudel bank(コミット 7998b9b1 まで) | customer-service などの設定ファイル(application.properties)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160159 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160159.json) |
 | 12/27 17:32 | **CVE-2026-160158**<br>Caoyongqi912 case_auto_hub(コミット 561ea0f9 まで) | JWT認証の設定(config.py)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160158 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160158.json) |
 | 12/27 17:32 | **CVE-2026-160157**<br>C-176 LeoBlog(コミット ba880b63 まで) | JWT処理(JWTUtil.java)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160157 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160157.json) |
