@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 23:33(日本時間)
-- 登録: 15825 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 00:33(日本時間)
+- 登録: 15827 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 00:33 | **CVE-2026-160185**<br>HestiaCP 1.10.0〜1.10.5 | Web ドメインの FTP パス変更処理に OS コマンドインジェクションがあり、Web ドメインと FTP アカウントを持つ一般利用者に root 権限を奪われ、同じサーバー上の全サイトに被害が及ぶおそれがあります。攻撃手法が公開されているため、早急に 1.10.6 へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [HestiaCP セキュリティアドバイザリ GHSA-jhgf-cvhh-vr4x](https://github.com/hestiacp/hestiacp/security/advisories/GHSA-jhgf-cvhh-vr4x)<br>[CVE-2026-160185 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160185.json) |
+| 12/28 00:33 | **CVE-2026-160184**<br>HestiaCP 1.10.0〜1.10.5 | SSH 鍵の削除処理に OS コマンドインジェクションがあり、管理者でない一般のパネル利用者に root 権限で任意のコマンドを実行されるおそれがあります。攻撃手法が公開されているため、早急に 1.10.6 へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [HestiaCP セキュリティアドバイザリ GHSA-54r9-vp89-25w2](https://github.com/hestiacp/hestiacp/security/advisories/GHSA-54r9-vp89-25w2)<br>[CVE-2026-160184 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160184.json) |
 | 12/27 23:33 | **CVE-2026-93520**<br>X.Org X Server 21.1.25 より前、xwayland 24.1.14 より前 | XKB の ChangeKeycodeRange の処理でサイズ計算が食い違い、ヒープ領域外への書き込みが起きるため、認証済みの X クライアントからクラッシュやコード実行を起こされるおそれがあります。X Server 21.1.25 / xwayland 24.1.14 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93520 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93520.json) |
 | 12/27 23:33 | **CVE-2026-93519**<br>X.Org X Server 21.1.25 より前、xwayland 24.1.14 より前 | XFIXES 拡張のポインターバリア処理にバッファオーバーフローがあり、認証済みの X クライアントからクラッシュやコード実行を起こされるおそれがあります。X Server 21.1.25 / xwayland 24.1.14 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93519 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93519.json) |
 | 12/27 23:33 | **CVE-2026-93518**<br>X.Org X Server 21.1.25 より前、xwayland 24.1.14 より前 | XkbResizeKeyType の整数切り捨てによりヒープバッファオーバーフローが起き、認証済みの X クライアントからクラッシュやコード実行を起こされるおそれがあります。X Server 21.1.25 / xwayland 24.1.14 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-93518 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93518.json) |
