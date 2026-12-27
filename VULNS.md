@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 09:32(日本時間)
-- 登録: 15749 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 10:32(日本時間)
+- 登録: 15750 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 10:32 | **CVE-2026-160136**<br>heshengtao super-agent-party 0.4.3 以前 | 拡張機能の管理API(py/extensions.py)に認証の欠落があり、遠隔の第三者にログインなしで機能を操作されるおそれがあります。攻撃手法が公開済みで、CVE情報に修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160136.json) |
 | 12/27 08:32 | **CVE-2026-133554**<br>ash(Elixirフレームワーク)2.0.0-rc.3以上3.43.0未満 | アクター(操作主体)を指定しないリクエストで forbid_if / authorize_unless のポリシーが正しく働かず、未認証の攻撃者に本来禁止されたレコードを閲覧・更新・削除されるおそれがあります。3.43.0以降へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-133554 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133554.json) |
 | 12/27 07:33 | **CVE-2026-160421**<br>SoapyRemote 0.5.5未満 | 空のチャンネル一覧を指定したストリーム設定要求でゼロ除算が起き、未認証のリモート攻撃者にSoapySDRServerを停止させられるおそれがあります。0.5.5へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160421 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160421.json) |
 | 12/27 07:33 | **CVE-2026-160420**<br>SoapyRemote 0.5.5未満 | ストリーム設定時のMTU値が検証されず整数アンダーフローが起きるため、未認証のリモート攻撃者にメモリを破壊され、SoapySDRServerを停止させられるおそれがあります。0.5.5へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160420 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160420.json) |
