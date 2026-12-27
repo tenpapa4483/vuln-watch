@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 19:33(日本時間)
-- 登録: 15786 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 20:32(日本時間)
+- 登録: 15787 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 20:32 | **CVE-2026-160168**<br>lfb nodejs-koa-blog(コミット da843d1 まで) | JWT 認証の設定ファイル(.env.production)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開されている一方、開発者の対応は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160168 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160168.json) |
 | 12/27 19:33 | **CVE-2026-160167**<br>TastSong CrazyCar 9.6.0 以前 | サーバー側の処理(Util.java)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開済みで、修正版を特定できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160167.json) |
 | 12/27 19:33 | **CVE-2026-160166**<br>blackholll loonflow 3.2.3 以前 | JWT 認証の設定見本ファイル(config.py.sample)に暗号鍵が固定値で書かれており、そのまま使うと遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開されている一方、開発者の対応は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160166.json) |
 | 12/27 19:33 | **CVE-2026-160165**<br>fantasticit think(コミット d620a02 まで) | JWT 認証の設定ファイル(config/dev.yaml)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開されている一方、開発者の対応は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160165.json) |
