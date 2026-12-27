@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 18:32(日本時間)
-- 登録: 15781 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 19:33(日本時間)
+- 登録: 15786 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 19:33 | **CVE-2026-160167**<br>TastSong CrazyCar 9.6.0 以前 | サーバー側の処理(Util.java)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開済みで、修正版を特定できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160167.json) |
+| 12/27 19:33 | **CVE-2026-160166**<br>blackholll loonflow 3.2.3 以前 | JWT 認証の設定見本ファイル(config.py.sample)に暗号鍵が固定値で書かれており、そのまま使うと遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開されている一方、開発者の対応は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160166 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160166.json) |
+| 12/27 19:33 | **CVE-2026-160165**<br>fantasticit think(コミット d620a02 まで) | JWT 認証の設定ファイル(config/dev.yaml)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開されている一方、開発者の対応は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160165 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160165.json) |
+| 12/27 19:33 | **CVE-2026-160164**<br>go-eagle eagle(コミット b1301b0 まで) | JWT 認証の設定ファイル(config/local/app.yaml)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃コードが公開済みで、修正案はまだ取り込まれていないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160164 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160164.json) |
+| 12/27 19:33 | **CVE-2026-159316**<br>WordPress プラグイン Simply Static 3.9.8 未満 | 格納型クロスサイトスクリプティングの問題があり、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。3.9.8 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159316 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159316.json) |
 | 12/27 18:32 | **CVE-2026-160163**<br>DEENUU1 property-aggregator(コミット 87f67c9 まで) | 認証機能の設定例ファイル(.env_example)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160163 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160163.json) |
 | 12/27 18:32 | **CVE-2026-160162**<br>DJWOMS useful(コミット 051e1c0 まで) | 認証機能の設定ファイルに暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160162 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160162.json) |
 | 12/27 18:32 | **CVE-2026-160161**<br>DJWOMS blog_FastAPI(コミット f584634 まで) | 設定ファイル(core/config.py)に暗号鍵が固定値で埋め込まれており、遠隔の第三者に認証を回避されるなど悪用されるおそれがあります。攻撃コードが公開されている一方、修正版は確認できないため、鍵を独自の値に変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160161 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160161.json) |
