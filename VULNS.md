@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 11:32(日本時間)
-- 登録: 15750 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 12:32(日本時間)
+- 登録: 15754 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 12:32 | **CVE-2026-160452**<br>Yunion Cloudpods 4.1.0-rc.4 以前 | イメージ取り込み時の検査がVMDKやqcow2の外部ファイル参照を見落とすため、認証済みのプロジェクト利用者にノード上の任意のファイルを読み取られるおそれがあります。開発元の修正状況を確認し、当面はイメージを登録できる利用者を限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160452 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160452.json) |
+| 12/27 12:32 | **CVE-2026-160449**<br>Portabase 1.38.0以上 1.39.3未満 | 旧形式の暗号化バックアップの復元処理に認可の不備があり、組織のマネージャーにマスターキーを取得され、全組織のデータベースのパスワードなどを復号されるおそれがあります。1.39.3へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-160449 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160449.json) |
+| 12/27 12:32 | **CVE-2026-160446**<br>L-Shop 1.0.0-beta2 | 決済サービスRobokassaの検証用パスワードが既定で空のため、未認証の攻撃者に決済完了通知を偽造され、支払いなしで購入済みにされるおそれがあります。CVEレコードに修正版の記載はないため、検証用パスワードに推測されにくい値を設定し、開発元の情報を確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160446 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160446.json) |
+| 12/27 12:32 | **CVE-2026-160445**<br>Mouthful 1.1.1〜1.2.0 | OAuth専用に設定した環境でもパスワードログインの無効化が効かず、未認証の攻撃者に管理者としてログインされ、コメントの閲覧・公開・編集・削除を行われるおそれがあります。CVEレコードに修正版の記載はないため、管理用APIへの接続を制限し、開発元の情報を確認してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-160445 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160445.json) |
 | 12/27 10:32 | **CVE-2026-160136**<br>heshengtao super-agent-party 0.4.3 以前 | 拡張機能の管理API(py/extensions.py)に認証の欠落があり、遠隔の第三者にログインなしで機能を操作されるおそれがあります。攻撃手法が公開済みで、CVE情報に修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160136 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160136.json) |
 | 12/27 08:32 | **CVE-2026-133554**<br>ash(Elixirフレームワーク)2.0.0-rc.3以上3.43.0未満 | アクター(操作主体)を指定しないリクエストで forbid_if / authorize_unless のポリシーが正しく働かず、未認証の攻撃者に本来禁止されたレコードを閲覧・更新・削除されるおそれがあります。3.43.0以降へ更新してください。 | 7.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-133554 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133554.json) |
 | 12/27 07:33 | **CVE-2026-160421**<br>SoapyRemote 0.5.5未満 | 空のチャンネル一覧を指定したストリーム設定要求でゼロ除算が起き、未認証のリモート攻撃者にSoapySDRServerを停止させられるおそれがあります。0.5.5へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160421 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160421.json) |
