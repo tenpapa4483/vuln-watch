@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 16:32(日本時間)
-- 登録: 15770 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 17:32(日本時間)
+- 登録: 15776 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 17:32 | **CVE-2026-160159**<br>BrodyGaudel bank(コミット 7998b9b1 まで) | customer-service などの設定ファイル(application.properties)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160159 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160159.json) |
+| 12/27 17:32 | **CVE-2026-160158**<br>Caoyongqi912 case_auto_hub(コミット 561ea0f9 まで) | JWT認証の設定(config.py)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160158 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160158.json) |
+| 12/27 17:32 | **CVE-2026-160157**<br>C-176 LeoBlog(コミット ba880b63 まで) | JWT処理(JWTUtil.java)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。公開済みの攻撃手法があり、開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160157 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160157.json) |
+| 12/27 17:32 | **CVE-2026-160156**<br>daydreamdev MeetingFilm(コミット 0bd94431 まで) | JWT認証の設定(guns-gateway の application.yml)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160156 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160156.json) |
+| 12/27 17:32 | **CVE-2026-159667**<br>WordPress プラグイン Themify Event Post 1.3.9 未満 | 格納型クロスサイトスクリプティングの問題があり、サイトに保存された不正なスクリプトが閲覧者のブラウザで実行されるおそれがあります。1.3.9 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159667 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159667.json) |
+| 12/27 17:32 | **CVE-2026-152549**<br>WordPress プラグイン Order Delivery Date for WooCommerce 5.0.1 未満 | クロスサイトリクエストフォージェリの問題があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられるおそれがあります。5.0.1 以降に更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152549 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152549.json) |
 | 12/27 16:32 | **CVE-2026-160155**<br>GACWR OpenUBA 0.0.2-r1 | 認証処理(core/auth.py)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160155 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160155.json) |
 | 12/27 16:32 | **CVE-2026-160154**<br>stick-i scblogs 0.3.0-beta / 0.4.0-beta-last-jdk8 | JWT認証の設定(public-security.yaml)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160154 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160154.json) |
 | 12/27 16:32 | **CVE-2026-160153**<br>gothinkster spring-boot-realworld-example-app(コミット ee17e31 以前) | 設定ファイル(application.properties)に固定の暗号鍵が含まれる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで開発者の対応は確認できないため、流用している場合は鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160153 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160153.json) |
