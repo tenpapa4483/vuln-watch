@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 01:32(日本時間)
-- 登録: 15828 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 02:32(日本時間)
+- 登録: 15829 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 02:32 | **CVE-2026-160196**<br>OrchestratorInc agent-orchestrator 0.14.5 以前 | ターミナル用 WebSocket(/mux)が接続元と端末の所有者を確認しないため、プレビュー画面で悪意あるスクリプトが動くと、実行中の端末の出力を盗み見られたり、キー入力を送り込まれて任意のコマンドを実行されたりするおそれがあります。攻撃手法が公開されているため、0.14.6 以降に更新してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [agent-orchestrator 修正 PR #7105](https://github.com/OrchestratorInc/agent-orchestrator/pull/7105)<br>[agent-orchestrator Issue #6688](https://github.com/OrchestratorInc/agent-orchestrator/issues/6688)<br>[CVE-2026-160196 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160196.json) |
 | 12/28 01:32 | **CVE-2026-160188**<br>appleboy Gorush 1.23.0 以前 | プッシュ通知サーバーの HTTP API に認証がなく、接続できる第三者に任意の通知を送信されたり、設定や統計情報を閲覧されたりするおそれがあります。修正(コミット 61d8a5a)の適用に加えて API トークンの設定が必要で、未設定では無認証のままです。適用までは外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [Gorush 修正 PR #897](https://github.com/appleboy/gorush/pull/897)<br>[Gorush Issue #877](https://github.com/appleboy/gorush/issues/877)<br>[CVE-2026-160188 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160188.json) |
 | 12/28 00:33 | **CVE-2026-160185**<br>HestiaCP 1.10.0〜1.10.5 | Web ドメインの FTP パス変更処理に OS コマンドインジェクションがあり、Web ドメインと FTP アカウントを持つ一般利用者に root 権限を奪われ、同じサーバー上の全サイトに被害が及ぶおそれがあります。攻撃手法が公開されているため、早急に 1.10.6 へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [HestiaCP セキュリティアドバイザリ GHSA-jhgf-cvhh-vr4x](https://github.com/hestiacp/hestiacp/security/advisories/GHSA-jhgf-cvhh-vr4x)<br>[CVE-2026-160185 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160185.json) |
 | 12/28 00:33 | **CVE-2026-160184**<br>HestiaCP 1.10.0〜1.10.5 | SSH 鍵の削除処理に OS コマンドインジェクションがあり、管理者でない一般のパネル利用者に root 権限で任意のコマンドを実行されるおそれがあります。攻撃手法が公開されているため、早急に 1.10.6 へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [HestiaCP セキュリティアドバイザリ GHSA-54r9-vp89-25w2](https://github.com/hestiacp/hestiacp/security/advisories/GHSA-54r9-vp89-25w2)<br>[CVE-2026-160184 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160184.json) |
