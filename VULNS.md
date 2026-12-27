@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 13:32(日本時間)
-- 登録: 15756 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 14:33(日本時間)
+- 登録: 15762 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 14:33 | **CVE-2026-55813**<br>MinIO AIStor RELEASE.2022-10-02T19-29-29Z 以降 RELEASE.2026-08-07T18-34-35Z 未満 | s3:ExistingObjectTag 条件の判定に、保存済みのタグではなくリクエストヘッダーの値が使われる場合があり、タグを偽装した利用者に本来読めないオブジェクトのデータやメタデータを読み取られるおそれがあります。RELEASE.2026-08-07T18-34-35Z 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-55813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55813.json) |
+| 12/27 14:33 | **CVE-2026-55802**<br>MinIO AIStor RELEASE.2022-04-29T01-27-09Z 以降 RELEASE.2026-05-28T20-50-32Z 未満 | 複数のOpenID Connectプロバイダーを設定した環境で、STSがJWTの発行者を検証しないため、あるプロバイダーのトークンを使って別プロバイダーの権限の認証情報を取得され、構成によっては管理者権限まで奪われるおそれがあります。RELEASE.2026-05-28T20-50-32Z 以降に更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-55802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55802.json) |
+| 12/27 14:33 | **CVE-2026-55801**<br>MinIO AIStor RELEASE.2023-05-27T05-56-19Z 以降 RELEASE.2026-05-28T20-50-32Z 未満 | PutObjectFanOut によるアップロードで書き込み先キーの権限が確認されず、限られた範囲だけを許可された利用者に、同じバケット内の任意のオブジェクトを作成・上書きされるおそれがあります。RELEASE.2026-05-28T20-50-32Z 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-55801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55801.json) |
+| 12/27 14:33 | **CVE-2026-160150**<br>benavlabs FastAPI-boilerplate 0.17.0 以前 | 設定ファイル(src/app/core/config.py)の SECRET_KEY に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで、CVEレコードに修正版の記載がないため、SECRET_KEY に推測困難な独自の値を設定してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160150 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160150.json) |
+| 12/27 14:33 | **CVE-2026-160149**<br>Baiyuetribe kamiFaka 1.8 以前 | JWTの署名鍵がソースコード(service/api/db.py)に固定で書き込まれており、鍵を知る遠隔の第三者にトークンを偽造されるおそれがあります。攻撃手法が公開済みで、CVEレコードに修正版の記載がないため、署名鍵を独自の値に変更し、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160149 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160149.json) |
+| 12/27 14:33 | **CVE-2026-160147**<br>ngzxing IntellectKindergarten_Managamenet_System コミット e01c2d3 まで | profileParentProcess.php の引数 pIC の処理にSQLインジェクションがあり、遠隔の第三者にデータベースを不正に操作されるおそれがあります。攻撃手法が公開済みで、CVEレコードに修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160147 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160147.json) |
 | 12/27 13:32 | **CVE-2026-160145**<br>doramart DoraCMS 1.1.1 以前 | ユーザー情報の更新処理(routes/users.js)に認可の不備があり、uidの値を操作した遠隔の第三者に権限確認を回避されるおそれがあります。攻撃手法が公開済みで、CVEレコードに修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160145 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160145.json) |
 | 12/27 13:32 | **CVE-2026-159221**<br>DBMail 3.5.7 未満 | 平文パスワードをSQL認証で使い、CRAM-MD5認証を許可している構成のIMAPサーバーで、未認証の第三者に空の応答を送るだけで任意の有効なアカウントへログインされるおそれがあります。3.5.7へ更新し、すぐに更新できない場合はCRAM-MD5を無効にしてください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-159221 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159221.json) |
 | 12/27 12:32 | **CVE-2026-160452**<br>Yunion Cloudpods 4.1.0-rc.4 以前 | イメージ取り込み時の検査がVMDKやqcow2の外部ファイル参照を見落とすため、認証済みのプロジェクト利用者にノード上の任意のファイルを読み取られるおそれがあります。開発元の修正状況を確認し、当面はイメージを登録できる利用者を限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160452 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160452.json) |
