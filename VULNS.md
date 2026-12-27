@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 03:33(日本時間)
-- 登録: 15832 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 04:32(日本時間)
+- 登録: 15834 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 04:32 | **CVE-2026-160247**<br>arajajyothibabu College-Management-System(コミット b6a5f58 以前) | 学生向け文書の表示処理(viewletter.php)の ID パラメータに SQL インジェクションがあり、認証なしの遠隔の第三者にデータベースの情報を読み取られたり、改ざんされたりするおそれがあります。攻撃手法が公開済みで、開発者からの回答や修正版は確認できないため、外部への公開を避けるか、使用の中止を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160247 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160247.json) |
+| 12/28 04:32 | **CVE-2026-160246**<br>arajajyothibabu College-Management-System(コミット b6a5f58 以前) | ログイン処理(studentlogin.php)の uname パラメータに SQL インジェクションがあり、認証なしの遠隔の第三者にデータベースの情報を読み取られたり、改ざんされたりするおそれがあります。攻撃手法が公開済みで、開発者からの回答や修正版は確認できないため、外部への公開を避けるか、使用の中止を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160246 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160246.json) |
 | 12/28 03:33 | **CVE-2026-160242**<br>GoYourLife GOLiFE CARE X(スマートウォッチ)ファームウェア 2.02.05 | Bluetooth(BLE)のコマンド処理に範囲外書き込みがあり、電波の届く範囲にいる第三者に認証なしで機器を停止されたり、任意のコードを実行されたりするおそれがあります。攻撃手法が公開済みでサポートも終了しており、修正版は確認できないため、使用の中止や機器の買い替えを検討してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [発見者による技術情報 (XueDugu/golife-carex-cmd215-oob-write)](https://github.com/XueDugu/golife-carex-cmd215-oob-write)<br>[CVE-2026-160242 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160242.json) |
 | 12/28 03:33 | **CVE-2026-159679**<br>WordPress プラグイン Asgaros Forum 3.6.3 未満 | クロスサイトリクエストフォージェリ(CSRF)の脆弱性があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられるおそれがあります。3.6.3 以降に更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-159679 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159679.json) |
 | 12/28 03:33 | **CVE-2026-152575**<br>WordPress プラグイン GiveWP 4.21.1.1 未満 | クロスサイトリクエストフォージェリ(CSRF)の脆弱性があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行させられるおそれがあります。4.21.1.1 以降に更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-152575 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152575.json) |
