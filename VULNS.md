@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 12:32(日本時間)
-- 登録: 15754 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 13:32(日本時間)
+- 登録: 15756 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 13:32 | **CVE-2026-160145**<br>doramart DoraCMS 1.1.1 以前 | ユーザー情報の更新処理(routes/users.js)に認可の不備があり、uidの値を操作した遠隔の第三者に権限確認を回避されるおそれがあります。攻撃手法が公開済みで、CVEレコードに修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160145 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160145.json) |
+| 12/27 13:32 | **CVE-2026-159221**<br>DBMail 3.5.7 未満 | 平文パスワードをSQL認証で使い、CRAM-MD5認証を許可している構成のIMAPサーバーで、未認証の第三者に空の応答を送るだけで任意の有効なアカウントへログインされるおそれがあります。3.5.7へ更新し、すぐに更新できない場合はCRAM-MD5を無効にしてください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-159221 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159221.json) |
 | 12/27 12:32 | **CVE-2026-160452**<br>Yunion Cloudpods 4.1.0-rc.4 以前 | イメージ取り込み時の検査がVMDKやqcow2の外部ファイル参照を見落とすため、認証済みのプロジェクト利用者にノード上の任意のファイルを読み取られるおそれがあります。開発元の修正状況を確認し、当面はイメージを登録できる利用者を限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160452 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160452.json) |
 | 12/27 12:32 | **CVE-2026-160449**<br>Portabase 1.38.0以上 1.39.3未満 | 旧形式の暗号化バックアップの復元処理に認可の不備があり、組織のマネージャーにマスターキーを取得され、全組織のデータベースのパスワードなどを復号されるおそれがあります。1.39.3へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-160449 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160449.json) |
 | 12/27 12:32 | **CVE-2026-160446**<br>L-Shop 1.0.0-beta2 | 決済サービスRobokassaの検証用パスワードが既定で空のため、未認証の攻撃者に決済完了通知を偽造され、支払いなしで購入済みにされるおそれがあります。CVEレコードに修正版の記載はないため、検証用パスワードに推測されにくい値を設定し、開発元の情報を確認してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160446 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160446.json) |
