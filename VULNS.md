@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/27 15:32(日本時間)
-- 登録: 15764 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/27 16:32(日本時間)
+- 登録: 15770 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/27 16:32 | **CVE-2026-160155**<br>GACWR OpenUBA 0.0.2-r1 | 認証処理(core/auth.py)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160155 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160155.json) |
+| 12/27 16:32 | **CVE-2026-160154**<br>stick-i scblogs 0.3.0-beta / 0.4.0-beta-last-jdk8 | JWT認証の設定(public-security.yaml)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160154 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160154.json) |
+| 12/27 16:32 | **CVE-2026-160153**<br>gothinkster spring-boot-realworld-example-app(コミット ee17e31 以前) | 設定ファイル(application.properties)に固定の暗号鍵が含まれる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで開発者の対応は確認できないため、流用している場合は鍵を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160153 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160153.json) |
+| 12/27 16:32 | **CVE-2026-160152**<br>lsgwr spring-boot-online-exam 0.9 以前 | バックエンドのJWT認証(JwtUtils.java)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで開発者の対応は確認できないため、鍵を独自の値に変更するか、外部への公開を避けてください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160152 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160152.json) |
+| 12/27 16:32 | **CVE-2026-159412**<br>WordPress プラグイン Sell Downloads 1.2.9 未満 | 反射型クロスサイトスクリプティングの問題があり、細工されたリンクなどを開いた利用者のブラウザで不正なスクリプトが実行されるおそれがあります。1.2.9 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159412 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159412.json) |
+| 12/27 16:32 | **CVE-2026-159407**<br>WordPress プラグイン B2BKing 5.2.90 未満 | 反射型クロスサイトスクリプティングの問題があり、細工されたリンクなどを開いた利用者のブラウザで不正なスクリプトが実行されるおそれがあります。5.2.90 以降に更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159407 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159407.json) |
 | 12/27 15:32 | **CVE-2026-55818**<br>MinIO AIStor RELEASE.2026-02-02T23-40-11Z 以降 RELEASE.2026-05-28T20-50-32Z 未満 | S3 Tables のテーブル・ビュー一覧処理で pageSize の値の範囲が確認されず、一覧権限を持つ利用者の1回のリクエストで大量のメモリ確保が発生し、サーバーを停止させられるおそれがあります。RELEASE.2026-05-28T20-50-32Z 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-55818 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55818.json) |
 | 12/27 15:32 | **CVE-2026-160151**<br>jimmy201602 WebTerminal 0.9.6.1 以前 | JWT認証の設定(webterminal/settings.py)に固定の暗号鍵が使われる問題があり、遠隔から悪用されるおそれがあります。攻撃手法が公開済みで、旧Python/Django版は今後保守されないため、鍵を独自の値に変更するか、利用の停止・移行を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160151 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160151.json) |
 | 12/27 14:33 | **CVE-2026-55813**<br>MinIO AIStor RELEASE.2022-10-02T19-29-29Z 以降 RELEASE.2026-08-07T18-34-35Z 未満 | s3:ExistingObjectTag 条件の判定に、保存済みのタグではなくリクエストヘッダーの値が使われる場合があり、タグを偽装した利用者に本来読めないオブジェクトのデータやメタデータを読み取られるおそれがあります。RELEASE.2026-08-07T18-34-35Z 以降に更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-55813 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55813.json) |
