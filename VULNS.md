@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 05:32(日本時間)
-- 登録: 15842 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 06:32(日本時間)
+- 登録: 15844 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 06:32 | **CVE-2026-160314**<br>SourceCodester Internet Cafe Management System 1.0 | ログイン画面(app/login.php)で初期設定の認証情報がそのまま使えるため、遠隔の第三者に管理機能へログインされるおそれがあります。攻撃手法が公開済みのため、初期のユーザー名とパスワードを変更し、外部からのアクセスを制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160314 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160314.json) |
+| 12/28 06:32 | **CVE-2026-160310**<br>Easypanel 2.32.0 以前 | ソースコードのアップロード API(/api/upload-code)の serviceName 引数にパストラバーサルがあり、低い権限でログインできる遠隔の第三者に想定外の場所のファイルを操作され、サーバーに重大な影響が及ぶおそれがあります。攻撃手法が公開済みで、開発者からの回答や修正版は確認できないため、管理画面の公開範囲を絞り、低権限の利用者アカウントを見直してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160310 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160310.json) |
 | 12/28 05:32 | **CVE-2026-160591**<br>Vim 9.2.1608 未満 | モードラインやサンドボックス内から端末のキーコードを設定できてしまい、細工されたファイルを開くだけで意図しないキー入力が発生し、コマンドを実行されるおそれがあります。9.2.1608 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-160591 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160591.json) |
 | 12/28 05:32 | **CVE-2026-160309**<br>Easypanel 2.32.0 以前 | サービスログ機能(/ws/serviceLogs)の composeInternalService 引数に OS コマンドインジェクションがあり、低い権限でログインできる遠隔の第三者に任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みです。開発者からの回答や修正版は確認できないため、管理画面の公開範囲を絞り、低権限の利用者アカウントを見直してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160309 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160309.json) |
 | 12/28 05:32 | **CVE-2026-160308**<br>Easypanel 2.32.0 以前 | tRPC エンドポイントの projects.getDockerContainers に権限チェックの欠如があり、低い権限でログインできる遠隔の第三者に本来許可されない操作をされ、システムを侵害されるおそれがあります。攻撃手法が公開済みです。開発者からの回答や修正版は確認できないため、管理画面の公開範囲を絞り、低権限の利用者アカウントを見直してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160308 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160308.json) |
