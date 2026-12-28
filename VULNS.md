@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 22:32(日本時間)
-- 登録: 15934 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 23:32(日本時間)
+- 登録: 15941 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 23:32 | **CVE-2026-42415**<br>WordPress プラグイン Porto Theme - Functionality 3.10.5 以前 | ブラインド SQL インジェクションがあり、ログインしていない第三者にデータベースの情報を読み取られるおそれがあります。3.10.5 より新しい修正版の有無を提供元で確認して更新し、更新できない場合はプラグインの無効化を検討してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-42415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42415.json) |
+| 12/28 23:32 | **CVE-2026-160819**<br>XWiki Platform 5.4〜16.10.18 未満、17.0.0-rc-1〜17.10.9 未満、18.0.0-rc-1〜18.4.0-rc-1 未満 | Wiki 作成ページ(WikiManager.CreateWiki)の URL パラメータの処理に不備があり、既定の設定ではログインしていない第三者にもサーバー上で任意のコードを実行されるおそれがあります。16.10.18、17.10.9、18.4.0-rc-1 以降へ更新し、すぐに更新できず Wiki の新規作成が不要な場合は該当ページの削除を検討してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160819 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160819.json) |
+| 12/28 23:32 | **CVE-2026-160766**<br>XWiki Platform の Extension Repository Server 16.10.18 未満、17.0.0-rc-1〜17.10.8 未満、18.0.0-rc-1〜18.3.0 未満(手動で導入した環境のみ) | 拡張機能のダウンロード用 REST エンドポイントに SSRF と XXE の問題があり、ログインしていない第三者に設定ファイルなどを読み取られたり、内部ネットワークへ接続されたりするおそれがあります。16.10.18、17.10.8、18.3.0 以降へ更新するか、不要であれば該当アプリケーションを削除してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-160766 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160766.json) |
+| 12/28 23:32 | **CVE-2026-157948**<br>Joomla 拡張 TZ Portfolio 4.0.0〜5.0.1 | 日付ビューのパラメータ処理に SQL インジェクションがあり、ログインしていない第三者に任意の SQL を実行され、データの漏えいや改ざんにつながるおそれがあります。5.1.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157948 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157948.json) |
+| 12/28 23:32 | **CVE-2026-157926**<br>Joomla 拡張 TZ Portfolio+ 1.0.0〜2.7.5 | アドオンとテンプレートの導入時の権限確認が不十分で、スーパーユーザーではない管理画面の利用者にパッケージを導入され、サイト上で任意のコードを実行されるおそれがあります。2.7.6 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-157926 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157926.json) |
+| 12/28 23:32 | **CVE-2026-157923**<br>Joomla 拡張 TZ Portfolio+ 1.0.0〜2.7.5 | 日付ビューのパラメータ処理に SQL インジェクションがあり、ログインしていない第三者に任意の SQL を実行され、データの漏えいや改ざんにつながるおそれがあります。2.7.6 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157923 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157923.json) |
+| 12/28 23:32 | **CVE-2026-155828**<br>ProxMenux Monitor 1.2.9〜1.3.1 未満 | Borg バックアップ先の設定に OS コマンドインジェクションがあり、バックアップ管理権限を持つ利用者に Proxmox VE ホスト上で root 権限のコマンドを実行されるおそれがあります。1.3.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-155828 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155828.json) |
 | 12/28 22:32 | **CVE-2026-19242**<br>Vadi Kurumsal Bilgi Sistemleri Digismart 4.4.1 以降(2026-12-28 時点の版まで) | モバイルアプリに認証情報が埋め込まれており、アプリを解析した第三者に読み取られ、情報の漏えいや改ざんに悪用されるおそれがあります。ベンダーからの応答がなく修正版は確認できていないため、利用の見直しや提供元への確認を検討してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-19242 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19242.json) |
 | 12/28 22:32 | **CVE-2026-158965**<br>Joomla 拡張 Quantum Manager 1.0.0〜3.3.2 | ファイル管理操作に CSRF 対策がなく、ログイン中の管理者が細工されたサイトを開くと、ファイルやフォルダーを削除・改名・移動されるおそれがあります。3.3.3 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-158965 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158965.json) |
 | 12/28 22:32 | **CVE-2026-158931**<br>Joomla 拡張 ContentBuilder NG 6.1.8〜6.1.22.5 | ストレージIDを直接指定した要求に対する権限確認がなく、ログインしていない第三者にストレージ内の全レコードを読み取られるおそれがあります。安定版の修正はまだなく、修正は 6.1.23 のプレリリース版に含まれるため、提供までは拡張機能の無効化などを検討してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-158931 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158931.json) |
