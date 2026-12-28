@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 08:32(日本時間)
-- 登録: 15863 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 09:33(日本時間)
+- 登録: 15865 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 09:33 | **CVE-2026-160465**<br>GL.iNet AR150 / S1300 / SF1200 / USB150(ファームウェア 3.216 / 3.218) | ルーターの DNS 設定機能に OS コマンドインジェクションがあり、高い権限でログインできる第三者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みで、CVE レコードに修正版の記載はありません。管理画面を外部に公開せず、管理者パスワードを強固にし、ベンダーの更新情報を確認してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160465 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160465.json) |
+| 12/28 09:33 | **CVE-2026-160464**<br>GL.iNet AR150 / S1300 / SF1200 / USB150(ファームウェア 3.216 / 3.218) | ルーターの Ping / Traceroute 診断機能に OS コマンドインジェクションがあり、低権限でログインできる第三者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みで、CVE レコードに修正版の記載はありません。管理画面を外部に公開せず、ベンダーの更新情報を確認してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160464 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160464.json) |
 | 12/28 08:32 | **CVE-2026-55800**<br>MinIO AIStor RELEASE.2026-05-28T20-50-32Z 未満 | 複製状態を示すヘッダー付きの書き込みで権限確認が不足しており、書き込み権限だけを持つログイン利用者が、複製対象からの除外や既定のオブジェクトロック保持の回避をするおそれがあります。RELEASE.2026-05-28T20-50-32Z 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-55800 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55800.json) |
 | 12/28 08:32 | **CVE-2026-160639**<br>Radar(skyhook-io)1.4.4 以上 1.21.5 未満 | Cluster API の kubeconfig に含まれる外部コマンド設定を検証せずに使うため、Secret を編集できる利用者が細工すると、運用者が接続操作をした際に運用者の端末で任意のコマンドを実行され、認証情報を盗まれるおそれがあります。1.21.5 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160639 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160639.json) |
 | 12/28 08:32 | **CVE-2026-160636**<br>BorgBackup Server(marcpope/borgbackupserver)2.102.5 未満 | 追記専用の保護が削除要求を防げず、バックアップ対象の端末を乗っ取った攻撃者に、バックアップを復元できない形で削除されるおそれがあります。2.102.5 以降へ更新し、復元できるかも確認してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-160636 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160636.json) |
