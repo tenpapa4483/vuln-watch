@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 17:32(日本時間)
-- 登録: 15927 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 18:32(日本時間)
+- 登録: 15929 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 18:32 | **CVE-2026-152831**<br>Wireshark 5.0.0、4.6.0〜4.6.10 | 「オブジェクトのエクスポート」画面のプレビュー機能に不備があり、細工されたファイルを開いて操作すると、利用者の端末で任意のコードを実行されるおそれがあります。5.0.1 または 4.6.11 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152831.json) |
+| 12/28 18:32 | **CVE-2025-39473**<br>WordPress プラグイン Seofy Core 1.6.8 以前 | ファイルパスの検証に不備があり、認証なしのリモートの攻撃者にサーバー内の PHP ファイルを読み込ませられ、情報漏えいやコード実行につながるおそれがあります。1.6.11 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2025-39473 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/39xxx/CVE-2025-39473.json) |
 | 12/28 16:33 | **CVE-2026-160603**<br>Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062 | dms コンポーネントに OS コマンドインジェクションの不備があり、認証なしのリモートの攻撃者に機器上で任意のコマンドを実行されるおそれがあります。開発元から応答がなく修正版は確認できないため、機器をインターネットに直接公開せず、信頼できる接続元だけに制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160603 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160603.json) |
 | 12/28 16:33 | **CVE-2026-106610**<br>WordPress プラグイン miniOrange OTP Verification 5.5.7 以前 | 権限の割り当てに不備があり、認証なしのリモートの攻撃者に権限を昇格され、サイトを乗っ取られるおそれがあります。5.5.8 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-106610 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/106xxx/CVE-2026-106610.json) |
 | 12/28 15:32 | **CVE-2026-160600**<br>OpenBMB ChatDev 0.1.0 | ローカルツール登録 API(create_local_tool)にコードインジェクションの不備があり、リモートの攻撃者にサーバー上で任意のコードを実行されるおそれがあります。実証コードが公開済みで修正版は確認できないため、API を外部に公開せず、信頼できる接続元だけに制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160600 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160600.json) |
