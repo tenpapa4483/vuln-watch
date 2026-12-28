@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 11:33(日本時間)
-- 登録: 15907 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 12:32(日本時間)
+- 登録: 15908 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 12:32 | **CVE-2026-160687**<br>Geode Server(geode-sdk/server)0.1.0 以上 0.61.4 未満 | GitHub ログインの確認用エンドポイントで回数制限が正しく働かず、認証なしの攻撃者に GitHub 側の利用上限を使い切られ、全ユーザーが最長1時間ログインできなくなるおそれがあります。0.61.4 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160687 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160687.json) |
 | 12/28 11:33 | **CVE-2026-160684**<br>Magic(polterguy / Magic Cloud)24.5.19 未満 | [yield] 処理が自己参照の式で無限ループに陥り、認証なしの攻撃者に CPU とメモリを使い切られるおそれがあります。24.5.19 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160684 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160684.json) |
 | 12/28 11:33 | **CVE-2026-160682**<br>Magic(polterguy / Magic Cloud)24.5.19 未満 | JSON の要求本文を認証前に上限なく解析するため、認証なしの攻撃者に巨大な配列を送られ、メモリ枯渇で利用不能になるおそれがあります。24.5.19 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160682 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160682.json) |
 | 12/28 11:33 | **CVE-2026-160681**<br>Magic(polterguy / Magic Cloud)24.5.19 未満 | 子孫要素をたどる式を重ねると計算量が指数的に増え、認証なしの攻撃者にサーバーを応答不能にされるおそれがあります。24.5.19 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-160681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160681.json) |
