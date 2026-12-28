@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 13:33(日本時間)
-- 登録: 15918 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 14:32(日本時間)
+- 登録: 15924 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 14:32 | **CVE-2026-160697**<br>LeedRSS Leed 1.16.1 未満 | プラグイン導入機能に認証の確認がなく、リモートの第三者が任意のアーカイブを導入させて、ログインなしでサーバー上のコードを実行できるおそれがあります。1.16.1 以降(1.16.2 以降を推奨)へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160697 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160697.json) |
+| 12/28 14:32 | **CVE-2026-160696**<br>MaxKB 2.6.0 以上 2.10.11-lts 未満 | 権限確認の不備により、同じワークスペースの低権限の利用者が、他人の非公開アプリのトリガー設定を閲覧し、Webhook の認証トークンやワークフロー定義を取得できるおそれがあります。2.10.11-lts 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-160696 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160696.json) |
+| 12/28 14:32 | **CVE-2026-160695**<br>BloopAI Vibe Kanban(npm パッケージ vibe-kanban)0.1.47 未満 | ローカル API サーバーに認証がなく、起動中に悪意あるウェブページを開くと、DNS リバインディングを通じて情報の読み取り、設定の変更、端末でのコマンド実行をされるおそれがあります。0.1.47 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-160695 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160695.json) |
+| 12/28 14:32 | **CVE-2026-157206**<br>thinkm MiAPS Hybrid(MiAPS Enterprise Server 5.0.0 以上 5.1.0 未満) | パストラバーサルと SQL インジェクションの不具合により、サーバー上のファイルやデータベースの情報に不正にアクセスされるおそれがあります。MiAPS Enterprise Server 5.1.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-157206 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157206.json) |
+| 12/28 14:32 | **CVE-2026-157205**<br>thinkm MiAPS Hybrid(MiAPS Enterprise Server 5.0.0 以上 5.1.0 未満) | ディレクトリの一覧が外部から見える状態になっており、サーバー内のファイル構成などの情報が漏れるおそれがあります。MiAPS Enterprise Server 5.1.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-157205 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157205.json) |
+| 12/28 14:32 | **CVE-2026-157204**<br>jiransecurity OfficeHARD VEX 3.0.06-18〜3.0.06-36 | 改変されない前提で扱われているデータの検証不備により、HTTP Cookie を閲覧・改変されて認証を回避されるおそれがあります。修正版は CVE 情報に記載がないため、開発元に確認してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-157204 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157204.json) |
 | 12/28 13:33 | **CVE-2026-86559**<br>ZTE CPE SCP(ZXSCP)ZTELIFE-SCP-V4.25.11.01 以前 | 認証のないインターフェースがあり、攻撃者が特定のカメラ機種になりすましてシステムへアクセスするおそれがあります。ZTE の公式情報で修正版を確認し、適用までは外部からの接続を制限してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-86559 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86559.json) |
 | 12/28 13:33 | **CVE-2026-160694**<br>ITfoxtec.Identity.Saml2(MvcCore / Mvc 含む)4.23.1 未満 | SAML の HTTP-Redirect で署名を検証する対象と実際に処理する対象がずれるため、正規の署名付きメッセージを入手した攻撃者に偽の応答を通され、任意のユーザーとしてログインされるおそれがあります。4.23.1 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160694 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160694.json) |
 | 12/28 13:33 | **CVE-2026-160692**<br>Geode Server(geode-sdk/server)0.1.0 以上 0.61.3 未満 | GitHub ログインの試行を IP アドレスだけで区別しているため、同じグローバル IP を共有する攻撃者などに、被害者のログインセッションを横取りされるおそれがあります。0.61.3 以降へ更新してください。 | 8.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-160692 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160692.json) |
