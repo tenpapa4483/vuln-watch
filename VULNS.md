@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/28 21:32(日本時間)
-- 登録: 15930 件 / 悪用確認あり: 265 件
+- 最終チェック: 12/28 22:32(日本時間)
+- 登録: 15934 件 / 悪用確認あり: 265 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/28 22:32 | **CVE-2026-19242**<br>Vadi Kurumsal Bilgi Sistemleri Digismart 4.4.1 以降(2026-12-28 時点の版まで) | モバイルアプリに認証情報が埋め込まれており、アプリを解析した第三者に読み取られ、情報の漏えいや改ざんに悪用されるおそれがあります。ベンダーからの応答がなく修正版は確認できていないため、利用の見直しや提供元への確認を検討してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-19242 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/19xxx/CVE-2026-19242.json) |
+| 12/28 22:32 | **CVE-2026-158965**<br>Joomla 拡張 Quantum Manager 1.0.0〜3.3.2 | ファイル管理操作に CSRF 対策がなく、ログイン中の管理者が細工されたサイトを開くと、ファイルやフォルダーを削除・改名・移動されるおそれがあります。3.3.3 以降へ更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-158965 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158965.json) |
+| 12/28 22:32 | **CVE-2026-158931**<br>Joomla 拡張 ContentBuilder NG 6.1.8〜6.1.22.5 | ストレージIDを直接指定した要求に対する権限確認がなく、ログインしていない第三者にストレージ内の全レコードを読み取られるおそれがあります。安定版の修正はまだなく、修正は 6.1.23 のプレリリース版に含まれるため、提供までは拡張機能の無効化などを検討してください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-158931 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158931.json) |
+| 12/28 22:32 | **CVE-2026-158930**<br>Joomla 拡張 ContentBuilder NG 6.1.3〜6.1.22.5 | XLSX エクスポート機能に権限確認がなく、ログインしていない第三者に公開ビューの全レコードをダウンロードされるおそれがあります。安定版の修正はまだなく、修正は 6.1.23 のプレリリース版に含まれるため、提供までは拡張機能の無効化などを検討してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-158930 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158930.json) |
 | 12/28 20:32 | **CVE-2026-149663**<br>Wing FTP Server 8.2.7 未満 | Web パネルのセッションファイルの扱いに不備があり、サーバー上の一般権限アカウントを持つ攻撃者がコマンドを仕込み、利用者や管理者がパネルを再読み込みした際に root 権限で実行されるおそれがあります。8.2.7 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-149663 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149663.json) |
 | 12/28 18:32 | **CVE-2026-152831**<br>Wireshark 5.0.0、4.6.0〜4.6.10 | 「オブジェクトのエクスポート」画面のプレビュー機能に不備があり、細工されたファイルを開いて操作すると、利用者の端末で任意のコードを実行されるおそれがあります。5.0.1 または 4.6.11 以降へ更新してください。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152831.json) |
 | 12/28 18:32 | **CVE-2025-39473**<br>WordPress プラグイン Seofy Core 1.6.8 以前 | ファイルパスの検証に不備があり、認証なしのリモートの攻撃者にサーバー内の PHP ファイルを読み込ませられ、情報漏えいやコード実行につながるおそれがあります。1.6.11 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2025-39473 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/39xxx/CVE-2025-39473.json) |
