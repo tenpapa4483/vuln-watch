@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/29 17:33(日本時間)
-- 登録: 16122 件 / 悪用確認あり: 277 件
+- 最終チェック: 12/29 18:32(日本時間)
+- 登録: 16126 件 / 悪用確認あり: 277 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/29 18:32 | **CVE-2026-161469**<br>HAMASTAR Technology MeetingHub 2.1 | 暗号鍵がプログラムに固定で埋め込まれており、認証なしの遠隔の攻撃者がシステムの API を通じて利用者名や平文パスワードを取得できるおそれがあります。2.2 以降へ更新し、利用者のパスワード変更も検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-161469 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161469.json) |
+| 12/29 18:32 | **CVE-2026-161468**<br>HAMASTAR Technology MeetingHub 2.1 | SQL インジェクションの問題があり、認証なしの遠隔の攻撃者にデータベースの内容を読み取られるおそれがあります。2.2 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-161468 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161468.json) |
+| 12/29 18:32 | **CVE-2026-161467**<br>HAMASTAR Technology MeetingHub 2.1 | システム設定ファイルに認証なしで直接アクセスでき、平文の管理者認証情報を遠隔から取得されるおそれがあります。2.2 以降へ更新し、管理者パスワードの変更も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-161467 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161467.json) |
+| 12/29 18:32 | **CVE-2026-158640**<br>psycopg2 2.4.1 以上 2.9.13 以下(CVE記録の記載) | PostgreSQL 用 Python ドライバの bytea 値の解析処理に、ヒープ領域外へ1バイト書き込む問題があります。悪意のある、または乗っ取られたデータベースに接続して細工された応答を受け取ると、メモリ破壊が起きるおそれがあります。変更履歴では 2.9.13 に不正な bytea 入力の修正が記載されていますが、CVE記録では 2.9.13 も影響範囲のため、最新版へ更新したうえで開発元の情報を確認し、信頼できないデータベースへの接続を避けてください。 | 8.8 (高)<br>v4.0 | 確認されていない | [CVE-2026-158640 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158640.json)<br>[psycopg2 変更履歴 (NEWS)](https://raw.githubusercontent.com/psycopg/psycopg2/master/NEWS) |
 | 12/29 17:33 | **CVE-2026-159840**<br>12 Step Meeting List(WordPressプラグイン)3.19.23 未満 | SQL インジェクションの問題があり、低い権限でログインできる攻撃者に、データベース内の情報を読み取られるおそれがあります。3.19.23 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159840 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159840.json) |
 | 12/29 17:33 | **CVE-2026-159411**<br>WP User Manager(WordPressプラグイン)2.10.14 未満 | クロスサイトリクエストフォージェリ(CSRF)の問題があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行され、サイトの情報や設定に大きな影響が及ぶおそれがあります。2.10.14 以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-159411 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159411.json) |
 | 12/29 14:32 | **CVE-2026-161409**<br>Koillection 1.8.6 以上 1.9.0 未満 | ブラウザ方式のスクレイパーがリダイレクト先を十分に検証しないため、ログイン済みの利用者がサーバー経由で内部の HTTP サービスやクラウドのメタデータを読み取れるおそれがあります(SSRF)。1.9.0 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-161409 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161409.json) |
