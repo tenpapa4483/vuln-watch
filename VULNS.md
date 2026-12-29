@@ -2,12 +2,18 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/29 23:33(日本時間)
-- 登録: 16181 件 / 悪用確認あり: 277 件
+- 最終チェック: 12/30 00:32(日本時間)
+- 登録: 16187 件 / 悪用確認あり: 277 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 00:32 | **CVE-2026-23489**<br>GLPI プラグイン Fields 1.23.3 未満 | ドロップダウンを作成できる権限を持つ利用者に、サーバー上で任意の PHP コードを実行されるおそれがあります。1.23.3 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-23489 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/23xxx/CVE-2026-23489.json) |
+| 12/30 00:32 | **CVE-2026-22855**<br>FreeRDP 3.20.1 未満 | スマートカードの属性設定処理で長さの検証が不十分なため、ヒープ領域外のメモリを読み取るおそれがあります。3.20.1 以降へ更新してください。CVSS は Red Hat による評価で、GitHub の評価は 5.6(v4.0)です。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-22855 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/22xxx/CVE-2026-22855.json) |
+| 12/30 00:32 | **CVE-2026-160368**<br>JoomVideos(Joomla 拡張、joomboost.com)1.0.0〜6.1.7 | 一覧の並べ替え列の検証がなく、任意の SQL を実行されてデータベースの情報を読み取られたり改ざんされたりするおそれがあります。6.1.8 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160368 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160368.json) |
+| 12/30 00:32 | **CVE-2026-158426**<br>Dist::AutomationPolicy(Perl モジュール)0.2.3 未満 | ポリシーファイル内の filename キーで保存先を指定できるため、信頼できないポリシーを読み込んで保存すると、プロジェクト外のファイルを作成または上書きされるおそれがあります。0.2.3 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-158426 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158426.json) |
+| 12/30 00:32 | **CVE-2026-156697**<br>RO Single Sign On(Joomla 拡張、rolandd.com)1.0.0〜2.3.1 | 管理者の認証情報を入手した攻撃者に、多要素認証を経ずに Joomla の管理画面を開かれるおそれがあります。CVE 情報に修正版の記載がないため、開発元の情報を確認し、2.3.1 より新しい版があれば更新してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-156697 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156697.json) |
+| 12/30 00:32 | **CVE-2026-129497**<br>Lemonldap::NG::Portal 2.0.0〜2.16.11 未満、2.17.0〜2.21.7 未満、2.22.0〜2.24.0 未満 | 認可リクエストに confirm パラメータを付けることで、連携先サービスが OpenID Connect などの同意画面を省略し、利用者が与えていない同意を得られるおそれがあります。影響は利用者の同意に依存する構成に限られます。2.16.11、2.21.7、2.24.0 以降へ更新してください。 | 9.6 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-129497 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129497.json) |
 | 12/29 23:33 | **CVE-2026-92815**<br>changedetection.io 0.60.1 未満 | ブラウザー操作機能の移動先 URL の検証がなく、認証なしの第三者に内部ネットワークのアドレスへアクセスされ、応答を取得されるおそれがあります(SSRF)。0.60.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-92815 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92815.json) |
 | 12/29 23:33 | **CVE-2026-161909**<br>XWiki Blog Application 6.2-milestone-2 以降、9.15.11 未満 | ブログのタイトルが高い権限のコードとして評価されるため、ページを 1 つでも編集できる登録利用者に、任意のコードを実行されるおそれがあります。この拡張を導入している場合は 9.15.11 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-161909 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161909.json) |
 | 12/29 23:33 | **CVE-2026-161908**<br>XWiki Platform 13.2-rc-1 以降、16.10.18 / 17.10.9 / 18.4.0 未満 | 通知機能の画面で文書名のエスケープに不備があり、アカウントを持たない第三者に任意のコードを実行され、システム全体を侵害されるおそれがあります。16.10.18、17.10.9、18.4.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-161908 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161908.json) |
