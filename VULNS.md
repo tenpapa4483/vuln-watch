@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/29 19:32(日本時間)
-- 登録: 16128 件 / 悪用確認あり: 277 件
+- 最終チェック: 12/29 20:32(日本時間)
+- 登録: 16132 件 / 悪用確認あり: 277 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/29 20:32 | **CVE-2026-161577**<br>XWiki Platform 3.1-milestone-1 以降(16.10.18 未満、17.10.9 未満の 17 系、18.4.0 未満の 18 系) | 編集権限だけを持つユーザーが、特権ユーザー作成のページに細工した SSX / JSX オブジェクトを追加することで、遠隔から任意のコードを実行できるおそれがあります。確実な回避策はないため、16.10.18、17.10.9、18.4.0 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-161577 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161577.json) |
+| 12/29 20:32 | **CVE-2026-161496**<br>XWiki Blog Application 9.4 以上 9.15.10 未満 | 編集権限を持つ攻撃者がページ名にコードを含むブログ記事を作成し、管理者が移行用ページ(Blog.BlogPostsMigration)を開くと、サーバー上で任意のコードが実行されるおそれがあります。9.15.10 以降へ更新するか、該当ページに修正パッチを手動で適用してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-161496 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161496.json) |
+| 12/29 20:32 | **CVE-2026-161494**<br>XWiki OpenID Connect 拡張 2.13.0 以上 2.26.0 未満(トークン認証を有効にしている場合) | アクセストークンが作成者に正しく紐付けられておらず、トークンを作成できる一般ユーザーが superadmin として認証され、サーバー上で任意のコードを実行できるおそれがあります。更新以外の回避策はないため、2.26.0 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-161494 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161494.json) |
+| 12/29 20:32 | **CVE-2026-139821**<br>PKP Open Journal Systems (OJS) / Open Monograph Press (OMP) / Open Preprint Systems (OPS) 3.3.0-24 未満、3.4.0-12 未満、3.5.0-6 未満 | 査読者の新規作成機能が指定されたグループの役割を検証しないため、編集者権限を持つ攻撃者がサイト管理者権限のアカウントを作成できるおそれがあります。3.3.0-24、3.4.0-12、3.5.0-6 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-139821 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139821.json) |
 | 12/29 19:32 | **CVE-2026-161483**<br>XWiki Platform 2.6-rc-1 以降(16.10.18 未満、17.10.10 未満の 17 系、18.4.2 未満の 18 系) | 編集権限を持つ攻撃者がページに仕込んだスクリプトマクロが、細工された URL を開いた管理者などの権限で実行され、遠隔からのコード実行につながるおそれがあります。コメント内の画像リンク経由でも誘発されます。更新以外の回避策はないため、16.10.18、17.10.10、18.4.2、18.5.0-rc-1 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-161483 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161483.json) |
 | 12/29 19:32 | **CVE-2026-159708**<br>ContentBuilder NG extension for Joomla (vcmb.fr) 6.1.10〜6.1.22.5 | 一覧・統計ビューの表示処理で権限確認が抜けており、認証なしの第三者に非公開ビューのレコードを閲覧されるおそれがあります。6.1.23 へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-159708 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159708.json) |
 | 12/29 18:32 | **CVE-2026-161469**<br>HAMASTAR Technology MeetingHub 2.1 | 暗号鍵がプログラムに固定で埋め込まれており、認証なしの遠隔の攻撃者がシステムの API を通じて利用者名や平文パスワードを取得できるおそれがあります。2.2 以降へ更新し、利用者のパスワード変更も検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-161469 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161469.json) |
