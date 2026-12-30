@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 17:33(日本時間)
-- 登録: 16551 件 / 悪用確認あり: 289 件
+- 最終チェック: 12/30 18:33(日本時間)
+- 登録: 16560 件 / 悪用確認あり: 289 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 18:33 | **CVE-2026-162394**<br>keylime(Red Hat Enterprise Linux 9 / 10) | registrar の再登録処理の認証不備により、エージェントの UUID を知る未認証の攻撃者に連絡先や TLS 証明書を書き換えられ、以後の登録処理を攻撃者の接続先へ誘導されるおそれがあります。公開時点で緩和策は示されていないため、Red Hat の更新情報を確認し、registrar の登録用ポートへの接続元を制限することを検討してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-162394 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162394.json) |
+| 12/30 18:33 | **CVE-2026-162085**<br>JeecgBoot 3.9.6 以前(JimuReport コンポーネント) | JimuReport の imageUrl / dbDriver 引数の処理に認証不備があり、遠隔の未認証の攻撃者に悪用されるおそれがあります。攻撃コードが公開されています。CVE 情報に修正版の記載はないため、開発元の更新情報を確認し、外部からのアクセスを制限することを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162085 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162085.json) |
+| 12/30 18:33 | **CVE-2026-159748**<br>Locatoraid Store Locator(WordPress プラグイン)3.9.77 以前 | 未認証の攻撃者に SQL インジェクションを通じてデータベースの情報を読み取られるおそれがあります。3.9.78 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159748 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159748.json) |
+| 12/30 18:33 | **CVE-2026-159725**<br>Groundhogg(WordPress プラグイン)4.14.3 以前 | 未認証の攻撃者に SQL インジェクションを通じてデータベースの情報を読み取られるおそれがあります。4.14.4 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159725.json) |
+| 12/30 18:33 | **CVE-2026-159678**<br>Podlove Podcast Publisher(WordPress プラグイン)4.5.10 以前 | 未認証の攻撃者に SQL インジェクションを通じてデータベースの情報を読み取られるおそれがあります。4.5.11 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159678 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159678.json) |
+| 12/30 18:33 | **CVE-2026-159389**<br>ShortPixel Image Optimizer(WordPress プラグイン)6.6.3 以前 | 低権限でログインした攻撃者に、コードインジェクションを通じてサーバー上で任意のコードを実行されるおそれがあります。6.6.4 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159389 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159389.json) |
+| 12/30 18:33 | **CVE-2026-159305**<br>JobBoardWP(WordPress プラグイン)1.3.7 以前 | 未認証の攻撃者に SQL インジェクションを通じてデータベースの情報を読み取られるおそれがあります。1.3.8 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159305 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159305.json) |
+| 12/30 18:33 | **CVE-2026-158972**<br>WordLift(WordPress プラグイン)3.54.20 以前 | 権限の割り当ての不備により、未認証の攻撃者に権限を昇格されるおそれがあります。3.54.21 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-158972 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158972.json) |
+| 12/30 18:33 | **CVE-2026-158502**<br>PeproDev Ultimate Invoice(WordPress プラグイン)3.2.56 以前 | 信頼できないデータのデシリアライズにより、未認証の攻撃者に PHP オブジェクトを注入され、サイトに深刻な影響が及ぶおそれがあります。3.2.57 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-158502 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158502.json) |
 | 12/30 17:33 | **CVE-2026-162381**<br>libqb(Red Hat Enterprise Linux 8 / 9 / 10) | プロセス間通信用ディレクトリの所有権の扱いに不備があり、ローカルの攻撃者に任意のファイルの所有権を奪われ、権限昇格につながるおそれがあります。Red Hat の情報を確認し、修正パッケージが提供され次第適用してください。 | 8.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-162381 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162381.json) |
 | 12/30 17:33 | **CVE-2026-162369**<br>Mage AI 全バージョン | バージョン管理 API の権限確認が機能せず、ログイン済みであれば役割に関係なく OS コマンドを実行されるおそれがあります。修正版は CVE 公開時点で提供されていないため、利用者と接続元を制限してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-162369 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162369.json) |
 | 12/30 17:33 | **CVE-2026-162368**<br>Mage AI 全バージョン(プラットフォームモード有効時) | パスの二重デコードにより、ログイン済みの攻撃者にプロジェクト外のファイルを読み書きされるおそれがあります。修正版は CVE 公開時点で提供されていないため、利用者と接続元を制限してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162368 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162368.json) |
