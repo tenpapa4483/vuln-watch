@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 08:33(日本時間)
-- 登録: 16499 件 / 悪用確認あり: 286 件
+- 最終チェック: 12/30 09:32(日本時間)
+- 登録: 16501 件 / 悪用確認あり: 286 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 09:32 | **CVE-2026-161581**<br>Mercury B360G 1.0.5 Build 20241220 Rel.16619 | Web 管理機能のパスワード設定処理に認可不備があり、未認証の攻撃者に遠隔から機器を操作されるおそれがあります。ベンダーからの応答がなく修正版は確認できていないため、管理画面を外部に公開せず、信頼できるネットワークからのアクセスに限定してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-161581 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161581.json) |
+| 12/30 09:32 | **CVE-2026-161540**<br>Xinhu Rainrock RockOA 2.7.7 以前 | WeCom 連携のコールバック処理に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースの情報を読み取られたり改ざんされたりするおそれがあります。攻撃手法が公開済みで修正版は確認できていないため、該当機能へのアクセス制限や WAF で緩和してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-161540 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161540.json) |
 | 12/30 08:33 | **CVE-2026-87717**<br>NASA CryptoLib 1.5.0〜1.5.2 | TC 認証用ビットマスクの検証が不十分で、全ゼロなどの不正なマスクが有効な場合、正規フレームの MAC を再利用した改ざんデータが受け入れられるおそれがあります。認証マスクの設定を見直し、開発元の修正状況を確認してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-87717 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87717.json) |
 | 12/30 08:33 | **CVE-2026-63468**<br>OpenAM(OpenIdentityPlatform)16.1.2 未満 | XACML ポリシーのインポート機能で任意の Java クラスを読み込ませることができ、レルム管理者の権限を持つ攻撃者にホスト上でコードを実行されるおそれがあります。16.1.2 以降へ更新してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-63468 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63468.json) |
 | 12/30 08:33 | **CVE-2026-45013**<br>ApostropheCMS 4.30.0 未満 | baseUrl が未設定の場合、Host ヘッダーの細工でパスワード再設定リンクを攻撃者のドメインに向けられ、利用者がリンクを開くとアカウントを乗っ取られるおそれがあります。4.30.0 以降へ更新し、baseUrl を明示的に設定してください(2026年6月公開、今回 CVE レコードが更新)。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-45013 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/45xxx/CVE-2026-45013.json) |
