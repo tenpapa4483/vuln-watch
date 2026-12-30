@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 09:32(日本時間)
-- 登録: 16501 件 / 悪用確認あり: 286 件
+- 最終チェック: 12/30 10:33(日本時間)
+- 登録: 16503 件 / 悪用確認あり: 286 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 10:33 | **CVE-2026-162303**<br>Yunion Cloudpods 4.1.0-rc.4 以前 | ディスクバックアップの取り込み時に qcow2 の参照先ファイルが検査されず、プロジェクト権限を持つ利用者にホスト上の任意のファイルを読み取られるおそれがあります。修正コミットは公開されていますが修正済みリリースは確認できていないため、修正の適用状況を確認し、バックアップの取り込み権限を信頼できる利用者に限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-162303 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162303.json)<br>[yunionio/cloudpods Issue #26652](https://github.com/yunionio/cloudpods/issues/26652) |
+| 12/30 10:33 | **CVE-2026-162301**<br>TubeHaus 3.1.0 未満 | 公開モードで動かしている場合、アクセス制限のパス判定に不備があり、未認証の攻撃者にライブラリのデータを閲覧・上書き・削除されたり、サーバー側でダウンロードを開始されたりするおそれがあります。3.1.0 以降に更新してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162301 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162301.json)<br>[TubeHaus v3.1.0 リリース](https://github.com/biolend83/tubehaus/releases/tag/v3.1.0) |
 | 12/30 09:32 | **CVE-2026-161581**<br>Mercury B360G 1.0.5 Build 20241220 Rel.16619 | Web 管理機能のパスワード設定処理に認可不備があり、未認証の攻撃者に遠隔から機器を操作されるおそれがあります。ベンダーからの応答がなく修正版は確認できていないため、管理画面を外部に公開せず、信頼できるネットワークからのアクセスに限定してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-161581 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161581.json) |
 | 12/30 09:32 | **CVE-2026-161540**<br>Xinhu Rainrock RockOA 2.7.7 以前 | WeCom 連携のコールバック処理に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースの情報を読み取られたり改ざんされたりするおそれがあります。攻撃手法が公開済みで修正版は確認できていないため、該当機能へのアクセス制限や WAF で緩和してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-161540 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161540.json) |
 | 12/30 08:33 | **CVE-2026-87717**<br>NASA CryptoLib 1.5.0〜1.5.2 | TC 認証用ビットマスクの検証が不十分で、全ゼロなどの不正なマスクが有効な場合、正規フレームの MAC を再利用した改ざんデータが受け入れられるおそれがあります。認証マスクの設定を見直し、開発元の修正状況を確認してください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-87717 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87717.json) |
