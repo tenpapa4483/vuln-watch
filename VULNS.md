@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 06:33(日本時間)
-- 登録: 16836 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 07:33(日本時間)
+- 登録: 16841 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 07:33 | **CVE-2026-162794**<br>Puma(Ruby の Web サーバー)3.8.0 以上 7.2.2 未満、8.0.0〜8.0.2 | 応答を受け取らない接続への書き込みで内部の処理スレッドが止まり、認証なしの相手に他の接続の処理を停滞させられるおそれがあります。7.2.2 または 8.0.3 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-162794 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162794.json) |
+| 12/31 07:33 | **CVE-2026-162793**<br>Faveo Helpdesk 2.0.4.B.1 未満 | チケットを閉じる処理に権限確認の漏れがあり、ログイン済みの担当者が、担当外の他部署のチケットを閉じられるおそれがあります。2.0.4.B.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162793 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162793.json) |
+| 12/31 07:33 | **CVE-2026-162791**<br>Puma(Ruby の Web サーバー)7.2.2 未満、8.0.0〜8.0.2 | 多数のアイドル接続でファイル記述子を使い切られると、接続受付の再試行とログ出力が止まらなくなり、ディスク枯渇や新規接続の受付停止に至るおそれがあります。7.2.2 または 8.0.3 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-162791 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162791.json) |
+| 12/31 07:33 | **CVE-2026-162730**<br>Puma(Ruby の Web サーバー)7.2.5 未満、8.0.0〜8.0.5、8.1.0〜8.1.4、8.2.0 | 極小のチャンクに分けたリクエスト本文を送り続けられると、受信処理が占有され、認証なしの相手に他の接続を停滞させられるおそれがあります。7.2.5、8.0.6、8.1.5、8.2.1 のいずれか以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-162730 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162730.json) |
+| 12/31 07:33 | **CVE-2026-162729**<br>Puma(Ruby の Web サーバー)7.2.5 未満、8.0.0〜8.0.5、8.1.0〜8.1.4、8.2.0(JRuby、Ruby 3.0 / 3.1 で動作する場合) | 長い空白を含む不正なリクエストの解析に極端な時間がかかり、認証なしの相手に他の接続の処理を遅延させられるおそれがあります。7.2.5、8.0.6、8.1.5、8.2.1 のいずれか以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-162729 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162729.json) |
 | 12/31 06:33 | **CVE-2026-72896**<br>OpenSSL 4.1.0〜4.1.1、4.0.0〜4.0.4、3.5.0〜3.5.10、3.0.0〜3.0.24 | CCM 暗号で鍵の設定後に IV 長などを変更するアプリでは、ノンスが切り詰められて再利用され、暗号文から平文を復元されるおそれがあります。4.1.2、4.0.5、3.5.11、3.0.25 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-72896 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/72xxx/CVE-2026-72896.json) |
 | 12/31 06:33 | **CVE-2026-43606**<br>AMD Vitis Libraries(Security Module)/ Vitis Unified Installer(Windows)2026.1 より前 | ECDSA secp256k1 の処理時間の差などを、ローカルにアクセスできる攻撃者に解析され、秘密鍵が漏れるおそれがあります。影響を受けないとされる 2026.1 への更新を検討してください。2026年8月公開の脆弱性で、今回 CVE レコードが更新されました。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-43606 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/43xxx/CVE-2026-43606.json) |
 | 12/31 06:33 | **CVE-2026-161328**<br>IO::Socket::SSL(Perl)2.100 未満 | resolve_blocking が OCSP 応答のサイズを制限しないため、巨大な応答を返されるとクライアントのメモリが枯渇するおそれがあります。2.100 以降へ更新し、更新できない場合は max_size を指定してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-161328 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161328.json) |
