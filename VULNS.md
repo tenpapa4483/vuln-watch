@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 21:33(日本時間)
-- 登録: 16617 件 / 悪用確認あり: 289 件
+- 最終チェック: 12/30 22:36(日本時間)
+- 登録: 16624 件 / 悪用確認あり: 289 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 22:36 | **CVE-2026-162133**<br>Achal Dhir Open DHCP Server 2.01 | HTTP インターフェースの処理でリソースが解放されず、未認証の遠隔攻撃者にサービスを停止させられるおそれがあります。攻撃手法は公開済みで、CVE レコードに修正版の記載はないため、HTTP インターフェースへの接続元を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162133 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162133.json) |
+| 12/30 22:36 | **CVE-2026-147487**<br>Alchemy Phraseanet 4.1.20 以前 | API /api/v3/subdefs_service の URL 指定に SSRF があり、未認証の遠隔攻撃者にサーバーから任意の宛先へリクエストを送信させられるおそれがあります。4.1.21 以降へ更新してください。 | 7.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-147487 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147487.json) |
+| 12/30 22:36 | **CVE-2026-147486**<br>Alchemy Phraseanet 4.1.20 以前 | ゲストアクセスが有効な場合、有効な client_id を知るゲスト利用者に OAuth アクセストークンを取得され、重要な API を不正に利用されるおそれがあります。4.1.21 以降へ更新し、不要なゲストアクセスは無効にしてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-147486 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147486.json) |
+| 12/30 22:36 | **CVE-2026-147485**<br>Alchemy Phraseanet 4.1.20 以前 | パストラバーサルにより、遠隔の攻撃者が意図しない場所へファイルを書き込み、www/api.php を上書きしてアプリの権限で任意のコードを実行できるおそれがあります(説明文では認証が必要とされていますが、CVSS は認証不要として評価)。4.1.21 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-147485 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147485.json) |
+| 12/30 22:36 | **CVE-2026-113641**<br>Convertigo Server 8.3.0〜8.3.13 / 8.4.0〜8.4.3 | HTTP ダウンロード時の Content-Disposition のファイル名処理にパストラバーサルがあり、この機能が有効な環境では、接続先の応答を操作できる攻撃者に保存先フォルダー外へファイルを書き込まれるおそれがあります。8.4.4 または 8.3.14 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-113641 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/113xxx/CVE-2026-113641.json) |
+| 12/30 22:36 | **CVE-2026-113640**<br>Convertigo Server 6.0.0〜8.3.13 / 8.4.0〜8.4.3 | 公開 HTTP トランザクションの接続先を __uri パラメータで差し替えられる SSRF です。未認証の遠隔攻撃者に、サーバー経由で内部リソースへアクセスされ応答を読み取られるおそれがあります。8.4.4 または 8.3.14 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-113640 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/113xxx/CVE-2026-113640.json) |
+| 12/30 22:36 | **CVE-2025-68304**<br>Linux カーネル 6.6 以降(6.12.124、6.17.11、6.18 で修正。6.1.149 以降、6.4.16 以降、6.5.3 以降の各系列も対象) | Bluetooth の受信処理で接続情報の排他制御が不十分なため、解放済みメモリが参照され、近接した攻撃者にカーネルを停止させられるなどのおそれがあります。修正版カーネルへ更新してください(2025年12月公開、今回 6.12.124 での修正が CVE レコードに追加)。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2025-68304 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/68xxx/CVE-2025-68304.json) |
 | 12/30 21:33 | **CVE-2026-89220**<br>Convertigo Server 6.0.0〜8.3.13 / 8.4.0〜8.4.3 | XML 外部実体参照の脆弱性により、未認証の遠隔攻撃者にサーバー内のファイルの一部を読み取られたり、内部への不正なリクエストに悪用されたりするおそれがあります。8.4.4 または 8.3.14 以降へ更新してください(8.2 以前は保守終了)。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-89220 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89220.json) |
 | 12/30 21:33 | **CVE-2026-162487**<br>COPA-DATA zenon 16 build 714421 より前 | SQL Server インスタンス ZENON_2022 の組み込みアカウントに既定の認証情報が使われており、未認証の遠隔攻撃者に製品のデータベースへ接続されるおそれがあります。16 build 714421 以降へ更新し、SQL Server への接続元を制限してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162487 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162487.json) |
 | 12/30 21:33 | **CVE-2026-162486**<br>COPA-DATA zenon 16 build 714421 より前 | zenDBSrv.exe(TCP 1103)に型の取り違えがあり、未認証の遠隔攻撃者にプロセスを停止させられ、条件によってはコードを実行されるおそれがあります。16 build 714421 以降へ更新し、該当ポートへの接続元を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162486 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162486.json) |
