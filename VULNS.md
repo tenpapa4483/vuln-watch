@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 19:34(日本時間)
-- 登録: 16568 件 / 悪用確認あり: 289 件
+- 最終チェック: 12/30 20:33(日本時間)
+- 登録: 16569 件 / 悪用確認あり: 289 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 20:33 | **CVE-2026-162129**<br>Vantiva SBG10(ケーブルモデムルーター SURFboard)9.1.103AA72 | 管理用 Web 画面の認証情報処理にスタックベースのバッファオーバーフローがあり、未認証の遠隔攻撃者に機器を乗っ取られるおそれがあります。攻撃コードが公開済みで、サポート終了のため修正版は提供されません。サポート中の製品へ交換してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162129 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162129.json) |
 | 12/30 19:34 | **CVE-2026-162417**<br>Hermes Agent(NousResearch)1.0.1 より前 | プライベート URL を許可した構成で URL の安全確認を回避され、クラウドのメタデータから認証情報などを読み取られるおそれがあります(既定の構成は対象外)。1.0.1 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-162417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162417.json) |
 | 12/30 19:34 | **CVE-2026-162399**<br>resource-agents の redis エージェント(Red Hat Enterprise Linux 9 / 10) | Pacemaker で管理する Redis / Valkey の INFO 応答の処理に不備があり、サーバーに接続できる攻撃者にクラスターノード上で root 権限のコマンドを実行されるおそれがあります。Redis / Valkey の認証と接続元制限を徹底し、Red Hat の更新情報を確認してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162399 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162399.json) |
 | 12/30 19:34 | **CVE-2026-162124**<br>SUCHAI Flight Software(チリ大学)3.0.0.rc-2 以前 | テレメトリ処理の tm_merge_file でファイル名の扱いに不備があり、未認証の遠隔攻撃者に任意の OS コマンドを実行されるおそれがあります。攻撃コードが公開済みで修正版の情報は確認できないため、コマンド経路へのアクセスを制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162124 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162124.json) |
