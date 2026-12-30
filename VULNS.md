@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 11:35(日本時間)
-- 登録: 16505 件 / 悪用確認あり: 286 件
+- 最終チェック: 12/30 12:40(日本時間)
+- 登録: 16509 件 / 悪用確認あり: 286 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 12:40 | **CVE-2026-41401**<br>libyang 5.4.3 未満 | 細工された YANG の XML 文書を解析すると解放済みメモリへの書き込みが起き、プロセスの異常終了や、場合によってはコード実行につながるおそれがあります。5.4.3 以降に更新してください(2026年5月公開、今回 CVSS v4.0 が 7.1 に改定。v3.1 では 6.5)。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-41401 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/41xxx/CVE-2026-41401.json) |
+| 12/30 12:40 | **CVE-2026-40034**<br>gitoxide 0.5.21 未満、gix 0.84.0 未満、gix-submodule 0.29.0 未満 | 細工された .gitmodules を含むリポジトリで初期化済みサブモジュールを更新すると、安全確認を回避されて任意のシェルコマンドを実行されるおそれがあります。修正版に更新してください(2026年5月公開、今回 CVSS v4.0 が 8.5 に改定)。 | 7.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-40034 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/40xxx/CVE-2026-40034.json) |
+| 12/30 12:40 | **CVE-2026-40033**<br>FreeRDP 3.26.0 未満 | 悪意のある RDP サーバーに接続すると、描画キャッシュの処理でヒープ領域外への書き込みが起き、クライアントの異常終了や任意コード実行につながるおそれがあります。3.26.0 以降に更新してください(2026年5月公開、今回 CVSS v4.0 が 8.7 に改定)。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-40033 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/40xxx/CVE-2026-40033.json) |
+| 12/30 12:40 | **CVE-2026-157840**<br>Linux カーネル 2.6.12 以降(6.18.71、7.3.11、7.4 で修正) | 通称 ConfusedTCP。偽造した ICMPv4 エラーを IPv6 ソケットの処理に紛れ込ませることで、遠隔の未認証の攻撃者にカーネルメモリの領域外参照を起こされ、停止などにつながるおそれがあります。修正版カーネルか、利用中のディストリビューションの更新を適用してください(公式の CVSS は未公表。発見者の評価は 8.1 と報じられていますが、検索結果の抜粋での確認で原文は未閲覧)。 | 未評価 | 確認されていない | [CVE-2026-157840 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157840.json)<br>[Ubuntu Security CVE-2026-157840](https://ubuntu.com/security/CVE-2026-157840) |
 | 12/30 11:35 | **CVE-2026-162317**<br>元大証券(Yuanta Securities)OneAPI v1.0.2025.0115 | 通信の暗号強度が不十分で、未認証の攻撃者に通信を傍受されると、短時間で暗号鍵を割り出されて認証情報を盗まれるおそれがあります。1.0.2026.1214 に更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-162317 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162317.json) |
 | 12/30 11:35 | **CVE-2026-107891**<br>musl libc 0.5.0 以上 1.2.7 未満 | 正規表現をコンパイルする regcomp に複数の整数オーバーフローがあり、信頼できない正規表現を処理するとヒープ領域外への書き込みが起きるおそれがあります。1.2.7 以降に更新するか、利用中のディストリビューションの修正版を適用してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-107891 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107891.json) |
 | 12/30 10:33 | **CVE-2026-162303**<br>Yunion Cloudpods 4.1.0-rc.4 以前 | ディスクバックアップの取り込み時に qcow2 の参照先ファイルが検査されず、プロジェクト権限を持つ利用者にホスト上の任意のファイルを読み取られるおそれがあります。修正コミットは公開されていますが修正済みリリースは確認できていないため、修正の適用状況を確認し、バックアップの取り込み権限を信頼できる利用者に限定してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-162303 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162303.json)<br>[yunionio/cloudpods Issue #26652](https://github.com/yunionio/cloudpods/issues/26652) |
