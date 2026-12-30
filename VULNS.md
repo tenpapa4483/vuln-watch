@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 15:32(日本時間)
-- 登録: 16513 件 / 悪用確認あり: 286 件
+- 最終チェック: 12/30 16:35(日本時間)
+- 登録: 16520 件 / 悪用確認あり: 289 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 16:35 | **CVE-2026-57323**<br>Flash & HTML5 Video(html5-video-player、WordPress プラグイン)2.11.0 以前 | アクセス権の確認漏れにより、未認証の攻撃者に一部の情報を読み取られるおそれがあります。2.11.1 以降へ更新してください。 | 5.8 (中)<br>v3.1 | **悪用確認あり**<br>CVE採番元の Patchstack が CVE レコードに悪用確認済みのタグを付与(2026-12-30 更新) | [CVE-2026-57323 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/57xxx/CVE-2026-57323.json) |
+| 12/30 16:35 | **CVE-2026-162043**<br>Landray OA 20200101 以前(サポート終了) | アドレス帳機能の XML 処理に外部実体参照(XXE)の問題があり、遠隔の未認証の攻撃者に情報を読み取られるなどのおそれがあります。攻撃方法が公開済みで製品のサポートも終了しているため、後継製品への移行や外部からのアクセス遮断を行ってください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162043 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162043.json) |
+| 12/30 16:35 | **CVE-2026-162042**<br>OpenMes 0.30.1 以前 | デモ用データの投入処理に認証情報が固定で埋め込まれており、遠隔の攻撃者に不正ログインされるおそれがあります。0.30.2 以降へ更新し、デモ用アカウントが残っていないか確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162042 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162042.json) |
+| 12/30 16:35 | **CVE-2026-159739**<br>Quiz Maker(WordPress プラグイン)6.7.2.11 未満 | 反射型クロスサイトスクリプティングにより、細工されたリンクを開いた利用者のブラウザで不正なスクリプトが実行されるおそれがあります。6.7.2.11 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159739 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159739.json) |
+| 12/30 16:35 | **CVE-2026-159091**<br>ShortPixel Image Optimizer(WordPress プラグイン)6.6.3 以前 | 反射型クロスサイトスクリプティングにより、細工されたリンクを開いた利用者のブラウザで不正なスクリプトが実行されるおそれがあります。6.6.4 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159091 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159091.json) |
+| 12/30 16:35 | **CVE-2025-66088**<br>PropertyHive(WordPress プラグイン)2.1.12 以前 | アクセス権の確認漏れにより、未認証の攻撃者に本来公開されない情報を読み取られるおそれがあります。2.1.13 以降へ更新し、不審なアクセスの有無も確認してください。 | 7.5 (高)<br>v3.1 | **悪用確認あり**<br>CVE採番元の Patchstack が CVE レコードに悪用確認済みのタグを付与(2026-12-30 更新) | [CVE-2025-66088 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/66xxx/CVE-2025-66088.json) |
+| 12/30 16:35 | **CVE-2025-58892**<br>Tourimo(WordPress テーマ)1.2.3 以前 | ファイル読み込み処理の検証不備により、未認証の攻撃者にサーバー上のファイルを読み込まれ、情報漏えいやコード実行につながるおそれがあります。CVE 情報に修正版の記載はないため、テーマの停止や代替を検討し、侵害の有無も確認してください。 | 8.1 (高)<br>v3.1 | **悪用確認あり**<br>CVE採番元の Patchstack が CVE レコードに悪用確認済みのタグを付与(2026-12-30 更新) | [CVE-2025-58892 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/58xxx/CVE-2025-58892.json) |
 | 12/30 15:32 | **CVE-2026-160458**<br>Cinc Server 14.14.1 以上 15.10.136 未満(oc-id) | アカウント管理機能 oc-id がパスワード再設定リンクの署名に公開済みの既定鍵を使うため、ユーザー名とメールアドレスを知る遠隔の未認証の攻撃者に、パスワードを変更されて乗っ取られるおそれがあります。15.10.136 以降に更新し、すぐに更新できない場合は /id/password-reset と /id/profile/email へのアクセスを遮断してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160458 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160458.json) |
 | 12/30 14:33 | **CVE-2026-162324**<br>musl libc 0.5.0 以上 1.2.7 未満 | CVE-2026-107891 の修正漏れです。信頼できない正規表現を regcomp で処理すると整数オーバーフローが起き、ヒープ領域外への書き込みにつながるおそれがあります。先の修正だけを適用した環境も、今回の追加修正を含む版(1.2.7 以降)や配布元の更新を確認してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162324 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162324.json) |
 | 12/30 14:33 | **CVE-2026-162035**<br>CatchAdmin 1.2.0、1.2.1 | プラグインのインストール機能で名前の値の検証が不十分なため、遠隔の未認証の攻撃者に OS コマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理機能への外部からのアクセスを制限し、開発元の更新を確認してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162035 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162035.json) |
