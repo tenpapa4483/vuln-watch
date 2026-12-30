@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/30 18:33(日本時間)
-- 登録: 16560 件 / 悪用確認あり: 289 件
+- 最終チェック: 12/30 19:34(日本時間)
+- 登録: 16568 件 / 悪用確認あり: 289 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/30 19:34 | **CVE-2026-162417**<br>Hermes Agent(NousResearch)1.0.1 より前 | プライベート URL を許可した構成で URL の安全確認を回避され、クラウドのメタデータから認証情報などを読み取られるおそれがあります(既定の構成は対象外)。1.0.1 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-162417 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162417.json) |
+| 12/30 19:34 | **CVE-2026-162399**<br>resource-agents の redis エージェント(Red Hat Enterprise Linux 9 / 10) | Pacemaker で管理する Redis / Valkey の INFO 応答の処理に不備があり、サーバーに接続できる攻撃者にクラスターノード上で root 権限のコマンドを実行されるおそれがあります。Redis / Valkey の認証と接続元制限を徹底し、Red Hat の更新情報を確認してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162399 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162399.json) |
+| 12/30 19:34 | **CVE-2026-162124**<br>SUCHAI Flight Software(チリ大学)3.0.0.rc-2 以前 | テレメトリ処理の tm_merge_file でファイル名の扱いに不備があり、未認証の遠隔攻撃者に任意の OS コマンドを実行されるおそれがあります。攻撃コードが公開済みで修正版の情報は確認できないため、コマンド経路へのアクセスを制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162124 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162124.json) |
+| 12/30 19:34 | **CVE-2026-162122**<br>SUCHAI Flight Software(チリ大学)3.0.0.rc-2 以前 | OBC コマンド処理の obc_system に OS コマンドインジェクションがあり、未認証の遠隔攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで修正版の情報は確認できないため、コマンド経路へのアクセスを制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162122 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162122.json) |
+| 12/30 19:34 | **CVE-2026-162121**<br>Mercury MAC1200R(無線ルーター)2.0_150228 / 2.0_161124 | /bin/ated に OS コマンドインジェクションがあり、未認証の遠隔攻撃者に機器を乗っ取られるおそれがあります。攻撃コードが公開済みで修正版の情報は確認できないため、外部からのアクセス遮断や機器の交換を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162121 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162121.json) |
+| 12/30 19:34 | **CVE-2026-157155**<br>Update URLs(WordPress プラグイン update-urls)1.5.6 より前 | 信頼できないデータのデシリアライズにより、未認証の攻撃者に PHP オブジェクトを注入され、サイトに深刻な影響が及ぶおそれがあります。1.5.6 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-157155 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157155.json) |
+| 12/30 19:34 | **CVE-2026-156502**<br>ZKTeco DL-852Q28B-LP(カメラ)5.0.2.1 20261216 より前 | ファイル読み取り機能のパストラバーサルにより、未認証の攻撃者に認証を回避され、機器内の任意のファイルを読み取られるおそれがあります。5.0.2.1 20261216 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-156502 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156502.json) |
+| 12/30 19:34 | **CVE-2026-152317**<br>RealHomes(WordPress テーマ)5.1.0 より前 | 信頼できないデータのデシリアライズにより、低い権限でログインした攻撃者に PHP オブジェクトを注入され、サイトに深刻な影響が及ぶおそれがあります。5.1.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-152317 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152317.json) |
 | 12/30 18:33 | **CVE-2026-162394**<br>keylime(Red Hat Enterprise Linux 9 / 10) | registrar の再登録処理の認証不備により、エージェントの UUID を知る未認証の攻撃者に連絡先や TLS 証明書を書き換えられ、以後の登録処理を攻撃者の接続先へ誘導されるおそれがあります。公開時点で緩和策は示されていないため、Red Hat の更新情報を確認し、registrar の登録用ポートへの接続元を制限することを検討してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-162394 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162394.json) |
 | 12/30 18:33 | **CVE-2026-162085**<br>JeecgBoot 3.9.6 以前(JimuReport コンポーネント) | JimuReport の imageUrl / dbDriver 引数の処理に認証不備があり、遠隔の未認証の攻撃者に悪用されるおそれがあります。攻撃コードが公開されています。CVE 情報に修正版の記載はないため、開発元の更新情報を確認し、外部からのアクセスを制限することを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162085 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162085.json) |
 | 12/30 18:33 | **CVE-2026-159748**<br>Locatoraid Store Locator(WordPress プラグイン)3.9.77 以前 | 未認証の攻撃者に SQL インジェクションを通じてデータベースの情報を読み取られるおそれがあります。3.9.78 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-159748 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159748.json) |
