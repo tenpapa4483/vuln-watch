@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 23:33(日本時間)
-- 登録: 17020 件 / 悪用確認あり: 297 件
+- 最終チェック: 01/01 00:33(日本時間)
+- 登録: 17022 件 / 悪用確認あり: 297 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 00:33 | **CVE-2026-163578**<br>Jpom 2.10.38 以上 2.11.17 未満 | ワークスペースの権限確認の不備により、スクリプト編集権限を持つログイン済みの利用者が、他のワークスペースのノードへ不正なスクリプトを書き込んだり、スクリプトを削除したりできるおそれがあります。2.11.17 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163578.json) |
+| 01/01 00:33 | **CVE-2026-163563**<br>Cube-studio 2026.11.01 未満 | 権限確認の欠落により、管理者でないログイン済みの利用者が他テナントの Pod のログや情報を閲覧し、ログに含まれる認証情報や API トークンを入手できるおそれがあります。2026.11.01 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163563 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163563.json) |
 | 12/31 23:33 | **CVE-2026-162766**<br>Dataelement BiSheng 2.6.0-fix2 | 公開 API の利用者取得処理に認証の欠落があり、user_id の操作により未認証の攻撃者に遠隔から不正に操作されるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、API への外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162766 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162766.json) |
 | 12/31 23:33 | **CVE-2026-162764**<br>Dataelement Bisheng 2.6.0 / 2.6.0-fix / fix2 / fix3 | SSO 同期ゲートウェイの署名用秘密値(gateway_hmac_secret)が設定ファイルに固定値で入っており、未認証の攻撃者に遠隔から悪用されるおそれがあります。攻撃手法は公開済みのため、3.0.0 へ更新し、秘密値を独自の値に変更してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162764 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162764.json) |
 | 12/31 23:33 | **CVE-2026-132120**<br>Logo Yazılım Logo Pera 4.83.10.01 未満 | 権限確認の不足により、ログイン済みの利用者がテナントの境界を越えて、他テナントのデータを不正に変更できるおそれがあります。4.83.10.01 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-132120 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132120.json) |
