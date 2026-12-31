@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 13:32(日本時間)
-- 登録: 16903 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 14:33(日本時間)
+- 登録: 16904 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 14:33 | **CVE-2026-162920**<br>Kroki Server 0.37.1 未満 | TikZ 図の描画エンドポイントに細工した TeX 文書を送るだけで、認証なしの攻撃者が標準構成のまま Kroki の実行ユーザー権限で任意の OS コマンドを実行できるおそれがあります。0.37.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162920 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162920.json) |
 | 12/31 13:32 | **CVE-2026-162918**<br>OpenSID 2607.0.1 未満 | テスト用エンドポイント(/playwright/ 以下)に認証がなく、開発・テスト設定またはデモモードで動く環境では、遠隔の第三者に管理コマンドや任意の SQL を実行され、データの漏えい・改ざん・消去につながるおそれがあります。2607.0.1 以降へ更新し、本番環境の CI_ENV が development や testing になっていないことも確認してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162918 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162918.json) |
 | 12/31 13:32 | **CVE-2026-162913**<br>PoDoFo 1.1.3 未満 | PDF 内の画像サイズ計算で整数オーバーフローが起き、細工された PDF の画像を展開すると、確保した領域を超えてメモリに書き込まれるおそれがあります。1.1.3 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-162913 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162913.json) |
 | 12/31 12:33 | **CVE-2027-21410**<br>CyberPanel 3.0.9 未満 | サイト作成の処理に OS コマンドインジェクションがあり、サイト作成権限を持つ利用者(再販業者など)に root 権限でコマンドを実行されるおそれがあります。3.0.9 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2027-21410 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/21xxx/CVE-2027-21410.json) |
