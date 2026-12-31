@@ -2,12 +2,20 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 05:32(日本時間)
-- 登録: 17070 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 06:34(日本時間)
+- 登録: 17078 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 06:34 | **CVE-2026-163686**<br>tastyeffectco sandboxd 0.1.0 以上 0.3.1 未満 | シンボリックリンクの扱いに不備があり、サンドボックス内のコードがホスト上の機密情報や他のサンドボックスのファイルを読み取れるおそれがあります。0.3.1 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-163686 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163686.json) |
+| 01/01 06:34 | **CVE-2026-163685**<br>Apich-Organization bincode-next 3.2.1 以前 | HashMap と HashSet の復号時に要素数の上限を確認しないため、細工された入力で過大なメモリ確保やパニックが起き、プロセスが停止するおそれがあります。修正コミットを含む版へ更新し、それまでは信頼できない入力の復号を避けてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163685.json) |
+| 01/01 06:34 | **CVE-2026-163684**<br>madarco AgentBox 0.39.0 未満 | git のリモート指定の検証に不備があり、隔離環境(box)内のコードがホスト側で任意のコマンドを実行できるおそれがあります。0.39.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163684 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163684.json) |
+| 01/01 06:34 | **CVE-2026-163681**<br>anomalyco Blood 0.0.27 未満 | 生成された protobuf デコーダーの map 処理が非効率で、認証なしの遠隔の第三者が小さなメッセージで CPU を使い切らせ、サービスを妨害できるおそれがあります。0.0.27 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163681 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163681.json) |
+| 01/01 06:34 | **CVE-2026-163680**<br>anomalyco Blood 0.0.27 未満 | @deriver の権限上限チェックに漏れがあり、権限なしと宣言した依存パッケージが、利用側パッケージの権限でコードを動かせるおそれがあります。0.0.27 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163680 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163680.json) |
+| 01/01 06:34 | **CVE-2026-162953**<br>code-projects Concert Management System 1.0 | ログイン処理(login_check.php)に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162953 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162953.json) |
+| 01/01 06:34 | **CVE-2026-162952**<br>D-Link DIR-868L 2.03b01 / 2.05WWB02 | HNAP1 のメール設定処理で SMTP サーバー名の扱いに不備があり、遠隔から OS コマンドを実行されるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理機能を外部に公開せず、機器の更改も検討してください。 | 9.1 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162952 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162952.json) |
+| 01/01 06:34 | **CVE-2026-162950**<br>Tenda AC15 ファームウェア 15.03.05.19 | 無線中継設定の処理(/goform/WifiExtraSet)にバッファオーバーフローがあり、遠隔から機器を停止させられたり不正に操作されたりするおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理画面への接続を信頼できる端末に限定し、機器の更改も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162950 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162950.json) |
 | 01/01 05:32 | **CVE-2026-163674**<br>eanygo SadernT 4.2.27.25 | 利用者が指定できる識別子の権限確認に不備があり、ログイン済みの一般利用者に他者のデータの閲覧や改ざんをされるおそれがあります。10.10.1 へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163674 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163674.json) |
 | 01/01 05:32 | **CVE-2026-163672**<br>eanygo SadernT 4.2.27.25 以前 | SQL インジェクションの脆弱性で、未認証の遠隔の攻撃者にデータベースの情報を読み取られたり改ざんされたりするおそれがあります。10.10.1 へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163672 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163672.json) |
 | 01/01 05:32 | **CVE-2026-163665**<br>HDF4 4.4.0 以前(hdfimport) | 変換ツール hdfimport が 64 ビット浮動小数点の次元スケールを小さい領域に読み込むため、ヒープが破壊され、異常終了や任意コード実行につながるおそれがあります。開発元のリポジトリで対応状況を確認し、修正版が出るまで出所不明のファイルを処理しないでください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-163665 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163665.json) |
