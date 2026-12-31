@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 14:33(日本時間)
-- 登録: 16904 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 15:33(日本時間)
+- 登録: 16909 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 15:33 | **CVE-2026-162639**<br>simple-locator(kylephillips)2.0.2〜2.0.4 | 検索機能の taxfilter パラメータに SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、更新が確認できるまで無効化などを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162639 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162639.json) |
+| 12/31 15:33 | **CVE-2026-162635**<br>Libre Space Foundation upsat-ecss-services(コミット 616003e まで) | 人工衛星 UPSat 用ソフトウェアの姿勢制御系の電源制御コマンド処理にスタックバッファオーバーフローがあり、遠隔から攻撃されるおそれがあります。攻撃コードが公開済みで、開発元の対応は確認されていないため、利用している場合はコマンド入力元の制限などを検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162635 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162635.json) |
+| 12/31 15:33 | **CVE-2026-154266**<br>rsyslog 8.2402.0 以上 8.2612.30 未満(imdtls モジュール) | DTLS 受信モジュール imdtls の終了済みセッションの扱いに不備があり、未認証の遠隔の攻撃者に CPU を使い切られたり、新規接続を妨げられたりするおそれがあります。8.2612.30 以降へ更新し、それまでは DTLS ポートへの接続元を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [GHSA-wff6-g33m-whhp (rsyslog)](https://github.com/rsyslog/rsyslog/security/advisories/GHSA-wff6-g33m-whhp)<br>[CVE-2026-154266 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154266.json) |
+| 12/31 15:33 | **CVE-2026-128801**<br>ICP DAS U-7526M ファームウェア 16.0.3.0 未満 | Tools API に OS コマンドインジェクションがあり、遠隔の攻撃者に root 権限で任意のコマンドを実行されるおそれがあります。ファームウェアを 16.0.3.0 以降へ更新してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-128801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128801.json) |
+| 12/31 15:33 | **CVE-2026-128800**<br>ICP DAS U-7526M ファームウェア 16.0.3.0 未満 | Web 管理 API の重要な機能に認証がなく、遠隔の攻撃者に管理機能を操作されるおそれがあります。ファームウェアを 16.0.3.0 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-128800 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128800.json) |
 | 12/31 14:33 | **CVE-2026-162920**<br>Kroki Server 0.37.1 未満 | TikZ 図の描画エンドポイントに細工した TeX 文書を送るだけで、認証なしの攻撃者が標準構成のまま Kroki の実行ユーザー権限で任意の OS コマンドを実行できるおそれがあります。0.37.1 以降へ更新してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162920 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162920.json) |
 | 12/31 13:32 | **CVE-2026-162918**<br>OpenSID 2607.0.1 未満 | テスト用エンドポイント(/playwright/ 以下)に認証がなく、開発・テスト設定またはデモモードで動く環境では、遠隔の第三者に管理コマンドや任意の SQL を実行され、データの漏えい・改ざん・消去につながるおそれがあります。2607.0.1 以降へ更新し、本番環境の CI_ENV が development や testing になっていないことも確認してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162918 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162918.json) |
 | 12/31 13:32 | **CVE-2026-162913**<br>PoDoFo 1.1.3 未満 | PDF 内の画像サイズ計算で整数オーバーフローが起き、細工された PDF の画像を展開すると、確保した領域を超えてメモリに書き込まれるおそれがあります。1.1.3 以降へ更新してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-162913 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162913.json) |
