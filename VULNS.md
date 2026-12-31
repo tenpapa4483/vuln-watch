@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 16:32(日本時間)
-- 登録: 16932 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 17:33(日本時間)
+- 登録: 16939 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 17:33 | **CVE-2026-162930**<br>LZ4 1.11.0 以上 1.12.0 未満 | 辞書を使う圧縮の開始時に不正な blockMode 値が渡されると、ヒープ領域外への書き込みが起き、メモリ破損につながるおそれがあります。1.12.0 以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-162930 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162930.json) |
+| 12/31 17:33 | **CVE-2026-162740**<br>ICP DAS UA-5200 1.5.6.5 / 1.5.8.7 | Web サーバーの CGI 機能に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、修正版の情報は確認できないため、機器をインターネットに公開せず、接続元を制限してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162740 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162740.json) |
+| 12/31 17:33 | **CVE-2026-162739**<br>ICP DAS UA-2200 1.5.6.5 / 1.5.9.2 | LAN の固定 IPv4 アドレス設定機能に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、修正版の情報は確認できないため、機器をインターネットに公開せず、接続元を制限してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162739 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162739.json) |
+| 12/31 17:33 | **CVE-2026-159892**<br>WordPress プラグイン Yatra 3.3.7 未満 | クロスサイトリクエストフォージェリがあり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行されるおそれがあります。3.3.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159892 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159892.json) |
+| 12/31 17:33 | **CVE-2026-159882**<br>WordPress プラグイン WS Form LITE 1.12.28 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.12.28 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159882 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159882.json) |
+| 12/31 17:33 | **CVE-2026-159881**<br>WordPress プラグイン WS Form LITE 1.12.28 未満 | リソース割り当ての制限が不十分で、HTTP リクエストによりサービス運用妨害(DoS)を起こされるおそれがあります。1.12.28 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159881 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159881.json) |
+| 12/31 17:33 | **CVE-2026-159844**<br>WordPress プラグイン Appointment Hour Booking 1.6.20 未満 | リソース割り当ての制限が不十分で、HTTP リクエストによりサービス運用妨害(DoS)を起こされるおそれがあります。1.6.20 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159844 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159844.json) |
 | 12/31 16:32 | **CVE-2026-162643**<br>DVDFab Passkey 8.0.3.10 | ドライバー DVDFAB.SYS の IOCTL のアクセス制御が不十分で、端末にアクセスできるローカルの攻撃者に悪用されるおそれがあります。攻撃手法が公開済みで、修正版は確認できていないため、不要ならアンインストールを検討してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162643 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162643.json) |
 | 12/31 16:32 | **CVE-2026-162641**<br>lrnselfreliance WROLPi 0.40.0-beta 以前 | アーカイブ用マイクロサービスの url 引数の処理に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃手法が公開済みで、修正版は確認できていないため、サービスへのアクセスを信頼できる範囲に制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162641 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162641.json) |
 | 12/31 16:32 | **CVE-2026-159880**<br>WordPress プラグイン WS Form LITE 1.12.28 未満 | クロスサイトリクエストフォージェリにより、ログイン中の利用者が細工されたページを開くと意図しない操作を実行させられるおそれがあります。1.12.28 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159880 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159880.json) |
