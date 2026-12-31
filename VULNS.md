@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 06:34(日本時間)
-- 登録: 17078 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 07:33(日本時間)
+- 登録: 17085 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 07:33 | **CVE-2026-163708**<br>Expressive Tea @green-tea/core 26.11.0-rc.2 未満 | WebSocket 接続時に Origin を検証しないため、Cookie で認証中の利用者が悪意あるページを開くと、通信内容の読み取りやなりすまし送信をされるおそれがあります。26.11.0-rc.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163708 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163708.json) |
+| 01/01 07:33 | **CVE-2026-163699**<br>Krayin CRM(laravel-crm)2.2.9 未満 | ユーザー作成処理の権限確認に不備があり、ユーザー管理権限を持つ非管理者が自分の範囲を超えるアカウントを作成し、他グループのデータにアクセスできるおそれがあります。2.2.9 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-163699 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163699.json) |
+| 01/01 07:33 | **CVE-2026-163697**<br>QuantumNous New API 0.10.8-alpha.1 以上 1.0.0-rc.53 未満 | サブスクリプション利用枠の精算処理に不備があり、認証済みの利用者が残り枠を超えるリクエストを課金されずに使い続けられるおそれがあります。1.0.0-rc.53 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163697 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163697.json) |
+| 01/01 07:33 | **CVE-2026-163695**<br>LabyMod Server API(labymod4-server-api)1.0.14 未満 | 受信データの要素数を検証しないため、接続中のクライアントに細工したパケットを送られるとサーバーのメモリが枯渇し、サービス停止に至るおそれがあります。1.0.14 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163695 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163695.json) |
+| 01/01 07:33 | **CVE-2026-163694**<br>Kilo CLI(kilocode)7.4.1 未満 | バックグラウンドデーモンの認証情報が固定値のため、細工された Web ページを開くと DNS リバインディング経由で接続され、利用者の権限でシェルコマンドを実行されるおそれがあります。7.4.1 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163694 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163694.json) |
+| 01/01 07:33 | **CVE-2026-162955**<br>code-projects Concert Management System 1.0 | viewvendor.php の vendorid パラメータに SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、外部公開の停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162955 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162955.json) |
+| 01/01 07:33 | **CVE-2026-162954**<br>code-projects Concert Management System 1.0 | スタッフ管理画面(managerhome.php)に認証の欠如があり、遠隔の第三者に不正に操作されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、外部公開の停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162954 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162954.json) |
 | 01/01 06:34 | **CVE-2026-163686**<br>tastyeffectco sandboxd 0.1.0 以上 0.3.1 未満 | シンボリックリンクの扱いに不備があり、サンドボックス内のコードがホスト上の機密情報や他のサンドボックスのファイルを読み取れるおそれがあります。0.3.1 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-163686 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163686.json) |
 | 01/01 06:34 | **CVE-2026-163685**<br>Apich-Organization bincode-next 3.2.1 以前 | HashMap と HashSet の復号時に要素数の上限を確認しないため、細工された入力で過大なメモリ確保やパニックが起き、プロセスが停止するおそれがあります。修正コミットを含む版へ更新し、それまでは信頼できない入力の復号を避けてください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163685 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163685.json) |
 | 01/01 06:34 | **CVE-2026-163684**<br>madarco AgentBox 0.39.0 未満 | git のリモート指定の検証に不備があり、隔離環境(box)内のコードがホスト側で任意のコマンドを実行できるおそれがあります。0.39.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163684 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163684.json) |
