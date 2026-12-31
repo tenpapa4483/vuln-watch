@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 02:33(日本時間)
-- 登録: 17028 件 / 悪用確認あり: 297 件
+- 最終チェック: 01/01 03:33(日本時間)
+- 登録: 17037 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 03:33 | **CVE-2026-79988**<br>Craft CMS 4.0.0-RC1〜4.18.3 未満、5.0.0-RC1〜5.10.7 未満 | Twig のサンドボックスで危険な機能の利用が許可されており、認証済みの利用者にサーバー上で任意のコードを実行されるおそれがあります。4.18.3 または 5.10.7 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-79988 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79988.json) |
+| 01/01 03:33 | **CVE-2026-163604**<br>Craft CMS 5.0.0-beta.1〜5.12.8、6.0.0-beta.1〜beta.6 | GraphQL の関連要素を絞り込む引数の検証に不備があり、公開スキーマでセクションを読める設定では、未認証の攻撃者に SQL インジェクションや任意コード実行を許すおそれがあります。5.12.9 または 6.0.0-beta.7 以降へ更新し、それまでは公開スキーマを無効にしてください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163604 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163604.json) |
+| 01/01 03:33 | **CVE-2026-162941**<br>macrozheng mall(コミット dcaa93b まで) | JWT 認証トークンの署名検証に不備があり、遠隔の攻撃者に認証を回避されるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、外部公開を避け、署名を必ず検証するよう対処してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162941 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162941.json) |
+| 01/01 03:33 | **CVE-2026-162939**<br>TOTOLINK EX200 ファームウェア 5.2.3c.7200_B20190524 | Web 管理機能(cstecgi.cgi)にスタックバッファオーバーフローがあり、遠隔から攻撃を受けるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理画面への外部からの接続を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162939 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162939.json) |
+| 01/01 03:33 | **CVE-2026-115938**<br>Craft CMS 4.0.0〜4.18.8、5.0.0〜5.11.1 | 要素検索の条件指定で Twig のサンドボックスを回避でき、管理画面に入れる一般利用者に秘密鍵を推定され、任意のコード実行につなげられるおそれがあります。4.18.9 または 5.11.2 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-115938 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115938.json) |
+| 01/01 03:33 | **CVE-2026-115937**<br>Craft Commerce 用 Mollie プラグイン(commerce-mollie)2.1.1〜4.4.3 未満 | 決済通知の受信処理が支払いと注文の対応を確認しないため、支払い済みの決済 ID を持つ未認証の攻撃者に、未払いの注文を支払い済みにされるおそれがあります。4.4.3 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-115937 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115937.json) |
+| 01/01 03:33 | **CVE-2026-115935**<br>Craft CMS 4.0.0〜4.18.8、5.0.0〜5.11.1 | 管理画面に入れる一般利用者が偽の API 応答ヘッダーを送って設定ファイル(.env)の秘密鍵を差し替え、最終的にサーバー上で任意のコードを実行できるおそれがあります。4.18.9 または 5.11.2 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-115935 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115935.json) |
+| 01/01 03:33 | **CVE-2026-115934**<br>Craft CMS 4.0.0〜4.18.8、5.0.0〜5.11.1(MySQL/MariaDB 利用時) | サイト内検索の処理に SQL インジェクションがあり、未認証の攻撃者にデータベースを読み書きされ、管理者権限を奪われるおそれがあります。4.18.9 または 5.11.2 以降へ早急に更新し、すぐに更新できない場合は URL のクエリに [attribute] を含むリクエストを遮断してください。 | 9.8 (緊急)<br>v3.1 | **悪用確認あり**<br>CVE 公式レコード(発番機関 Hackrate)に、悪用の動きを確認しているとの記載(2026-12-31 更新版で確認) | [CVE-2026-115934 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115934.json) |
+| 01/01 03:33 | **CVE-2026-105985**<br>Craft CMS 5.0.0〜5.11.0 未満 | 管理画面の部品表示処理に不備があり、管理画面に入れる一般利用者が細工したテンプレートを評価させ、サーバー上で任意のコマンドを実行できるおそれがあります。5.11.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-105985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105985.json) |
 | 01/01 02:33 | **CVE-2026-89065**<br>projen(AWS)0.101.37 未満 | 生成ファイル一覧の後片付け処理にパス検証の不備があり、細工された一覧を含むプロジェクトで projen を実行すると、プロジェクト外のファイルやフォルダーまで削除されるおそれがあります。0.101.37 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-89065 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89065.json) |
 | 01/01 02:33 | **CVE-2026-162938**<br>Tenda AC15 ファームウェア 15.03.05.19 | 管理用 Web サービスのポート状態取得処理(formGetPortStatus)にスタックバッファオーバーフローがあり、未認証の攻撃者に遠隔から機器を停止させられるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理画面への外部からの接続を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162938 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162938.json) |
 | 01/01 01:40 | **CVE-2026-162937**<br>Tenda AC15 ファームウェア 15.03.05.19 | DDNS 設定の処理にスタックバッファオーバーフローがあり、未認証の攻撃者に遠隔から機器を停止させられるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理画面への外部からの接続を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162937 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162937.json) |
