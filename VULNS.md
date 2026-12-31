@@ -2,12 +2,21 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 19:33(日本時間)
-- 登録: 16952 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 20:33(日本時間)
+- 登録: 16961 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 20:33 | **CVE-2026-162755**<br>HollySys Intelligent Integrated Management and Control Platform 3.2.4 以下 | BasicAuth の認可処理に不備があり、認証なしの遠隔の攻撃者に権限のない操作をされるおそれがあります。攻撃手法は公開済みでベンダーの対応は確認できていないため、外部からのアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162755 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162755.json) |
+| 12/31 20:33 | **CVE-2026-162752**<br>RT-Thread-packages netutils 1.2.0〜1.3.3(TFTP サーバー) | TFTP サーバーのファイル名処理にパストラバーサルがあり、認証なしの遠隔の攻撃者に想定外のファイルへアクセスされるおそれがあります。攻撃コードは公開済みで修正版は確認できていないため、TFTP サーバーの停止や接続元の制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162752 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162752.json) |
+| 12/31 20:33 | **CVE-2026-159932**<br>WordPress プラグイン Profile Builder 4.1.1 未満 | 入力の無害化が不十分なため、認証なしの遠隔の攻撃者にサイトへ不正なコンテンツを挿入されるおそれがあります。4.1.1 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-159932 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159932.json) |
+| 12/31 20:33 | **CVE-2026-159916**<br>WordPress プラグイン Seriously Simple Podcasting 3.18.2 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。3.18.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159916 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159916.json) |
+| 12/31 20:33 | **CVE-2026-159910**<br>WordPress テーマ Minimalio 1.4.48 未満 | 反射型クロスサイトスクリプティングがあり、細工されたリンクを開いた利用者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.4.48 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159910 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159910.json) |
+| 12/31 20:33 | **CVE-2026-159898**<br>WordPress プラグイン CodeColorer 0.13.1 未満 | リソース消費の制限が不十分なため、認証なしの遠隔の攻撃者にサービス運用妨害(DoS)を引き起こされるおそれがあります。0.13.1 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159898 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159898.json) |
+| 12/31 20:33 | **CVE-2026-159861**<br>WordPress プラグイン WPMobile.App 11.102 未満 | 反射型クロスサイトスクリプティングがあり、細工されたリンクを開いた利用者のブラウザー上で不正なスクリプトを実行されるおそれがあります。11.102 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159861 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159861.json) |
+| 12/31 20:33 | **CVE-2026-159845**<br>WordPress プラグイン Appointment Hour Booking 1.6.20 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.6.20 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159845 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159845.json) |
+| 12/31 20:33 | **CVE-2026-159796**<br>WordPress プラグイン ThemeREX eCommerce Extensions for Elementor 1.0.5 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.0.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159796.json) |
 | 12/31 19:33 | **CVE-2026-162750**<br>InHand Networks IR302 3.5.119 以前 | tcpdump.cgi の iface 引数の処理に OS コマンドインジェクションがあり、遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みのため、早急に 3.5.120 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162750 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162750.json) |
 | 12/31 19:33 | **CVE-2026-159852**<br>WordPress プラグイン SuperFaktura WooCommerce 1.66.2 未満 | 反射型クロスサイトスクリプティングがあり、細工されたリンクを開いた利用者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.66.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159852 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159852.json) |
 | 12/31 19:33 | **CVE-2026-159831**<br>WordPress プラグイン Motors 1.4.132 未満 | 格納型クロスサイトスクリプティングがあり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。1.4.132 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159831.json) |
