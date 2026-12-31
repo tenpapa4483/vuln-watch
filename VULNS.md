@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 07:33(日本時間)
-- 登録: 17085 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 08:32(日本時間)
+- 登録: 17089 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 08:32 | **CVE-2026-163700**<br>LabyMod 4 4.0.0 以上 4.4.12 未満(Windows) | 悪意ある Minecraft サーバーが送るメニュー項目の URL を検証しないため、利用者がその項目をクリックすると外部共有上の不正なファイルが実行されるおそれがあります。4.4.12 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163700.json) |
+| 01/01 08:32 | **CVE-2026-162960**<br>Linksys RE6700 ファームウェア 1.2.07.001 | 中継器の ping 実行処理(mod_form.so)に OS コマンドインジェクションがあり、遠隔から機器上で任意のコマンドを実行されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、管理画面へのアクセス制限や機器の交換を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162960 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162960.json) |
+| 01/01 08:32 | **CVE-2026-162959**<br>SourceCodester School Management System 1.0 | 同梱の Reportico の設定ファイルに認証情報が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、該当の認証情報の変更やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162959 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162959.json) |
+| 01/01 08:32 | **CVE-2026-162958**<br>SourceCodester Employee Payslip Generator 1.2.0 | システム設定の更新処理(SystemSettings.php)にコードインジェクションがあり、遠隔から任意のコードを実行されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、外部公開の停止やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162958 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162958.json) |
 | 01/01 07:33 | **CVE-2026-163708**<br>Expressive Tea @green-tea/core 26.11.0-rc.2 未満 | WebSocket 接続時に Origin を検証しないため、Cookie で認証中の利用者が悪意あるページを開くと、通信内容の読み取りやなりすまし送信をされるおそれがあります。26.11.0-rc.2 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163708 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163708.json) |
 | 01/01 07:33 | **CVE-2026-163699**<br>Krayin CRM(laravel-crm)2.2.9 未満 | ユーザー作成処理の権限確認に不備があり、ユーザー管理権限を持つ非管理者が自分の範囲を超えるアカウントを作成し、他グループのデータにアクセスできるおそれがあります。2.2.9 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-163699 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163699.json) |
 | 01/01 07:33 | **CVE-2026-163697**<br>QuantumNous New API 0.10.8-alpha.1 以上 1.0.0-rc.53 未満 | サブスクリプション利用枠の精算処理に不備があり、認証済みの利用者が残り枠を超えるリクエストを課金されずに使い続けられるおそれがあります。1.0.0-rc.53 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163697 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163697.json) |
