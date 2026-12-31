@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 08:35(日本時間)
-- 登録: 16843 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 09:35(日本時間)
+- 登録: 16846 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 09:35 | **CVE-2026-90774**<br>rustypaste(ファイル共有サーバー)0.18.1 未満 | filename ヘッダーの検証に不備があり、遠隔の相手にアップロード先の外の任意の場所へファイルを書き込まれるおそれがあります。0.18.1 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-90774 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90774.json) |
+| 12/31 09:35 | **CVE-2026-58167**<br>Nightingale(n9e、監視ツール)9.0.0-beta.2 未満 | データソース一覧 API が、一般権限でログインした利用者にも接続先のパスワードやトークン、秘密鍵を平文で返すため、連携先のシステムに侵入されるおそれがあります。9.0.0-beta.2 以降へ更新し、登録済みの認証情報の変更も検討してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-58167 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/58xxx/CVE-2026-58167.json) |
+| 12/31 09:35 | **CVE-2026-56780**<br>Modoboa(メールサーバー管理ツール)2.9.0 未満 | パスワード変更 API の権限確認に不備があり、ドメイン管理者が最上位管理者を含む任意の利用者のパスワードを変更し、アカウントを乗っ取れるおそれがあります。2.9.0 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-56780 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/56xxx/CVE-2026-56780.json) |
 | 12/31 08:35 | **CVE-2026-162416**<br>TOTOLINK EX200 5.2.3c.7200_B20190524 | 無線中継設定の処理(setWiFiRepeaterConfig)にスタックバッファオーバーフローがあり、認証なしの相手に遠隔から機器を停止させられるおそれがあります(攻撃コード公開済み)。修正版の有無をベンダーに確認し、管理画面を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-162416 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162416.json) |
 | 12/31 08:35 | **CVE-2026-162415**<br>Tenda AC18 15.03.05.19(6318) | httpd の formGetDhcpServer にスタックバッファオーバーフローがあり、認証なしの相手に遠隔から機器を停止させられるおそれがあります(攻撃コード公開済み)。修正版の有無をベンダーに確認し、管理画面を外部に公開しないでください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-162415 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162415.json) |
 | 12/31 07:33 | **CVE-2026-162794**<br>Puma(Ruby の Web サーバー)3.8.0 以上 7.2.2 未満、8.0.0〜8.0.2 | 応答を受け取らない接続への書き込みで内部の処理スレッドが止まり、認証なしの相手に他の接続の処理を停滞させられるおそれがあります。7.2.2 または 8.0.3 以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-162794 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162794.json) |
