@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 11:33(日本時間)
-- 登録: 16891 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 12:33(日本時間)
+- 登録: 16901 件 / 悪用確認あり: 296 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 12:33 | **CVE-2027-21410**<br>CyberPanel 3.0.9 未満 | サイト作成の処理に OS コマンドインジェクションがあり、サイト作成権限を持つ利用者(再販業者など)に root 権限でコマンドを実行されるおそれがあります。3.0.9 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2027-21410 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/21xxx/CVE-2027-21410.json) |
+| 12/31 12:33 | **CVE-2027-21409**<br>CyberPanel 3.0.9 未満 | 子ドメイン作成の処理に OS コマンドインジェクションがあり、認証済みのサイト所有者に root 権限でコマンドを実行されるおそれがあります。3.0.9 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2027-21409 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/21xxx/CVE-2027-21409.json) |
+| 12/31 12:33 | **CVE-2026-52352**<br>Casdoor 3.128.0 未満 | 低権限の利用者がスクリプト入りの SVG をアップロードでき、管理者がそのファイルを開くと管理者権限を奪われるおそれがあります。3.128.0 以降へ更新してください。 | 8.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-52352 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52352.json) |
+| 12/31 12:33 | **CVE-2026-52351**<br>ILIAS 8.0 以上 9.20 未満、10.8 未満の 10 系、11.1 未満の 11 系 | MyStaff の一覧画面の並べ替え処理に SQL インジェクションがあり、パスワードハッシュやセッション情報を読み取られ、管理者セッションを乗っ取られるおそれがあります。9.20 / 10.8 / 11.1 以降へ更新してください。 | 9.3 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-52351 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52351.json) |
+| 12/31 12:33 | **CVE-2026-162911**<br>MikoPBX 2021.1.54 以上 2026.12.32 未満 | 細工した発信者番号で着信させるだけで、認証なしの攻撃者がダイヤルプランに命令を注入し、root 権限で OS コマンドを実行できるおそれがあります。2026.12.32 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162911 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162911.json) |
+| 12/31 12:33 | **CVE-2026-162910**<br>MikoPBX 2026.1.223 以上 2026.12.32 未満 | SIP 内線の認証情報を持つ攻撃者が User-Agent にスクリプトを仕込み、管理者が従業員ページを開くと root でのコマンド実行につながるおそれがあります。2026.12.32 以降へ更新してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162910 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162910.json) |
+| 12/31 12:33 | **CVE-2026-162908**<br>Weaviate 1.39.3 未満(Google 連携モジュール) | Google 連携モジュールの apiEndpoint が検証されず、スキーマ書き込み権限またはクエリ権限を持つ利用者に、Google の API キーやアクセストークンを外部へ送信させられるおそれがあります。1.39.3 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-162908 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162908.json) |
+| 12/31 12:33 | **CVE-2026-162560**<br>doramart DoraCMS 1.1.1 以下 | routes/system.js の処理に、遠隔から制限なくファイルをアップロードできる問題があります。攻撃手法は公開済みで、修正版は確認できていないため、アップロード機能へのアクセス制限などを検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162560 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162560.json) |
+| 12/31 12:33 | **CVE-2026-100561**<br>OpenClaw(npm)2026.3.22 以上 2026.8.1 未満 | 許可済みのラッパーコマンドに渡される中身が検査されず、承認なしで任意のコマンドがホスト上の OpenClaw の権限で実行されるおそれがあります。2026.8.1 以降へ更新してください。 | 8.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-100561 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100561.json) |
+| 12/31 12:33 | **CVE-2026-100560**<br>OpenClaw(npm)2026.8.1 未満 | 「常に許可」で承認したコマンドが実行ファイルのパス単位で記憶されるため、macOS/Linux で引数を変えた別の操作が再確認なしに実行されるおそれがあります。2026.8.1 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-100560 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100560.json) |
 | 12/31 11:33 | **CVE-2026-162901**<br>Dolibarr ERP CRM 18.0.0~24.0.4 | Google ログインの処理がメールアドレスの有無を確認しないため、条件がそろうと、Google アカウントを持つ攻撃者に管理者などとしてログインされるおそれがあります。修正版の番号は CVE レコードで確認できないため、Google ログインの停止を検討し、開発元の更新情報を確認してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162901 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162901.json) |
 | 12/31 11:33 | **CVE-2026-162900**<br>Gately(wangwanjie)0.3.0 以上 0.8.3 未満 | GitHub ログインの許可判定が数字だけのユーザー名と許可済みの数値 ID を混同するため、攻撃者に管理コンソールへログインされるおそれがあります。0.8.3 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-162900 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162900.json) |
 | 12/31 11:33 | **CVE-2026-162899**<br>Streama(動画配信サーバー)1.6.0 以上 1.11.5 未満 | プロフィール更新の権限確認に不備があり、ログインできる利用者に、管理者を含む他人のパスワードを変更されアカウントを乗っ取られるおそれがあります。1.11.5 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-162899 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162899.json) |
