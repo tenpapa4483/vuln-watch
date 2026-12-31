@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 12/31 20:33(日本時間)
-- 登録: 16961 件 / 悪用確認あり: 296 件
+- 最終チェック: 12/31 21:34(日本時間)
+- 登録: 16964 件 / 悪用確認あり: 297 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 12/31 21:34 | **CVE-2026-163044**<br>glib-networking 2.78.0 以降(macOS の OpenSSL バックエンド) | macOS で利用者や管理者が明示的に拒否したルート証明書が、信頼済みとして扱われる場合があります。その認証局による証明書を使う攻撃者との TLS 通信を受け入れるおそれがあるため、修正情報を確認し、不要なルート証明書はキーチェーンから削除してください。 | 7.4 (高)<br>v3.1 | 確認されていない | [CVE-2026-163044 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163044.json) |
+| 12/31 21:34 | **CVE-2026-162757**<br>madong-code madong-admin 5.1.6 以前 | 管理 API の認証処理で grant_type の扱いに不備があり、遠隔の攻撃者に認証を不正に通過されるおそれがあります。攻撃手法は公開済みで開発元の応答がないとされているため、管理 API への接続元を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162757 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162757.json) |
+| 12/31 21:34 | **CVE-2026-139824**<br>BORYAZ Filo SSH Yönetim 2.4.1 未満 | プログラム内に固定の認証情報(API キー)が埋め込まれており、平文のパスワードなどの機密情報を読み取られるおそれがあります。2.4.1 以降へ更新し、登録済みの SSH パスワードの変更も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-139824 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139824.json) |
 | 12/31 20:33 | **CVE-2026-162755**<br>HollySys Intelligent Integrated Management and Control Platform 3.2.4 以下 | BasicAuth の認可処理に不備があり、認証なしの遠隔の攻撃者に権限のない操作をされるおそれがあります。攻撃手法は公開済みでベンダーの対応は確認できていないため、外部からのアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162755 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162755.json) |
 | 12/31 20:33 | **CVE-2026-162752**<br>RT-Thread-packages netutils 1.2.0〜1.3.3(TFTP サーバー) | TFTP サーバーのファイル名処理にパストラバーサルがあり、認証なしの遠隔の攻撃者に想定外のファイルへアクセスされるおそれがあります。攻撃コードは公開済みで修正版は確認できていないため、TFTP サーバーの停止や接続元の制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162752 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162752.json) |
 | 12/31 20:33 | **CVE-2026-159932**<br>WordPress プラグイン Profile Builder 4.1.1 未満 | 入力の無害化が不十分なため、認証なしの遠隔の攻撃者にサイトへ不正なコンテンツを挿入されるおそれがあります。4.1.1 以降へ更新してください。 | 8.2 (高)<br>v3.1 | 確認されていない | [CVE-2026-159932 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159932.json) |
@@ -704,7 +707,7 @@
 | 12/30 03:34 | **CVE-2026-161500**<br>Chanjet CRM 1.0 | exporthelp.php の gblOrgID の処理に SQL インジェクションがあり、遠隔からデータベースを不正に操作されるおそれがあります。攻撃手法が公開済みで、ベンダーの応答もないため、外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-161500 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161500.json) |
 | 12/30 03:34 | **CVE-2026-161499**<br>Netis WF2419E 2.2.40982 / 3.2.40537 | 診断ツールの入力値を通じて、遠隔から OS コマンドを実行されるおそれがあります。攻撃手法が公開済みで、ベンダーの応答もないため、管理画面への接続制限や機器の置き換えを検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-161499 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/161xxx/CVE-2026-161499.json) |
 | 12/30 03:34 | **CVE-2026-160796**<br>SellYourSaas(コミット 10a487b より前) | テナントが自身の conf.php に仕込んだ文字列が、運用者によるインスタンス移動時にシェルで実行され、全テナントを管理するホストを乗っ取られるおそれがあります。コミット 10a487b 以降へ更新してください。 | 7.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-160796 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160796.json) |
-| 12/30 03:34 | **CVE-2026-160795**<br>SOPE / SOGo 5.12.14 以前、mailcow-dockerized 2026-12b 未満 | リソース配信処理のパストラバーサルにより、未認証の攻撃者に認証情報を含む設定ファイルなどを読み取られるおそれがあります。mailcow は 2026-12b へ更新し、それ以外は開発元の修正コミットを適用してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160795 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160795.json) |
+| 12/30 03:34 | **CVE-2026-160795**<br>SOPE / SOGo 5.12.14 以前、mailcow-dockerized 2026-12b 未満 | リソース配信処理のパストラバーサルにより、未認証の攻撃者に認証情報を含む設定ファイルなどを読み取られるおそれがあります。mailcow は 2026-12b へ更新し、それ以外は開発元の修正コミットを適用してください。 | 8.7 (高)<br>v4.0 | **悪用確認あり**<br>開発元(mailcow)が 2026-12b のリリース情報で、悪用されているとの報告があると公表 | [CVE-2026-160795 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160795.json) |
 | 12/30 03:34 | **CVE-2026-160794**<br>NUglify 1.24.2 未満 | JavaScript パーサーの再帰に深さの上限がなく、括弧を大量に入れ子にしたコードを処理すると、ホストのプロセスごと異常終了させられるおそれがあります。1.24.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160794 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160794.json) |
 | 12/30 03:34 | **CVE-2026-160793**<br>NUglify 1.24.2 未満 | CSS パーサーの再帰に深さの上限がなく、関数を深く入れ子にした CSS を処理すると、ホストのプロセスごと異常終了させられるおそれがあります。1.24.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160793 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160793.json) |
 | 12/30 03:34 | **CVE-2026-160792**<br>NUglify 1.24.2 未満 | CSS 内のコメントを調べる正規表現の処理量が急増するため、数 KB の細工された CSS で CPU を長時間占有され、サービス不能になるおそれがあります。1.24.2 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-160792 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160792.json) |
