@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 00:33(日本時間)
-- 登録: 17022 件 / 悪用確認あり: 297 件
+- 最終チェック: 01/01 01:40(日本時間)
+- 登録: 17026 件 / 悪用確認あり: 297 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 01:40 | **CVE-2026-162937**<br>Tenda AC15 ファームウェア 15.03.05.19 | DDNS 設定の処理にスタックバッファオーバーフローがあり、未認証の攻撃者に遠隔から機器を停止させられるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、管理画面への外部からの接続を制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162937 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162937.json) |
+| 01/01 01:40 | **CVE-2026-160909**<br>JoomVideos(Joomla 拡張)1.0.0〜6.2.0 | 一部のアップロード・取り込み・埋め込みコードのフォームで、会員権限、ファイル形式、容量制限の確認が漏れており、低い権限の利用者が許可されていないファイルなどを登録できるおそれがあります。6.2.1 以降へ更新してください。 | 9.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-160909 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160909.json) |
+| 01/01 01:40 | **CVE-2026-160905**<br>Astroid Template Framework(Joomla 拡張)3.1.0〜4.0.2 | ウィジェットのリンク先の形式が検査されないため、ウィジェットを編集できる利用者が不正なリンクを保存し、それを開いた閲覧者のブラウザでスクリプトを実行させるおそれがあります。4.0.3 以降へ更新してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2026-160905 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160905.json) |
+| 01/01 01:40 | **CVE-2026-160904**<br>Astroid Template Framework(Joomla 拡張)3.1.0〜4.0.2 | Map ウィジェットのタイトルなどが無害化されずに出力されるため、高い権限を持つ利用者などが仕込んだスクリプトが閲覧者のブラウザで実行されるおそれがあります。4.0.3 以降へ更新してください。 | 8.4 (高)<br>v4.0 | 確認されていない | [CVE-2026-160904 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160904.json) |
 | 01/01 00:33 | **CVE-2026-163578**<br>Jpom 2.10.38 以上 2.11.17 未満 | ワークスペースの権限確認の不備により、スクリプト編集権限を持つログイン済みの利用者が、他のワークスペースのノードへ不正なスクリプトを書き込んだり、スクリプトを削除したりできるおそれがあります。2.11.17 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163578 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163578.json) |
 | 01/01 00:33 | **CVE-2026-163563**<br>Cube-studio 2026.11.01 未満 | 権限確認の欠落により、管理者でないログイン済みの利用者が他テナントの Pod のログや情報を閲覧し、ログに含まれる認証情報や API トークンを入手できるおそれがあります。2026.11.01 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-163563 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163563.json) |
 | 12/31 23:33 | **CVE-2026-162766**<br>Dataelement BiSheng 2.6.0-fix2 | 公開 API の利用者取得処理に認証の欠落があり、user_id の操作により未認証の攻撃者に遠隔から不正に操作されるおそれがあります。攻撃手法は公開済みで修正版の記載がないため、API への外部からの接続を制限してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162766 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162766.json) |
