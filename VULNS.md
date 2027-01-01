@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 08:32(日本時間)
-- 登録: 17089 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 09:33(日本時間)
+- 登録: 17099 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 09:33 | **CVE-2026-163734**<br>webbrowser(Rust クレート)1.2.2 未満(Unix 系) | BROWSER 環境変数のテンプレートに URL を埋め込む処理に不備があり、細工された URL を開くとブラウザーに任意の起動オプションを渡され、通信を攻撃者のプロキシへ向けられるなどのおそれがあります。1.2.2 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163734 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163734.json) |
+| 01/01 09:33 | **CVE-2026-163733**<br>burn-ndarray(Rust クレート)0.17.0 以上 0.22.0-pre.3 未満 | 重みファイルの読み込み時にデータ長を検証しないため、細工されたファイルを読み込むと範囲外のメモリの読み書きが起きるおそれがあります。0.22.0-pre.3 以降へ更新し、信頼できない重みファイルを読み込まないでください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163733 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163733.json) |
+| 01/01 09:33 | **CVE-2026-163731**<br>uFTP 4.2.0 未満 | 一覧取得の処理中に別の一覧要求を送ると解放済みメモリが参照され、ログイン済みの利用者にサーバーを異常終了させられたり、メモリ内容を読み取られたりするおそれがあります。4.2.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163731 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163731.json) |
+| 01/01 09:33 | **CVE-2026-163730**<br>uFTP 4.2.0 未満 | ファイル記述子の初期化と解放に不備があり、ログイン済みの攻撃者が他の利用者のセッションになりすまして FTP コマンドを実行するおそれがあります。4.2.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163730 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163730.json) |
+| 01/01 09:33 | **CVE-2026-163725**<br>uFTP 4.2.0 未満 | ディレクトリ一覧の処理にスタックバッファオーバーフローがあり、ログイン済みの利用者が非常に長いパスを一覧表示させると、異常終了やメモリ破壊を起こすおそれがあります。4.2.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163725 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163725.json) |
+| 01/01 09:33 | **CVE-2026-163723**<br>uFTP 4.2.0 未満 | ホームディレクトリ内に操作を制限する処理に不備があり、ログイン済みの利用者に範囲外のファイルを閲覧、上書き、削除されるおそれがあります。4.2.0 以降へ更新してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163723 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163723.json) |
+| 01/01 09:33 | **CVE-2026-163721**<br>uFTP 4.2.0 未満 | SITE CHMOD コマンドにパストラバーサルがあり、ログイン済みの利用者にホームディレクトリ外のファイルの権限や所有者を変更されるおそれがあります。CVE 情報では 4.2.0 以降への更新が案内されていますが、説明文には 4.2.0 も影響を受けるとの記載があるため、更新後も動作を確認してください。 | 8.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163721 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163721.json) |
+| 01/01 09:33 | **CVE-2026-163720**<br>uFTP 4.2.0 未満 | データ接続用スレッドの処理に競合状態があり、ログイン済みの利用者が接続コマンドを連続送信すると、二重解放などのメモリ破壊やサーバーの異常終了を起こすおそれがあります。4.2.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163720 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163720.json) |
+| 01/01 09:33 | **CVE-2026-163719**<br>uFTP 4.2.0 未満 | 接続タイムアウトの判定に不備があり、認証なしの遠隔の第三者に接続枠をすべて占有され、新規の利用者が接続できなくなるおそれがあります。4.2.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163719 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163719.json) |
+| 01/01 09:33 | **CVE-2026-163718**<br>uFTP 4.2.0 未満 | TLS ネゴシエーション中に切断された接続の扱いに不備があり、認証なしの遠隔の第三者に CPU を使い切られ、サービス停止に至るおそれがあります。4.2.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163718 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163718.json) |
 | 01/01 08:32 | **CVE-2026-163700**<br>LabyMod 4 4.0.0 以上 4.4.12 未満(Windows) | 悪意ある Minecraft サーバーが送るメニュー項目の URL を検証しないため、利用者がその項目をクリックすると外部共有上の不正なファイルが実行されるおそれがあります。4.4.12 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-163700 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163700.json) |
 | 01/01 08:32 | **CVE-2026-162960**<br>Linksys RE6700 ファームウェア 1.2.07.001 | 中継器の ping 実行処理(mod_form.so)に OS コマンドインジェクションがあり、遠隔から機器上で任意のコマンドを実行されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、管理画面へのアクセス制限や機器の交換を検討してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-162960 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162960.json) |
 | 01/01 08:32 | **CVE-2026-162959**<br>SourceCodester School Management System 1.0 | 同梱の Reportico の設定ファイルに認証情報が固定値で埋め込まれており、遠隔の第三者に悪用されるおそれがあります。攻撃手法は公開済みで、修正版の情報は CVE 情報に記載がないため、該当の認証情報の変更やアクセス制限を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-162959 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162959.json) |
