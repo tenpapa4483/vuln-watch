@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 20:33(日本時間)
-- 登録: 17131 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 21:33(日本時間)
+- 登録: 17132 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 21:33 | **CVE-2027-26722**<br>WordPress プラグイン Top 10(WebberZone) 4.8.1 未満 | SQL文の組み立て時の無害化が不十分で、低い権限でログインできる攻撃者にデータベースの情報を読み取られるおそれがあります(ブラインドSQLインジェクション)。4.8.1 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2027-26722 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26722.json) |
 | 01/01 20:33 | **CVE-2026-159999**<br>WordPress プラグイン KiviCare(Iqonic Design) 4.5.7 未満 | クロスサイトリクエストフォージェリ対策が不足しており、ログイン中の利用者が攻撃者の用意したページを開くと、意図しない操作を実行されるおそれがあります。4.5.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159999 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159999.json) |
 | 01/01 20:33 | **CVE-2026-159995**<br>WordPress プラグイン Subscriptions for WooCommerce by Sublium 1.3.0 未満 | クロスサイトリクエストフォージェリ対策が不足しており、ログイン中の利用者が攻撃者の用意したページを開くと、意図しない操作を実行されるおそれがあります。1.3.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159995 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159995.json) |
 | 01/01 20:33 | **CVE-2026-159985**<br>WordPress プラグイン WDesignkit(POSIMYTH) 2.9.1 未満 | コード生成の制御不備により、低い権限でログインした攻撃者に、利用者の操作を介してサーバー上で任意のコードを実行されるおそれがあります。2.9.1 以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-159985 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159985.json) |
