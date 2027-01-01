@@ -2,12 +2,19 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 07:34(日本時間)
-- 登録: 17207 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 08:33(日本時間)
+- 登録: 17214 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 08:33 | **CVE-2026-97727**<br>ONLYOFFICE Document Server 10.0.0 未満 | 保存処理で使うファイルパスの検証が不十分なため、未認証の攻撃者に遠隔からサーバー上の任意の場所へファイルを書き込まれ、侵害の拡大につながるおそれがあります。10.0.0 以降へ更新してください。 | 8.6 (高)<br>v3.1 | 確認されていない | [CVE-2026-97727 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97727.json) |
+| 01/02 08:33 | **CVE-2026-79991**<br>Craft CMS 5.0.0-RC1〜5.10.13 未満 | GraphQL のエントリー変更処理でサイト単位の権限確認が不足しており、あるサイト用のトークンを持つ攻撃者に許可範囲外のサイトのエントリーを操作されるおそれがあります。5.10.13 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-79991 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79991.json) |
+| 01/02 08:33 | **CVE-2026-79990**<br>Craft CMS 5.0.0-RC1〜5.10.11 未満 | GraphQL のエントリー変更処理でサイト単位の権限が確認されず、あるサイト用のトークンを持つ攻撃者に別サイトのエントリーを作成・改変・削除されるおそれがあります。5.10.11 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-79990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79990.json) |
+| 01/02 08:33 | **CVE-2026-79989**<br>Craft CMS 5.0.0-RC1〜5.10.8 未満 | 認証済みの利用者が現在のパスワードを入力せずに自分のパスワードを変更でき、ユーザー編集権限があれば本来許可されない他人のパスワードも変更できるため、アカウントを乗っ取られるおそれがあります。5.10.8 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-79989 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79989.json) |
+| 01/02 08:33 | **CVE-2026-79987**<br>Craft CMS 5.8.0〜5.10.13 未満 | 管理画面へのアクセス権だけを持つ非管理者の利用者に、サーバー上で任意の OS コマンドを実行されるおそれがあります。5.10.13 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-79987 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/79xxx/CVE-2026-79987.json) |
+| 01/02 08:33 | **CVE-2026-78416**<br>Craft CMS 4.0.0-RC1〜4.18.2 未満、5.0.0-RC1〜5.10.6 未満 | 管理画面の要素検索条件で入力の無害化を回避でき、認証済みの利用者にサーバー上で任意のコマンドを実行されるおそれがあります。4.18.2 または 5.10.6 以降へ更新してください。 | 8.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-78416 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/78xxx/CVE-2026-78416.json) |
+| 01/02 08:33 | **CVE-2025-70291**<br>Denx U-Boot 2026.04 未満 | mv コマンドの長さチェック漏れによりヒープバッファオーバーフローが起き、U-Boot シェルを操作できる攻撃者に OS 起動前の段階でコードを実行されるおそれがあります。2026.04 以降へ更新し、シェルへのアクセスを制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2025-70291 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/70xxx/CVE-2025-70291.json) |
 | 01/02 07:34 | **CVE-2026-163805**<br>code-projects Concert Hall 1.0 | ajax_php/myConcert_Get_BookedSeats.php の serverEvent・serverDate・serverVenue に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースを読み取り・改ざんされるおそれがあります。攻撃コードが公開済みです。修正版の情報は確認できていないため、外部公開を避け、入力処理の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163805.json) |
 | 01/02 07:34 | **CVE-2026-163804**<br>code-projects Concert Hall 1.0 | ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.php の serverHall_Id に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースを読み取り・改ざんされるおそれがあります。攻撃コードが公開済みです。修正版の情報は確認できていないため、外部公開を避け、入力処理の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163804 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163804.json) |
 | 01/02 07:34 | **CVE-2026-163803**<br>averygan ReClip コミット 1d161d15 以前(ローリングリリース) | app.py の情報取得・プレイリスト・ダウンロード用 API で url 引数の検証が不十分なため、未認証の攻撃者に遠隔から引数を注入されるおそれがあります。CVE 情報の時点で修正のプルリクエストは未承認のため、取り込み状況を確認し、それまでは外部に公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163803.json) |
