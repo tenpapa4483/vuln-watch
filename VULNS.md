@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 04:32(日本時間)
-- 登録: 17198 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 05:33(日本時間)
+- 登録: 17201 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 05:33 | **CVE-2026-163990**<br>LiteSpeed Web Server Enterprise 6.3.7 より前、OpenLiteSpeed 1.9.3 より前 | root で動作する lscgid のログ出力先を .htaccess から変更でき、CGI を実行できる利用者に root 権限を奪われるおそれがあります。共有ホスティングでは特に注意が必要です。Enterprise は 6.3.7 以降、OpenLiteSpeed は 1.9.3 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-163990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163990.json) |
+| 01/02 05:33 | **CVE-2026-162597**<br>WordPress プラグイン All-in-One Video Gallery 5.5.0 より前 | リソース消費の制限が不十分で、未認証の攻撃者に遠隔からサービス運用妨害(DoS)を起こされるおそれがあります。5.5.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162597 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162597.json) |
+| 01/02 05:33 | **CVE-2026-156503**<br>WordPress プラグイン TranslatePress 3.4.3 以下 | パスワード再設定メールの内容が翻訳辞書に保存され、trp-ajax.php 経由で未認証の攻撃者に読み取られるため、管理者を含むアカウントを乗っ取られるおそれがあります。主に Apache 上の標準構成で翻訳言語を設定したサイトが対象です。3.4.3 より新しい修正版の有無を確認して更新し、それまでは無効化も検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156503 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156503.json) |
 | 01/02 04:32 | **CVE-2026-162599**<br>WordPress プラグイン RepairBuddy (computer-repair-shop) 4.1248 より前 | 格納型クロスサイトスクリプティングがあり、未認証の攻撃者が仕込んだスクリプトを、サイトの閲覧者や管理者のブラウザーで実行されるおそれがあります。4.1248 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162599.json) |
 | 01/02 03:33 | **CVE-2027-26761**<br>drag-drop-content-types-strapi5 1.1.2 より前(Strapi 5 用プラグイン) | 並べ替え API の絞り込み条件の検証不備により、管理画面にログインできる利用者に、関連する管理者ユーザーの非公開項目を読み取られるおそれがあります。1.1.2 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2027-26761 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26761.json) |
 | 01/02 03:33 | **CVE-2027-26760**<br>drag-drop-content-types-strapi5 1.1.1 より前(Strapi 5 用プラグイン) | 管理用の並べ替え API に認証がなく、第三者に管理者のパスワードリセット用トークンを読み取られ、管理者アカウントを乗っ取られるおそれがあります。関連する CVE-2027-26761 も修正された 1.1.2 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2027-26760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26760.json) |
