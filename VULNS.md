@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 06:32(日本時間)
-- 登録: 17203 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 07:34(日本時間)
+- 登録: 17207 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 07:34 | **CVE-2026-163805**<br>code-projects Concert Hall 1.0 | ajax_php/myConcert_Get_BookedSeats.php の serverEvent・serverDate・serverVenue に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースを読み取り・改ざんされるおそれがあります。攻撃コードが公開済みです。修正版の情報は確認できていないため、外部公開を避け、入力処理の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163805 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163805.json) |
+| 01/02 07:34 | **CVE-2026-163804**<br>code-projects Concert Hall 1.0 | ajax_php/myConcert_Get_Hall_SeatsValue_toDraw.php の serverHall_Id に SQL インジェクションがあり、未認証の攻撃者に遠隔からデータベースを読み取り・改ざんされるおそれがあります。攻撃コードが公開済みです。修正版の情報は確認できていないため、外部公開を避け、入力処理の修正を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163804 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163804.json) |
+| 01/02 07:34 | **CVE-2026-163803**<br>averygan ReClip コミット 1d161d15 以前(ローリングリリース) | app.py の情報取得・プレイリスト・ダウンロード用 API で url 引数の検証が不十分なため、未認証の攻撃者に遠隔から引数を注入されるおそれがあります。CVE 情報の時点で修正のプルリクエストは未承認のため、取り込み状況を確認し、それまでは外部に公開しないでください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163803 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163803.json) |
+| 01/02 07:34 | **CVE-2026-163802**<br>D-Link DCS-932L(ネットワークカメラ)ファームウェア 1.14.04 | /bin/alphapd の websKernalParameter 関数に OS コマンドインジェクションがあり、未認証の攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みです。D-Link の修正情報を確認し、それまではインターネットから到達できないようにアクセスを制限してください。 | 10.0 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163802 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163802.json) |
 | 01/02 06:32 | **CVE-2026-163801**<br>D-Link DAP-1360 ファームウェア 6.15E.UB01(サポート終了製品) | /cgi-bin/webproc にスタックバッファオーバーフローがあり、未認証の攻撃者に遠隔から機器を停止させられるおそれがあります。攻撃コードが公開済みで、サポート終了製品のため修正版は期待できません。機器の交換を検討し、それまでは管理画面へのアクセスを制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163801.json) |
 | 01/02 06:32 | **CVE-2026-163799**<br>D-Link DAP-1360 ファームウェア 6.08b01、6.15E.UB01(サポート終了製品) | 管理画面の /cgi-bin/webupg に OS コマンドインジェクションがあり、低い権限でログインできる攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、サポート終了製品のため修正版は期待できません。機器の交換を検討し、それまでは管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163799 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163799.json) |
 | 01/02 05:33 | **CVE-2026-163990**<br>LiteSpeed Web Server Enterprise 6.3.7 より前、OpenLiteSpeed 1.9.3 より前 | root で動作する lscgid のログ出力先を .htaccess から変更でき、CGI を実行できる利用者に root 権限を奪われるおそれがあります。共有ホスティングでは特に注意が必要です。Enterprise は 6.3.7 以降、OpenLiteSpeed は 1.9.3 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-163990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163990.json) |
