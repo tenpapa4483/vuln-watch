@@ -2,12 +2,13 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 03:33(日本時間)
-- 登録: 17197 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 04:32(日本時間)
+- 登録: 17198 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 04:32 | **CVE-2026-162599**<br>WordPress プラグイン RepairBuddy (computer-repair-shop) 4.1248 より前 | 格納型クロスサイトスクリプティングがあり、未認証の攻撃者が仕込んだスクリプトを、サイトの閲覧者や管理者のブラウザーで実行されるおそれがあります。4.1248 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162599 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162599.json) |
 | 01/02 03:33 | **CVE-2027-26761**<br>drag-drop-content-types-strapi5 1.1.2 より前(Strapi 5 用プラグイン) | 並べ替え API の絞り込み条件の検証不備により、管理画面にログインできる利用者に、関連する管理者ユーザーの非公開項目を読み取られるおそれがあります。1.1.2 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2027-26761 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26761.json) |
 | 01/02 03:33 | **CVE-2027-26760**<br>drag-drop-content-types-strapi5 1.1.1 より前(Strapi 5 用プラグイン) | 管理用の並べ替え API に認証がなく、第三者に管理者のパスワードリセット用トークンを読み取られ、管理者アカウントを乗っ取られるおそれがあります。関連する CVE-2027-26761 も修正された 1.1.2 以降へ更新してください。 | 9.3 (緊急)<br>v4.0 | 確認されていない | [CVE-2027-26760 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26760.json) |
 | 01/02 03:33 | **CVE-2027-26759**<br>AudioBookRequest 2.0.4 より前 | 再起動直後に初期設定用の API が認証なしで使える状態になり、第三者に管理者アカウントを作られたり、認証を無効にされたりするおそれがあります。2.0.4 以降へ更新してください。 | 9.2 (緊急)<br>v4.0 | 確認されていない | [CVE-2027-26759 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26759.json) |
