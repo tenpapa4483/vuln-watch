@@ -2,12 +2,15 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/01 22:32(日本時間)
-- 登録: 17132 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/01 23:33(日本時間)
+- 登録: 17135 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/01 23:33 | **CVE-2026-163877**<br>Lunalytics 0.10.23 以前 | 権限更新処理の認可不備により、所有者ではない管理者に所有者の権限を書き換えられ、所有者が管理機能から締め出されるおそれがあります。修正版の有無を開発元で確認し、それまでは管理者権限の付与を信頼できる利用者に限ってください。 | 7.0 (高)<br>v4.0 | 確認されていない | [CVE-2026-163877 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163877.json) |
+| 01/01 23:33 | **CVE-2026-160013**<br>WordPress プラグイン Contest Gallery 35.0.3 未満 | コード生成の制御不備により、低い権限でログインできる攻撃者にサーバー上で任意のコードを実行されるおそれがあります。35.0.3 以降へ更新してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-160013 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160013.json) |
+| 01/01 23:33 | **CVE-2026-148696**<br>eMudhra emBridge(Windows 5.9.4.1、macOS 3.2.7.0、Ubuntu / Red Hat 3.3.1.0) | TLS 証明書の秘密鍵などが配布パッケージに埋め込まれており、鍵を取り出した攻撃者に正規の emBridge サービスになりすまされ、通信の盗聴や改ざんを受けるおそれがあります。最新版へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-148696 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148696.json) |
 | 01/01 21:33 | **CVE-2027-26722**<br>WordPress プラグイン Top 10(WebberZone) 4.8.1 未満 | SQL文の組み立て時の無害化が不十分で、低い権限でログインできる攻撃者にデータベースの情報を読み取られるおそれがあります(ブラインドSQLインジェクション)。4.8.1 以降へ更新してください。 | 8.5 (高)<br>v3.1 | 確認されていない | [CVE-2027-26722 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26722.json) |
 | 01/01 20:33 | **CVE-2026-159999**<br>WordPress プラグイン KiviCare(Iqonic Design) 4.5.7 未満 | クロスサイトリクエストフォージェリ対策が不足しており、ログイン中の利用者が攻撃者の用意したページを開くと、意図しない操作を実行されるおそれがあります。4.5.7 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159999 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159999.json) |
 | 01/01 20:33 | **CVE-2026-159995**<br>WordPress プラグイン Subscriptions for WooCommerce by Sublium 1.3.0 未満 | クロスサイトリクエストフォージェリ対策が不足しており、ログイン中の利用者が攻撃者の用意したページを開くと、意図しない操作を実行されるおそれがあります。1.3.0 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159995 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159995.json) |
