@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 05:33(日本時間)
-- 登録: 17201 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 06:32(日本時間)
+- 登録: 17203 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 06:32 | **CVE-2026-163801**<br>D-Link DAP-1360 ファームウェア 6.15E.UB01(サポート終了製品) | /cgi-bin/webproc にスタックバッファオーバーフローがあり、未認証の攻撃者に遠隔から機器を停止させられるおそれがあります。攻撃コードが公開済みで、サポート終了製品のため修正版は期待できません。機器の交換を検討し、それまでは管理画面へのアクセスを制限してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163801 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163801.json) |
+| 01/02 06:32 | **CVE-2026-163799**<br>D-Link DAP-1360 ファームウェア 6.08b01、6.15E.UB01(サポート終了製品) | 管理画面の /cgi-bin/webupg に OS コマンドインジェクションがあり、低い権限でログインできる攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、サポート終了製品のため修正版は期待できません。機器の交換を検討し、それまでは管理画面へのアクセスを制限してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163799 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163799.json) |
 | 01/02 05:33 | **CVE-2026-163990**<br>LiteSpeed Web Server Enterprise 6.3.7 より前、OpenLiteSpeed 1.9.3 より前 | root で動作する lscgid のログ出力先を .htaccess から変更でき、CGI を実行できる利用者に root 権限を奪われるおそれがあります。共有ホスティングでは特に注意が必要です。Enterprise は 6.3.7 以降、OpenLiteSpeed は 1.9.3 以降へ更新してください。 | 7.7 (高)<br>v4.0 | 確認されていない | [CVE-2026-163990 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163990.json) |
 | 01/02 05:33 | **CVE-2026-162597**<br>WordPress プラグイン All-in-One Video Gallery 5.5.0 より前 | リソース消費の制限が不十分で、未認証の攻撃者に遠隔からサービス運用妨害(DoS)を起こされるおそれがあります。5.5.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-162597 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162597.json) |
 | 01/02 05:33 | **CVE-2026-156503**<br>WordPress プラグイン TranslatePress 3.4.3 以下 | パスワード再設定メールの内容が翻訳辞書に保存され、trp-ajax.php 経由で未認証の攻撃者に読み取られるため、管理者を含むアカウントを乗っ取られるおそれがあります。主に Apache 上の標準構成で翻訳言語を設定したサイトが対象です。3.4.3 より新しい修正版の有無を確認して更新し、それまでは無効化も検討してください。 | 9.8 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-156503 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156503.json) |
