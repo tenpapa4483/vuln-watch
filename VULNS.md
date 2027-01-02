@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 11:33(日本時間)
-- 登録: 17217 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 12:33(日本時間)
+- 登録: 17221 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 12:33 | **CVE-2026-82374**<br>ZNC(IRC バウンサー)1.7.0〜1.10.3 未満(crypt モジュール) | crypt モジュールに NULL ポインター参照の不具合があり、接続先の IRC サーバーからの通信をきっかけに ZNC が異常終了するおそれがあります。1.10.3 以降へ更新し、それまでは信頼できない IRC サーバーへの接続を避けてください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-82374 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82374.json) |
+| 01/02 12:33 | **CVE-2026-82373**<br>ZNC(IRC バウンサー)1.10.3 未満 | モジュールのアンロード時に解放済みメモリーを参照する不具合があり、管理権限のない一般利用者の操作がきっかけで、サービスの停止などを起こされるおそれがあります。1.10.3 以降へ更新してください。 | 8.5 (高)<br>v4.0 | 確認されていない | [CVE-2026-82373 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/82xxx/CVE-2026-82373.json) |
+| 01/02 12:33 | **CVE-2026-52076**<br>Cesanta Mongoose 7.22 未満(CYW Wi-Fi SPI ドライバー使用時) | Wi-Fi チップ用 SPI ドライバーの送信処理で、パディングの書き込み位置の計算を誤り、512バイト以上の送信時にバッファーの外側へ書き込むおそれがあります。メモリー破壊により機器の動作が改変されうるため、該当ドライバーを使う組み込み機器では 7.22 以降へ更新してください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-52076 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52076.json) |
+| 01/02 12:33 | **CVE-2026-163808**<br>deic-dk user_group_admin コミット 528ee709 以前(ローリングリリース) | external_collaborator_signup.php の CheckGroup 関数で Password 引数の扱いに不備があり、未認証の攻撃者に遠隔から OS コマンドを注入されるおそれがあります。攻撃コードが公開済みで、開発元はアプリ自体を近く廃止するとしているため、利用中の場合は停止や移行を検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163808 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163808.json) |
 | 01/02 11:33 | **CVE-2026-52074**<br>Cesanta Mongoose 7.22 未満(CYW Wi-Fi SDIO ドライバー使用時) | Wi-Fi チップ用 SDIO ドライバーの受信処理で、読み取り長をブロック単位に切り上げた結果が固定長バッファーを超え、隣接メモリーへ最大63バイト書き込まれるおそれがあります。メモリー破壊により機器の停止や動作の改変につながりうるため、該当ドライバーを使う組み込み機器では 7.22 以降へ更新してください。 | 7.7 (高)<br>v3.1 | 確認されていない | [CVE-2026-52074 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52074.json) |
 | 01/02 10:32 | **CVE-2026-52057**<br>Cesanta Mongoose 7.22 未満(内蔵 TLS スタック) | 証明書の DER データを再帰処理する際に深さの上限がなく、細工された証明書を TLS ハンドシェイク中に送られると、遠隔からスタックオーバーフローを起こされてプロセスが異常終了するおそれがあります。7.22 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-52057 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52057.json) |
 | 01/02 09:32 | **CVE-2026-43923**<br>Hare 標準ライブラリ(Linux)0.26.0.1 未満 | SUID/SGID などの特権付きで起動する際に標準入出力の記述子が開いているか確認されず、ローカルの攻撃者に、特権プログラムが開いたファイルを昇格した権限で読み書きさせられるおそれがあります。0.26.0.1 以降へ更新し、Hare 製の SUID/SGID プログラムを再ビルドしてください。 | 7.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-43923 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/43xxx/CVE-2026-43923.json) |
