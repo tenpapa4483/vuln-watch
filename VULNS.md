@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 15:32(日本時間)
-- 登録: 17234 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 16:33(日本時間)
+- 登録: 17236 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 16:33 | **CVE-2026-164012**<br>Northstar Web Browser 1.0.16 より前 | 細工されたページがファイル入力欄の属性フィルターを回避し、利用者の端末内のファイルを読み取るおそれがあります。修正済みの 1.0.16 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-164012 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/164xxx/CVE-2026-164012.json) |
+| 01/02 16:33 | **CVE-2026-163817**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | /htdocs/cgibin に領域外書き込みの不備があり、低い権限を持つ攻撃者に遠隔から悪用され、機器に重大な影響が及ぶおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、外部からの管理アクセスを遮断し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163817 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/858be2f2b2098cfd9de7910766e8a2c161053b1c/cves/2026/163xxx/CVE-2026-163817.json) |
 | 01/02 16:32 | **CVE-2026-163816**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | Web 管理画面の処理(/htdocs/cgibin)に NULL ポインタ参照の不備があり、認証なしの遠隔攻撃者によってサービスを停止させられるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163816 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163816.json) |
 | 01/02 15:32 | **CVE-2026-163815**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | WAN 処理部に OS コマンドインジェクションの不備があり、低い権限を持つ攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、外部からの管理アクセスを遮断し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163815 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163815.json) |
 | 01/02 15:32 | **CVE-2026-163814**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | SEAMA 形式のファームウェアアップロード処理(/htdocs/cgibin)にファイルインクルードの不備があり、低い権限を持つ攻撃者に遠隔から悪用され、機器に重大な影響が及ぶおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163814.json) |
