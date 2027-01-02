@@ -3,11 +3,12 @@
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
 - 最終チェック: 01/02 15:32(日本時間)
-- 登録: 17233 件 / 悪用確認あり: 298 件
+- 登録: 17234 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 16:32 | **CVE-2026-163816**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | Web 管理画面の処理(/htdocs/cgibin)に NULL ポインタ参照の不備があり、認証なしの遠隔攻撃者によってサービスを停止させられるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163816 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163816.json) |
 | 01/02 15:32 | **CVE-2026-163815**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | WAN 処理部に OS コマンドインジェクションの不備があり、低い権限を持つ攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、外部からの管理アクセスを遮断し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163815 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163815.json) |
 | 01/02 15:32 | **CVE-2026-163814**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | SEAMA 形式のファームウェアアップロード処理(/htdocs/cgibin)にファイルインクルードの不備があり、低い権限を持つ攻撃者に遠隔から悪用され、機器に重大な影響が及ぶおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163814.json) |
 | 01/02 13:32 | **CVE-2027-26777**<br>Phase Console 2.88.0 より前 | GraphQL の savedCredentials クエリの権限確認に不備があり、Developer 権限の利用者に AWS や GitHub、Azure などの連携用認証情報を平文で読み取られるおそれがあります。2.88.0 以降へ更新し、必要に応じて認証情報を再発行してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2027-26777 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26777.json) |
