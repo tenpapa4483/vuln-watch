@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 17:33(日本時間)
-- 登録: 17236 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 18:32(日本時間)
+- 登録: 17240 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 18:32 | **CVE-2026-163821**<br>koala-framework 5.4 以前 | Kwf_Srpc の Server.php に安全でないデシリアライズの不備があり、未認証の攻撃者に遠隔から細工したデータを処理させられるおそれがあります。開発元の修正パッチ(コミット f0284fe4)を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163821 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163821.json) |
+| 01/02 18:32 | **CVE-2026-163818**<br>TRENDnet TEW-751DR ファームウェア 1.03B03 | /htdocs/webinc/fatlady.php に認証の欠落があり、遠隔の攻撃者に認証なしで機能を悪用されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163818 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163818.json) |
+| 01/02 18:32 | **CVE-2026-162616**<br>WordPress プラグイン GS Testimonial Slider 3.4.3 より前 | 入力値の無害化が不十分な格納型 XSS で、未認証の攻撃者が仕込んだスクリプトを、操作した利用者のブラウザーで実行されるおそれがあります。修正済みの 3.4.3 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162616 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162616.json) |
+| 01/02 18:32 | **CVE-2026-103608**<br>Bouncy Castle for Java (bcpg) 1.71〜1.87 より前、LTS 2.73.14 より前、FIPS (bcpg-fips) 1.0.15 / 2.0.15 / 2.1.15 より前 | OpenPGP 証明書の統合処理の効率が悪く、大量の署名を付けた証明書を読み込ませることで、処理を長時間占有されサービス停止に陥るおそれがあります。修正版(1.87、LTS 2.73.14、bcpg-fips 1.0.15 / 2.0.15 / 2.1.15)以降へ更新してください。 | 8.2 (高)<br>v4.0 | 確認されていない | [CVE-2026-103608 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103608.json) |
 | 01/02 16:33 | **CVE-2026-164012**<br>Northstar Web Browser 1.0.16 より前 | 細工されたページがファイル入力欄の属性フィルターを回避し、利用者の端末内のファイルを読み取るおそれがあります。修正済みの 1.0.16 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-164012 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/164xxx/CVE-2026-164012.json) |
 | 01/02 16:33 | **CVE-2026-163817**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | /htdocs/cgibin に領域外書き込みの不備があり、低い権限を持つ攻撃者に遠隔から悪用され、機器に重大な影響が及ぶおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、外部からの管理アクセスを遮断し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163817 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/858be2f2b2098cfd9de7910766e8a2c161053b1c/cves/2026/163xxx/CVE-2026-163817.json) |
 | 01/02 16:32 | **CVE-2026-163816**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | Web 管理画面の処理(/htdocs/cgibin)に NULL ポインタ参照の不備があり、認証なしの遠隔攻撃者によってサービスを停止させられるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-163816 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163816.json) |
