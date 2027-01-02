@@ -2,12 +2,16 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 21:32(日本時間)
-- 登録: 17253 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 22:33(日本時間)
+- 登録: 17257 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 22:33 | **CVE-2026-163833**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | Boa の formUploadConfig に OS コマンドインジェクションの不備があり、ログイン可能な遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、ベンダーの更新情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163833 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163833.json) |
+| 01/02 22:33 | **CVE-2026-163832**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | tftpd に認証欠如の不備があり、遠隔の第三者に認証なしで機能を悪用されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、TFTP への外部アクセスを遮断し、ベンダーの更新情報を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163832 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163832.json) |
+| 01/02 22:33 | **CVE-2026-163831**<br>TOTOLINK EX200 ファームウェア 4.0.3c.131_B20210119 | cstecgi.cgi の telnet_enabled の処理に認証欠如の不備があり、遠隔の第三者に認証なしで機器を操作されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面を外部に公開せず、機器の交換も検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163831.json) |
+| 01/02 22:33 | **CVE-2026-152232**<br>Gleam 1.18.0 以上 1.20.0 より前 | 署名付きパッケージ情報の名前を照合しない不備があり、通信を改ざんできる攻撃者に、依存パッケージを別のものへすり替えられるおそれがあります。1.20.0 以降へ更新してください。 | 7.6 (高)<br>v4.0 | 確認されていない | [CVE-2026-152232 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152232.json) |
 | 01/02 21:32 | **CVE-2026-163830**<br>TOTOLINK N600R ファームウェア 4.3.0cu.7866_B20220506 | cstecgi.cgi の UploadCustomModule に認証欠如の不備があり、遠隔の第三者に認証なしで機能を操作されるおそれがあります。攻撃手法が公開済みのため、管理画面を外部に公開せず、修正版の有無をベンダー情報で確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163830 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163830.json) |
 | 01/02 21:32 | **CVE-2026-163045**<br>WordPress プラグイン Product Input Fields for WooCommerce 2.2.0 より前 | 格納型クロスサイトスクリプティングの不備があり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。2.2.0 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-163045 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163045.json) |
 | 01/02 21:32 | **CVE-2026-144051**<br>WordPress プラグイン Ultimate Blocks 3.7.0 以前 | 格納型クロスサイトスクリプティングの不備があり、閲覧者のブラウザー上で不正なスクリプトを実行されるおそれがあります。3.7.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144051 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144051.json) |
