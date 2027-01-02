@@ -2,12 +2,22 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 18:32(日本時間)
-- 登録: 17240 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 19:33(日本時間)
+- 登録: 17250 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 19:33 | **CVE-2026-163822**<br>koala-framework 5.4 以前 | Kwf/Util/Apc.php の dispatchUtils に安全でないデシリアライズの不備があり、未認証の攻撃者に遠隔から細工したデータを処理させられるおそれがあります。攻撃コードが公開済みのため、開発元の修正パッチ(コミット 80bff8ce)を早めに適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163822 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163822.json) |
+| 01/02 19:33 | **CVE-2026-162619**<br>WordPress プラグイン Views for WPForms 3.5.1 より前 | 反射型 XSS の不備があり、細工されたリンクを開いた利用者のブラウザーで任意のスクリプトを実行されるおそれがあります。修正済みの 3.5.1 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162619 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162619.json) |
+| 01/02 19:33 | **CVE-2026-162604**<br>WordPress プラグイン Groundhogg 4.14.5 より前 | 入力値の無害化が不十分な格納型 XSS で、未認証の攻撃者が仕込んだスクリプトを、操作した利用者のブラウザーで実行されるおそれがあります。修正済みの 4.14.5 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162604 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162604.json) |
+| 01/02 19:33 | **CVE-2026-160006**<br>WordPress プラグイン Search & Replace Everything by WPCode 1.0.11 より前 | 入力値の無害化が不十分な格納型 XSS で、未認証の攻撃者が仕込んだスクリプトを、操作した利用者のブラウザーで実行されるおそれがあります。修正済みの 1.0.11 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-160006 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160006.json) |
+| 01/02 19:33 | **CVE-2026-159983**<br>WordPress プラグイン Tainacan 1.5.4 より前 | 入力値の無害化が不十分な格納型 XSS で、未認証の攻撃者が仕込んだスクリプトを、操作した利用者のブラウザーで実行されるおそれがあります。修正済みの 1.5.4 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-159983 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159983.json) |
+| 01/02 19:33 | **CVE-2026-159972**<br>WordPress プラグイン Quiz And Survey Master 11.3.6 より前 | 未認証の攻撃者が大量のリクエストを送ることでリソースを使い果たさせ、サイトを応答不能にするおそれがあります。修正済みの 11.3.6 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159972 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159972.json) |
+| 01/02 19:33 | **CVE-2026-159964**<br>WordPress プラグイン Webba Booking 6.5.16 より前 | 未認証の攻撃者が大量のリクエストを送ることでリソースを使い果たさせ、サイトを応答不能にするおそれがあります。修正済みの 6.5.16 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159964 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159964.json) |
+| 01/02 19:33 | **CVE-2026-159953**<br>WordPress プラグイン Booking calendar, Appointment Booking System(WpDevArt)3.3.05 以前 | 未認証の攻撃者が大量のリクエストを送ることでリソースを使い果たさせ、サイトを応答不能にするおそれがあります。修正済みの 3.4.0 以降へ更新してください。 | 7.5 (高)<br>v3.1 | 確認されていない | [CVE-2026-159953 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159953.json) |
+| 01/02 19:33 | **CVE-2026-159927**<br>WordPress プラグイン SureCart 5.0.4 より前 | CSRF の不備があり、利用者が細工されたページを開くと、その権限で意図しない操作を実行されるおそれがあります。修正済みの 5.0.4 以降へ更新してください。 | 8.0 (高)<br>v3.1 | 確認されていない | [CVE-2026-159927 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159927.json) |
+| 01/02 19:33 | **CVE-2026-159866**<br>WordPress プラグイン Tainacan 1.5.4 より前 | CSRF の不備があり、ログイン中の利用者が細工されたページを開くと、意図しない操作を実行されるおそれがあります。修正済みの 1.5.4 以降へ更新してください。 | 8.8 (高)<br>v3.1 | 確認されていない | [CVE-2026-159866 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159866.json) |
 | 01/02 18:32 | **CVE-2026-163821**<br>koala-framework 5.4 以前 | Kwf_Srpc の Server.php に安全でないデシリアライズの不備があり、未認証の攻撃者に遠隔から細工したデータを処理させられるおそれがあります。開発元の修正パッチ(コミット f0284fe4)を適用してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163821 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163821.json) |
 | 01/02 18:32 | **CVE-2026-163818**<br>TRENDnet TEW-751DR ファームウェア 1.03B03 | /htdocs/webinc/fatlady.php に認証の欠落があり、遠隔の攻撃者に認証なしで機能を悪用されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 7.3 (高)<br>v3.1 | 確認されていない | [CVE-2026-163818 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163818.json) |
 | 01/02 18:32 | **CVE-2026-162616**<br>WordPress プラグイン GS Testimonial Slider 3.4.3 より前 | 入力値の無害化が不十分な格納型 XSS で、未認証の攻撃者が仕込んだスクリプトを、操作した利用者のブラウザーで実行されるおそれがあります。修正済みの 3.4.3 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-162616 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/162xxx/CVE-2026-162616.json) |
