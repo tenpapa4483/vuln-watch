@@ -2,12 +2,14 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 14:32(日本時間)
-- 登録: 17231 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 15:32(日本時間)
+- 登録: 17233 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 15:32 | **CVE-2026-163815**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | WAN 処理部に OS コマンドインジェクションの不備があり、低い権限を持つ攻撃者に遠隔から任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、外部からの管理アクセスを遮断し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163815 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163815.json) |
+| 01/02 15:32 | **CVE-2026-163814**<br>TRENDnet TEW-752DRU ファームウェア 1.03B01 | SEAMA 形式のファームウェアアップロード処理(/htdocs/cgibin)にファイルインクルードの不備があり、低い権限を持つ攻撃者に遠隔から悪用され、機器に重大な影響が及ぶおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、機器の交換も検討してください。 | 9.9 (緊急)<br>v3.1 | 確認されていない | [CVE-2026-163814 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163814.json) |
 | 01/02 13:32 | **CVE-2027-26777**<br>Phase Console 2.88.0 より前 | GraphQL の savedCredentials クエリの権限確認に不備があり、Developer 権限の利用者に AWS や GitHub、Azure などの連携用認証情報を平文で読み取られるおそれがあります。2.88.0 以降へ更新し、必要に応じて認証情報を再発行してください。 | 8.3 (高)<br>v4.0 | 確認されていない | [CVE-2027-26777 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2027/26xxx/CVE-2027-26777.json) |
 | 01/02 13:32 | **CVE-2026-164010**<br>Grav Form プラグイン 9.2.18 より前 | フォーム送信後のページ表示処理が閲覧制限を再確認しないため、ページ編集権限を持つ利用者が作ったフォームを通じて、制限付きページの内容が未ログインの閲覧者に公開されるおそれがあります。9.2.18 以降へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-164010 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/164xxx/CVE-2026-164010.json) |
 | 01/02 13:32 | **CVE-2026-164009**<br>Grav 2.0.0-rc.2 以上 2.2.49 より前、Shortcode Core 5.4.0 以上 6.2.13 より前、Form プラグイン 9.2.18 より前 | ファイル読み込み機能がページの閲覧制限を確認しないため、ページ編集権限を持つ利用者を通じて、保護されたページの内容が未ログインの閲覧者に公開されるおそれがあります。Grav 本体と両プラグインを修正版へ更新してください。 | 7.1 (高)<br>v4.0 | 確認されていない | [CVE-2026-164009 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/164xxx/CVE-2026-164009.json) |
