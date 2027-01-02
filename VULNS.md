@@ -2,12 +2,17 @@
 
 > 自動収集のため、内容に誤りがある可能性があります。対応の前に、必ず各行のソース(一次情報)を確認してください。
 
-- 最終チェック: 01/02 22:33(日本時間)
-- 登録: 17257 件 / 悪用確認あり: 298 件
+- 最終チェック: 01/02 23:32(日本時間)
+- 登録: 17262 件 / 悪用確認あり: 298 件
 - 新しい順に並んでいます。
 
 | 検知(JST) | ID・製品 | 要約 | CVSS | 悪用状況 | ソース |
 |---|---|---|---|---|---|
+| 01/02 23:32 | **CVE-2026-163836**<br>Tenda V12 ファームウェア 56.1.1.11 | Boa の formPingV6 に OS コマンドインジェクションの不備があり、ログイン可能な遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、ベンダーの更新情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163836 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163836.json) |
+| 01/02 23:32 | **CVE-2026-163835**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | Boa の formeponConf に OS コマンドインジェクションの不備があり、ログイン可能な遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、ベンダーの更新情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163835 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163835.json) |
+| 01/02 23:32 | **CVE-2026-163834**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | Boa の formTracert / formTracert6 に OS コマンドインジェクションの不備があり、ログイン可能な遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、ベンダーの更新情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163834 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163834.json) |
+| 01/02 23:32 | **CVE-2026-144103**<br>WordPress プラグイン User Registration (ThemeGrill) 5.3.3 以下 | 会員登録プラグインに格納型クロスサイトスクリプティングの不備があり、利用者の操作をきっかけに閲覧者のブラウザ上で不正なスクリプトを実行されるおそれがあります。5.3.4 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-144103 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144103.json) |
+| 01/02 23:32 | **CVE-2026-131771**<br>WordPress プラグイン ShortPixel Image Optimizer 6.6.2 以下 | 画像最適化プラグインに格納型クロスサイトスクリプティングの不備があり、利用者の操作をきっかけに閲覧者のブラウザ上で不正なスクリプトを実行されるおそれがあります。6.6.3 以降へ更新してください。 | 7.1 (高)<br>v3.1 | 確認されていない | [CVE-2026-131771 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131771.json) |
 | 01/02 22:33 | **CVE-2026-163833**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | Boa の formUploadConfig に OS コマンドインジェクションの不備があり、ログイン可能な遠隔の攻撃者に任意のコマンドを実行されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面へのアクセスを制限し、ベンダーの更新情報を確認してください。 | 9.4 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163833 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163833.json) |
 | 01/02 22:33 | **CVE-2026-163832**<br>Tenda HG9 / HG10 ファームウェア 3.3.0-250113 | tftpd に認証欠如の不備があり、遠隔の第三者に認証なしで機能を悪用されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、TFTP への外部アクセスを遮断し、ベンダーの更新情報を確認してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163832 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163832.json) |
 | 01/02 22:33 | **CVE-2026-163831**<br>TOTOLINK EX200 ファームウェア 4.0.3c.131_B20210119 | cstecgi.cgi の telnet_enabled の処理に認証欠如の不備があり、遠隔の第三者に認証なしで機器を操作されるおそれがあります。攻撃コードが公開済みで、CVE 情報に修正版の記載はないため、管理画面を外部に公開せず、機器の交換も検討してください。 | 10.0 (緊急)<br>v4.0 | 確認されていない | [CVE-2026-163831 (CVE Program cvelistV5)](https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/163xxx/CVE-2026-163831.json) |
